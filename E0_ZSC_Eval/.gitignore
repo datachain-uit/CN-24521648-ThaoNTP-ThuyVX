@@ -1,0 +1,17 @@
+
+# Kaggle backups
+/full-zip-files/
+*.zip
+*.tar.bz2
+
+# API keys and credentials
+kaggle.json
+access_token
+.env
+.env.*
+
+# Temporary files
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+micromamba/

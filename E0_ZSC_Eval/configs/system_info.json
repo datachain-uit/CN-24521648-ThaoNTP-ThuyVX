@@ -1,0 +1,20 @@
+{
+  "timestamp_utc": "2026-11-12T15:22:07.001049+00:00",
+  "repo": "sjtu-marl/ZSC-Eval",
+  "git_commit": "f940869afc42b688332a385892d8dbb57a190f95",
+  "python_target": "3.9",
+  "pytorch_target": "2.5.1",
+  "cuda_runtime_target": "11.8",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "cpu_count": 4,
+  "gpu_test": {
+    "python": "3.9.23",
+    "pytorch": "2.5.1",
+    "cuda_runtime": "11.8",
+    "cuda_available": true,
+    "gpu_names": [
+      "Tesla T4",
+      "Tesla T4"
+    ]
+  }
+}
