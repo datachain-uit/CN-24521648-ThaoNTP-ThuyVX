@@ -1,0 +1,10 @@
+Component,Specification
+Repository,sjtu-marl/ZSC-Eval
+Git commit,f940869a
+Operating System,Linux (x86_64)
+CPU,4 logical CPUs
+GPU available,"Tesla T4, Tesla T4"
+Python,3.9.23
+PyTorch,2.5.1
+CUDA Runtime,11.8
+GPU peak memory,Not measured
