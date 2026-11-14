@@ -1,0 +1,10 @@
+agent0,agent1,n_episodes,mean_reward,std_reward
+seed1,seed1,50,240.0,0.0
+seed1,seed2,50,240.0,0.0
+seed1,seed3,50,210.0,0.0
+seed2,seed1,50,240.0,0.0
+seed2,seed2,50,240.0,0.0
+seed2,seed3,50,240.0,0.0
+seed3,seed1,50,210.0,0.0
+seed3,seed2,50,20.0,0.0
+seed3,seed3,50,240.0,0.0

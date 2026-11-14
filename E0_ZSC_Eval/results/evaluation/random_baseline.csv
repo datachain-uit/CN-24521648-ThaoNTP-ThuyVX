@@ -1,0 +1,2 @@
+baseline,layout,overcooked_version,n_episodes,episode_length,random_seed,action_selection,mean_reward,std_reward,min_reward,max_reward
+random_random,cramped_room,new,50,400,2026,uniform_random_6_actions,-0.8,2.7404751561786966,-10.0,0.0
