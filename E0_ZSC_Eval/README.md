@@ -1,159 +1,118 @@
-# E0 — ZSC-Eval: MAPPO Self-Play trên Overcooked
+# E0 — MAPPO Self-Play trên ZSC-Eval / Overcooked
 
-## 1\. Mục tiêu
+**Cập nhật:** 26/11/2026 · **Trạng thái:** Đã huấn luyện 3 seeds × 10 triệu steps; hoàn thành đánh giá E0 v2 (1.800 episodes) và hậu xử lý thống kê.
 
-Tái lập thí nghiệm **Self-Play (SP)** với **MAPPO** trên môi trường **Overcooked – `cramped\_room`** bằng mã nguồn ZSC-Eval. Thí nghiệm E0 gồm:
+## 1. Tổng quan
 
-1. Thiết lập môi trường và chạy thử **1 triệu environment steps** để ước lượng runtime.
-2. Huấn luyện **3 seed độc lập (1, 2, 3)**, mỗi seed **10 triệu environment steps**.
-3. Lưu checkpoint, cấu hình, log và dữ liệu TensorBoard để kiểm tra và tái lập kết quả.
-4. Đánh giá SP × SP, cross-play 3 × 3 và random baseline; tổng hợp learning curve và runtime.
+Thí nghiệm E0 là baseline **MAPPO Self-Play** trên Overcooked (`overcooked_version=new`, layout `cramped_room`). Mục tiêu là kiểm tra quy trình huấn luyện/tái lập, khả năng Self-Play và hiệu quả **cross-play giữa các checkpoint từ ba seed**. Đây là **agent–agent evaluation**, không phải thí nghiệm với người thật, cũng không chứng minh tổng quát hóa sang unseen human partners.
 
-> \*\*Trạng thái tài liệu (13/11/2026):\*\* Pilot đã chạy nhưng mất output gốc; Seed 1 đã hoàn thành 10M steps. Kết quả Seed 2, Seed 3 và phần đánh giá sẽ được bổ sung sau khi thực hiện. Các tên file đầu ra của phần đánh giá dưới đây là cấu trúc \*dự kiến\*, không phải kết quả đã có.
+- **Nguồn gốc:** [sjtu-marl/ZSC-Eval](https://github.com/sjtu-marl/ZSC-Eval), commit `f940869afc42b688332a385892d8dbb57a190f95`.
+- **Training:** MAPPO Self-Play, seeds `1, 2, 3`, mỗi seed `10,000,000` environment steps, horizon `400`, `n_rollout_threads=50`, `ppo_epoch=15`.
+- **Hệ thống:** Kaggle, Python 3.9.23 (micromamba), PyTorch 2.5.1, CUDA 11.8. Kaggle phát hiện 2 × Tesla T4; **không khẳng định cả hai GPU đã được sử dụng**.
+- **Evaluation v2:** 9 *ordered pairs* (Player 0 × Player 1) × 2 chế độ (deterministic/stochastic) × 100 episodes = **1.800 episodes**; eval seed `2026`, 2 evaluation rollout threads, 400 steps/episode. Kết quả này **thay thế protocol 50 episodes cho mục đích báo cáo chính**, nhưng dữ liệu v1 vẫn giữ để truy xuất lịch sử.
 
-## 2\. Mã nguồn và môi trường
+## 2. Kết quả chính
 
-* **Repository gốc:** [sjtu-marl/ZSC-Eval](https://github.com/sjtu-marl/ZSC-Eval)
-* **Git commit đã sử dụng:** `f940869afc42b688332a385892d8dbb57a190f95`
-* **Environment:** Overcooked, layout `cramped\_room` (bản `new` của ZSC-Eval)
-* **Thuật toán:** MAPPO, Self-Play
-* **Nền tảng thực thi:** Kaggle Notebook
-* **Python:** 3.9.23 (micromamba)
-* **PyTorch:** 2.5.1; CUDA 11.8
-* **GPU được phát hiện:** 2 × NVIDIA Tesla T4 (không hàm ý cả hai GPU cùng được sử dụng khi huấn luyện)
+Bảng dưới là **mean episodic sparse reward**; thứ tự cặp luôn là `Player 0 × Player 1`.
 
-Chi tiết các package và môi trường thực tế nằm ở `configs/` (lấy từ output `E0\_setup/` của Kaggle Seed 1).
+| Player 0 × Player 1 | Deterministic | Stochastic | Δ (Stoch − Det) |
+|---|---:|---:|---:|
+| Seed 1 × Seed 1 | 240.00 | 239.60 | -0.40 |
+| Seed 1 × Seed 2 | 240.00 | 239.40 | -0.60 |
+| Seed 1 × Seed 3 | 210.00 | 214.60 | +4.60 |
+| Seed 2 × Seed 1 | 240.00 | 238.90 | -1.10 |
+| Seed 2 × Seed 2 | 240.00 | 235.70 | -4.30 |
+| Seed 2 × Seed 3 | 240.00 | 237.90 | -2.10 |
+| Seed 3 × Seed 1 | 210.00 | 215.50 | +5.50 |
+| Seed 3 × Seed 2 | 20.00 | 232.30 | +212.30 |
+| Seed 3 × Seed 3 | 240.00 | 239.80 | -0.20 |
 
-### Cấu hình huấn luyện chính
+- **Phát hiện nổi bật:** Seed 3 × Seed 2 đạt 20.00 ở deterministic nhưng 232.30 ở stochastic (**Δ = +212.30**). Đây là khác biệt giữa *hai chế độ chọn hành động trên cùng cặp checkpoint*, không được mặc nhiên diễn giải là mô hình cải thiện sau huấn luyện hay thích nghi tốt với con người.
+- Cùng cặp nhưng **đảo thứ tự player** có thể cho kết quả khác: Seed 2 × Seed 3 deterministic = 240.00, Seed 3 × Seed 2 = 20.00.
+- Deterministic cho `std=0` ở cả 9 cặp trong protocol hiện tại; không coi đây là bằng chứng robust trước thay đổi trạng thái khởi tạo hoặc partner.
 
-|Tham số|Giá trị|
-|-|-|
-|Layout|`cramped\_room`|
-|Algorithm|MAPPO Self-Play|
-|Steps/seed (full)|10,000,000|
-|Seed (full)|1, 2, 3|
-|`n\_rollout\_threads`|50|
-|`episode\_length`|400|
-|`ppo\_epoch`|15|
-|`save\_interval`|25|
-|`eval\_interval`|20|
-|`n\_eval\_rollout\_threads`|10|
-|Entropy coefficients|`\[0.2, 0.05, 0.01]`|
-|Entropy schedule horizons|`\[0, 5000000, 10000000]`|
+**Thống kê đầy đủ (18 nhóm):** `results/evaluation/v2/evaluation_summary_100.csv` gồm mean, sample std (`ddof=1`), percentile bootstrap CI 95% (10.000 resamples) và số giá trị reward phân biệt; bảng chênh lệch + CI ở `deterministic_vs_stochastic.csv`. Reward từng episode được lưu trong `episode_rewards.csv` (**1.800 dòng**).
 
-Các giá trị trên được ghi nhận từ quá trình thiết lập thí nghiệm; để chạy lại chính xác, ưu tiên **script đã thực thi** trong `scripts/` và thông tin cấu hình lưu kèm checkpoint.
+### Biểu đồ
 
-## 3\. Cấu trúc thư mục
+- [Sparse learning curve — 3 seeds, mean ± sample std](results/evaluation/v2/learning_curve_sparse_mean_std.png)
+- [Shaped learning curve — 3 seeds, mean ± sample std](results/evaluation/v2/learning_curve_shaped_mean_std.png)
+- [Deterministic cross-play heatmap](results/evaluation/v2/crossplay_heatmap_deterministic_100.png)
+- [Stochastic cross-play heatmap](results/evaluation/v2/crossplay_heatmap_stochastic_100.png)
+
+Hai learning curves được trích xuất từ TensorBoard (51 điểm/seed/metric, khoảng 20.000–10.000.000 steps); các chuỗi được **nội suy tuyến tính trên miền steps giao nhau**, sau đó tính mean ± sample std **qua ba seed**, không phải CI của rewards từng episode. Chi tiết điểm nguồn/căn chỉnh: `results/evaluation/v2/learning_curve_sources.json`; dữ liệu vẽ: `learning_curve_mean_std.csv`.
+
+## 3. Random × Random (baseline v1)
+
+- **50 episodes × 400 steps**, mỗi agent lấy mẫu đều trên 6 primitive actions, seed `2026`.
+- **Mean = −0.80; sample std = 2.7405; min = −10; max = 0.** Dữ liệu episode: các episodes **1, 5, 21, 36** có reward `−10`; 46 episodes còn lại nhận `0`.
+- Source `overcooked_new/.../overcooked_mdp.py`, hàm `get_recipe_value()`, trả `−10` khi soup được giao không thuộc `state.all_orders`; layout `cramped_room` chỉ định order hợp lệ là soup **3 hành**. Dữ liệu âm phù hợp với cơ chế phạt này; CSV chỉ ghi tổng reward theo episode, **không xác nhận timestep/hành động cụ thể**.
+- Random baseline được chạy **trực tiếp trên MDP**, trong khi policy MAPPO dùng **ZSC-Eval runner**. Chưa chứng minh mọi tham số/điều kiện giống hệt, nên coi đây là **baseline tham khảo**, không phải đối chứng hoàn toàn kiểm soát.
+- File cần giữ trong repo: `results/evaluation/random_baseline.csv` và `results/evaluation/random_episodes.csv`.
+
+## 4. Cấu trúc artifacts
 
 ```text
-E0\_ZSC\_Eval/
+E0_ZSC_Eval/
 ├── README.md
-├── notebooks/
-│   ├── E0\_Setup.ipynb
-│   ├── E0\_Pilot\_1M.ipynb
-│   ├── E0\_SP\_Seed1\_10M.ipynb
-│   ├── E0\_SP\_Seed2\_10M.ipynb           
-│   ├── E0\_SP\_Seed3\_10M.ipynb           
-│   └── E0\_Evaluation.ipynb            
-├── configs/
-│   ├── environment.yml
-│   ├── requirements.txt
-│   ├── pip\_freeze.txt
-│   ├── conda\_explicit.txt
-│   ├── system\_info.json
-│   └── nvidia\_smi.txt
-├── scripts/
-│   ├── train\_sp\_pilot.sh              
-│   ├── train\_sp\_seed1.sh              
-│   ├── train\_sp\_seed2.sh              
-│   ├── train\_sp\_seed3.sh              
-│   └── train\_warmup.sh
-├── results/
-│   ├── pilot/                         
-│   ├── seed1/
-│   │   ├── train\_10m.log
-│   │   ├── training\_metrics.json
-│   │   └── tensorboard\_logs/
-│   ├── seed2/                         
-│   ├── seed3/                         
-│   └── evaluation/                    
+├── notebooks/                       # training/evaluation notebooks (giữ file thực tế đã chạy)
+├── configs/                         # environment.yml, freeze, hệ thống
 ├── checkpoints/
-│   ├── seed1/
-│   │   ├── actor\_periodic\_10000000.pt
-│   │   └── policy\_config.pkl
-│   ├── seed2/                         
-│   └── seed3/                         
+│   ├── seed1/                       # actor_periodic_10000000.pt, policy_config.pkl
+│   ├── seed2/
+│   └── seed3/
+├── results/
+│   ├── seed1/, seed2/, seed3/       # TensorBoard logs và training artifacts
+│   └── evaluation/
+│       ├── random_baseline.csv
+│       ├── random_episodes.csv
+│       ├── crossplay_3x3.csv        # lịch sử v1: 50 episodes/cặp
+│       └── v2/
+│           ├── episode_rewards.csv
+│           ├── evaluation_summary.csv          # thống kê gốc trên Kaggle
+│           ├── evaluation_summary_100.csv      # CI 95%, unique rewards
+│           ├── deterministic_vs_stochastic.csv
+│           ├── crossplay_heatmap_deterministic_100.png
+│           ├── crossplay_heatmap_stochastic_100.png
+│           ├── learning_curve_sparse_mean_std.png
+│           ├── learning_curve_shaped_mean_std.png
+│           ├── learning_curve_mean_std.csv
+│           ├── learning_curve_sources.json
+│           ├── checkpoint_sha256.json
+│           ├── checkpoint_sha256.csv
+│           ├── eval_source_modifications.md
+│           └── evaluation_protocol_v2.json
+├── scripts/
+│   ├── eval_crossplay_v2.py         # bản patched eval.py thực tế đã chạy trên Kaggle
+│   ├── complete_e0_v2.py           # xử lý thống kê, hash, docs
+│   ├── plot_learning_curves_v2.py
+│   └── verify_negative_reward.py   # optional: replay chi tiết theo timestep
 └── reports/
-    └── E0\_Report.md                   
+    └── E0_Report.md
 ```
 
-> Cấu trúc trên là \*\*đích tổ chức\*\*. Không tạo file kết quả rỗng để giả làm artifact; chỉ đưa file vào khi thực sự có. Các thư mục TensorBoard có thể chứa nhiều thư mục con và file `events.out.tfevents.\*`.
+*Các mục trong sơ đồ là đường dẫn cần lưu trữ; kiểm tra file thực sự tồn tại trước khi commit. Các log `*.json`, `*.log` và checkpoint nằm tại thư mục con tương ứng.*
 
-## 4\. Tiến độ và kết quả
+## 5. Khả năng tái lập và thay đổi so với ZSC-Eval gốc
 
-|Giai đoạn|Seed|Target steps|Completed steps|Runtime|Trạng thái|
-|-|-:|-:|-:|-:|-|
-|Pilot|1|1,000,000|1,000,000 (đã ghi nhận)|18.53 phút|Đã chạy; mất log/checkpoint gốc|
-|Full SP|1|10,000,000|10,000,000|11,328.74 giây ≈ 3.147 giờ|**Hoàn thành** (`exit\_code=0`)|
-|Full SP|2|10,000,000|—|—|Chưa cập nhật|
-|Full SP|3|10,000,000|—|—|Chưa cập nhật|
-|Evaluation|—|—|—|—|Chưa cập nhật|
+1. Clone [upstream](https://github.com/sjtu-marl/ZSC-Eval) tại commit `f940869afc42b688332a385892d8dbb57a190f95`, cài môi trường tương thích với `configs/` và notebooks đã chạy.
+2. **Thay đổi trong đánh giá, không huấn luyện lại:** bản `scripts/eval_crossplay_v2.py` giữ cố định mapping `agent0 → Player 0`, `agent1 → Player 1` cả hai nửa rollout threads, gồm thứ tự featurization; lưu reward của **từng episode** thành `*_episodes.json`. Chế độ stochastic bật bằng flag upstream `--eval_stochastic`; `--use_wandb` được dùng để tắt W&B theo parser của repo gốc.
+3. **Không chỉnh sửa** checkpoints, mô hình MAPPO, quy tắc transition/reward của Overcooked. Xem `results/evaluation/v2/eval_source_modifications.md` (mô tả + SHA-256 của script), và `results/evaluation/v2/evaluation_protocol_v2.json` (giao thức chạy).
+4. Hậu xử lý: `scripts/complete_e0_v2.py` đọc ZIP `E0_Evaluation_V2_Complete.zip` từ Kaggle, tạo 18 hàng thống kê, 9 so sánh, 2 heatmaps, SHA-256; `scripts/plot_learning_curves_v2.py` đọc TensorBoard để tạo 2 curves mean ± std. **Không cần chạy lại 1.800 episodes.**
+5. Mã định danh/checksum checkpoint: `results/evaluation/v2/checkpoint_sha256.json` và `checkpoint_sha256.csv`; báo cáo chi tiết trong [E0_Report.md](reports/E0_Report.md).
 
-### Pilot 1M
+**Lưu ý khi tái chạy hậu xử lý:** `complete_e0_v2.py` tự tạo/chỉnh một khối đánh dấu `E0_V2_REPORT_START/END`; với bản tài liệu đã biên tập này (không có khối đánh dấu), chạy lại sẽ chèn thêm nội dung tự động và gây trùng lặp. **Không chạy lại script trên hai file này nếu không sao lưu và chủ động xử lý phần trùng.**
 
-* Notebook: `notebooks/E0\_Pilot\_1M.ipynb`.
-* Thời gian chạy đã ghi nhận: **18.53 phút**; RAM peak ước lượng trước đó: **10.631 GB**.
-* **Giới hạn lưu trữ:** Output gốc của phiên Kaggle Pilot (logs/checkpoint/metrics) không được bảo toàn sau khi session kết thúc. Hiện còn notebook và các số liệu ghi lại; **không coi các số liệu này là đã được kiểm chứng bằng artifact gốc**.
-* Nếu cần nộp đầy đủ bằng chứng Pilot, phải khôi phục artifact từ một phiên Kaggle còn lưu hoặc chạy lại Pilot.
+## 6. Giới hạn và lưu ý khi chia sẻ
 
-### Full Self-Play — Seed 1
+- Ba seed huấn luyện không tương đương với 100 partners độc lập; 100 episodes cùng checkpoint/eval seed không xác nhận generalization sang unseen humans.
+- CI bootstrap chỉ mô tả biến thiên reward của **protocol hiện tại**, không phải khoảng tin cậy cho chất lượng phối hợp với mọi đối tác.
+- Pilot 1M đã được báo cáo runtime **18,53 phút**, nhưng log gốc không còn đầy đủ; không xem là bằng chứng đo lại.
+- Trước khi push, kiểm tra có đủ **PNG, CSV, notebook v2, patched eval script**, và copy `random_episodes.csv` từ bản đã lưu về đúng vị trí nếu chưa có.
+- Không commit token, `kaggle.json` hay dữ liệu nhạy cảm; dùng Git LFS hoặc kho artifact ngoài Git nếu checkpoint quá lớn.
 
-* Experiment: `sp\_e0\_seed1`.
-* Layout: `cramped\_room`.
-* `target\_steps=10000000`, `completed\_steps=10000000`.
-* `runtime\_seconds=11328.74`, tương đương khoảng **3.147 giờ**.
-* `exit\_code=0`, `success=true`.
-* Checkpoint đã ghi nhận: `actor\_periodic\_10000000.pt`.
-* Output Kaggle: `E0\_seed1/` và `E0\_setup/`.
-* **Kiểm tra sau tải:** xác nhận `training\_metrics.json`, `train\_10m.log`, script, checkpoint, `policy\_config.pkl` và các event files cần dùng đã được sao lưu đầy đủ trước khi đánh dấu artifact là hoàn chỉnh.
+## 7. Tài liệu
 
-## 5\. Tái lập thí nghiệm
-
-1. Clone ZSC-Eval tại commit nêu ở mục 2.
-2. Xem `configs/environment.yml`, `configs/requirements.txt` và `configs/pip\_freeze.txt` để khôi phục môi trường tương thích. Các file này là **bản ghi môi trường**, không bảo đảm cài nguyên trạng được trên mọi máy.
-3. Mở notebook tương ứng trong `notebooks/` và kiểm tra đường dẫn Kaggle, phụ thuộc cùng các cell chuẩn bị dữ liệu/cache.
-4. Đối chiếu script trong `scripts/` với phiên bản chạy thực tế; điều chỉnh seed và đường dẫn đầu ra cho từng lần chạy độc lập.
-5. Kiểm tra `training\_metrics.json`, `train\_10m.log`, checkpoint và TensorBoard event files để xác nhận kết quả huấn luyện.
-
-**Lưu ý:** Đã từng gặp cache planner `\*.pkl` không hoàn chỉnh khi khởi tạo nhiều worker. Quá trình smoke test thành công sau khi dọn cache lỗi và khởi tạo lại planner trước khi huấn luyện. Không tái sử dụng các file cache planner bị hỏng.
-
-## 6\. Kế hoạch đánh giá E0
-
-Sau khi có checkpoint của đủ ba seed:
-
-* **Learning curve:** trích xuất reward theo environment steps từ TensorBoard event files; so sánh giữa các seed.
-* **SP × SP:** đánh giá mỗi seed phối hợp với chính sách cùng seed (đường chéo của ma trận).
-* **Cross-play 3 × 3:** đánh giá tất cả các cặp seed theo quy tắc phân vai/ghép chính sách được xác định trong script đánh giá.
-* **Random baseline:** random × random để làm mốc so sánh.
-* **Số episode:** tối thiểu 50 episode cho mỗi cấu hình đánh giá theo kế hoạch.
-* **Báo cáo:** bảng reward/success metrics theo công thức được triển khai thực tế, cùng runtime và cấu hình đánh giá.
-
-**Chưa có kết quả evaluation tại thời điểm lập README này.** Không suy ra chất lượng phối hợp chỉ từ việc training hoàn thành.
-
-## 7\. Lưu trữ artifact và GitHub
-
-* Giữ checkpoint, `policy\_config.pkl`, scripts, logs và cấu hình cùng seed tương ứng.
-* Giữ **bản lưu đầy đủ TensorBoard logs** trong kho artifact (máy cá nhân/Kaggle hoặc vị trí lưu trữ khác); trên GitHub có thể chỉ đưa các metric đã trích xuất nếu kích thước/ số lượng file quá lớn.
-* Với file checkpoint lớn, cân nhắc Git LFS hoặc lưu ngoài Git và ghi đường dẫn cùng checksum trong README.
-* **Không commit** Kaggle API token, `kaggle.json`, access token, thông tin đăng nhập hoặc dữ liệu nhạy cảm.
-* Có thể kiểm tra tính toàn vẹn bằng SHA-256 trước và sau khi chuyển file.
-
-## 8\. Nguồn tham khảo
-
-* Source code: https://github.com/sjtu-marl/ZSC-Eval
-* Paper: *ZSC-Eval: An Evaluation Toolkit and Benchmark for Multi-agent Zero-shot Coordination* — https://arxiv.org/abs/2310.05208
-
-\---
-
-**Ghi chú:** README phản ánh số liệu và trạng thái artifact đã được ghi nhận đến ngày **13/11/2026**. Cập nhật tiến độ, seed, đường dẫn checkpoint và file đánh giá khi có kết quả mới.
-
+- [Báo cáo E0 chi tiết](reports/E0_Report.md)
+- [ZSC-Eval (upstream)](https://github.com/sjtu-marl/ZSC-Eval)
+- [ZSC-Eval paper](https://arxiv.org/abs/2310.05208)

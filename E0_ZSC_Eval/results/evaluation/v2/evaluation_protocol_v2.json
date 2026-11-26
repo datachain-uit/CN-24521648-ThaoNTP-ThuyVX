@@ -1,0 +1,21 @@
+{
+  "source_commit": "f940869afc42b688332a385892d8dbb57a190f95",
+  "layout": "cramped_room",
+  "overcooked_version": "new",
+  "algorithm_name": "population",
+  "method": "MAPPO Self-Play checkpoint evaluation",
+  "n_pairs": 9,
+  "modes": [
+    "deterministic",
+    "stochastic"
+  ],
+  "episodes_per_pair_mode": 100,
+  "total_episodes": 1800,
+  "episode_length": 400,
+  "eval_seed": 2026,
+  "n_eval_rollout_threads": 2,
+  "role_mapping": "fixed ordered pair: agent0 player0 / agent1 player1",
+  "bootstrap": "percentile 95% CI, 10000 resamples of 100 episodic sparse rewards",
+  "std": "sample, ddof=1",
+  "actual_patched_eval_script_sha256": "59c48e9bb5959145257e40ebcfcec32fb01b0100cf33b72d44cb12dff3b9292d"
+}

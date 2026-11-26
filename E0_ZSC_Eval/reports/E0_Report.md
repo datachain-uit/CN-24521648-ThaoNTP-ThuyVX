@@ -1,128 +1,191 @@
-# Báo cáo thực nghiệm E0 — Self-Play MAPPO trên ZSC-Eval
+# Báo cáo E0 — MAPPO Self-Play và Cross-play trên Overcooked (ZSC-Eval)
 
-**Môi trường:** Overcooked (`overcooked_version=new`) — `cramped_room`  
-**Thuật toán:** MAPPO, huấn luyện Self-Play (SP)  
-**Quy mô:** 3 seeds độc lập × 10.000.000 environment steps/seed  
-**Ngày tổng hợp:** 14/11/2026
+**Ngày cập nhật:** 26/11/2026  
+**Môi trường:** Overcooked (`overcooked_version=new`, `cramped_room`)  
+**Thuật toán:** MAPPO Self-Play  
+**Quy mô:** 3 independent seeds × 10.000.000 environment steps/seed  
+**Đánh giá chính:** E0 v2, 1.800 episodes (100 episodes/cặp/chế độ)
 
 ## 1. Mục tiêu và phạm vi
 
-Thực hiện baseline E0 bằng ZSC-Eval: (i) kiểm tra khả năng chạy và ước lượng runtime với pilot 1 triệu steps; (ii) huấn luyện Self-Play MAPPO với 3 seeds độc lập, mỗi seed 10 triệu steps; (iii) vẽ learning curve; (iv) đánh giá SP × SP, cross-play 3 × 3 và Random × Random; (v) lưu runtime, cấu hình và kết quả để phục vụ tái lập.
+E0 là baseline nhằm (i) tái lập quy trình huấn luyện MAPPO Self-Play, (ii) đánh giá khả năng phối hợp Self-Play/cross-play của các checkpoint độc lập, (iii) phân tích ảnh hưởng của vai trò Player 0/Player 1 và quy tắc chọn action, (iv) lưu scripts, logs, số liệu, biểu đồ và SHA-256 để tăng khả năng tái lập.
 
-Đây là thí nghiệm **hợp tác giữa các AI agents**, không sử dụng dữ liệu Human–Human và không bao gồm đánh giá trực tiếp với người tham gia.
+Đây là **đánh giá AI–AI**, không dùng Human–Human data trong pipeline E0 và **chưa có human evaluation**. Các cặp khác seed là cross-play giữa **ba checkpoint được huấn luyện bằng cùng một thiết lập**, không nên gọi là đánh giá tổng quát trên một tập human/unseen partner đa dạng.
 
-## 2. Thiết lập thực nghiệm
+## 2. Thiết lập thí nghiệm
 
 | Thành phần | Thiết lập |
 |---|---|
-| Framework | ZSC-Eval |
-| Environment | Overcooked (phiên bản `new`) |
-| Layout | `cramped_room` |
-| Algorithm | MAPPO Self-Play |
-| Training | 3 independent seeds, 10.000.000 environment steps/seed |
-| Evaluation horizon | 400 steps/episode |
-| SP × SP | 50 episodes/cặp |
-| Cross-play | 9 cặp có thứ tự, 50 episodes/cặp; cố định vai trò Player 0/Player 1 |
-| Random × Random | 50 episodes, mỗi agent lấy mẫu đều trên 6 primitive actions |
-| Cross-play action selection | Deterministic (theo cấu hình evaluation đã chạy) |
+| Upstream | [sjtu-marl/ZSC-Eval](https://github.com/sjtu-marl/ZSC-Eval), commit `f940869afc42b688332a385892d8dbb57a190f95` |
+| Environment | Overcooked `new`, layout `cramped_room` |
+| Training | MAPPO Self-Play, seeds 1, 2, 3; 10M environment steps/seed |
+| Training horizon | 400 steps/episode; 50 rollout threads; 15 PPO epochs |
+| Training runtime/platform | Kaggle; Python 3.9.23, PyTorch 2.5.1, CUDA 11.8; 2 × Tesla T4 available (không xác nhận cả 2 được sử dụng) |
+| Evaluation v1 (lịch sử) | Deterministic 9 ordered pairs × 50 episodes = 450 episodes; Random × Random 50 episodes |
+| **Evaluation v2 (chính)** | **9 ordered pairs × 2 modes × 100 episodes = 1.800 episodes** |
+| Evaluation v2 protocol | 400 steps/episode; `eval_seed=2026`; `n_eval_rollout_threads=2`; vai trò Player 0/1 cố định |
+| Modes | Deterministic (`--eval_stochastic` không bật) / stochastic (bật `--eval_stochastic`) |
+| Primary metric | Episodic **sparse reward** (không trộn shaped reward vào cross-play score) |
+| Inference/checkpoints | Checkpoint tại bước 10M cho mỗi seed, không cập nhật trọng số khi evaluation |
 
-Môi trường huấn luyện được thiết lập trên Kaggle với Python 3.9.23, PyTorch 2.5.1 và CUDA 11.8. Máy ghi nhận **4 logical CPUs** và **2 NVIDIA Tesla T4 khả dụng**; thông tin này không đồng nghĩa hai GPU đều đã được sử dụng cho mỗi lượt huấn luyện. Khâu evaluation được chạy bằng môi trường Python 3.9 có PyTorch CPU.
+Chạy Evaluation v2 trên Kaggle mất khoảng **37,80 phút** theo log notebook `e0-evaluation-fixed.ipynb`. Dữ liệu gốc xuất từ Kaggle gồm `episode_rewards.csv`, `evaluation_summary.csv`, các file `_episodes.json` và log từng cấu hình.
 
-## 3. Kết quả huấn luyện và runtime
+### 2.1. Phương pháp thống kê
 
-### 3.1. Pilot 1 triệu steps
+- Mean và **sample standard deviation** (`ddof=1`) trên 100 episodic sparse rewards của mỗi cấu hình.
+- **Bootstrap percentile CI 95%** cho mean: 10.000 lần resample có hoàn lại, mỗi lần lấy 100 rewards trong cùng cấu hình; RNG seed có kiểm soát trong script hậu xử lý.
+- `n_unique_rewards`: số giá trị episodic sparse reward phân biệt trong mỗi cấu hình.
+- So sánh deterministic–stochastic: `Δ = mean_stochastic − mean_deterministic`; bootstrap chênh lệch dùng các phân phối bootstrap độc lập theo mode (xem `deterministic_vs_stochastic.csv`).
+- Đơn vị lấy mẫu bootstrap là **episode** trong cùng một protocol/checkpoint. CI **không** phản ánh bất định do lấy mẫu từ quần thể người hoặc unseen partner mới.
 
-Theo ghi chép trong quá trình thực nghiệm, pilot 1 triệu steps có runtime khoảng **18,53 phút**. Log pilot gốc không còn đầy đủ nên đây là số liệu ghi nhận trước đó, không phải kết quả đo lại trong phiên đánh giá hiện tại.
+## 3. Huấn luyện: Runtime và learning curves
 
-### 3.2. Huấn luyện chính thức
-
-| Run | Environment steps | Runtime (seconds) | Runtime (hours) |
+| Run | Environment steps | Runtime (giây) | Runtime (giờ) |
 |---|---:|---:|---:|
 | Seed 1 | 10.000.000 | 11.328,74 | 3,147 |
 | Seed 2 | 10.000.000 | 12.395,34 | 3,443 |
 | Seed 3 | 10.000.000 | 11.268,54 | 3,130 |
-| **Tổng** | **30.000.000** | **34.992,62** | **9,720** |
+| **Tổng ba runs** | **30.000.000** | **34.992,62** | **9,720** |
 
-Runtime trung bình một seed khoảng **3,240 giờ**. Tổng 9,720 giờ là **tổng thời lượng các run**, không mặc nhiên là elapsed wall-clock time nếu các run được chạy song song.
+Tổng thời gian trên là **tổng thời lượng từng run**, không tự động tương đương wall-clock time nếu chạy song song. Pilot 1M mất khoảng **18,53 phút** theo ghi chép; log pilot gốc không còn đầy đủ.
 
-### 3.3. Learning curve
+### 3.1. Sparse learning curve — ba seeds, mean ± std
 
-![Learning curve của ba seeds](../results/evaluation/learning_curve.png)
+![Sparse learning curve](../results/evaluation/v2/learning_curve_sparse_mean_std.png)
 
-Đồ thị `learning_curve.png` và dữ liệu `learning_curve.csv` ghi lại tiến trình học theo environment steps. Trong kết quả quan sát được, cả ba đường học tiến lên vùng sparse reward xấp xỉ **240** vào khoảng **3,5 triệu steps**. Để kiểm tra chính xác từng điểm và các khoảng dao động, sử dụng dữ liệu CSV gốc thay vì suy ra từ ảnh.
+### 3.2. Shaped learning curve — ba seeds, mean ± std
 
-## 4. Kết quả đánh giá
+![Shaped learning curve](../results/evaluation/v2/learning_curve_shaped_mean_std.png)
 
-**Độ đo chính:** episodic sparse reward. Các giá trị bên dưới là **mean ± sample standard deviation** tính trên 50 episodes/cặp.
+Cả hai biểu đồ được trích xuất từ TensorBoard training logs, mỗi seed có **51 logged points** ở mỗi metric, từ khoảng **20.000 tới 10.000.000 environment steps**. Các chuỗi được căn chỉnh **bằng nội suy tuyến tính chỉ trong miền chung**, rồi tính mean và sample std (`ddof=1`) **qua ba seeds**, chứ không phải độ lệch chuẩn của reward 100 episodes/cặp. Dữ liệu và provenance: `results/evaluation/v2/learning_curve_mean_std.csv`, `learning_curve_sources.json`. Shaped reward dùng để theo dõi quá trình học; **cross-play score vẫn là sparse reward**.
 
-### 4.1. Self-Play (SP × SP)
+## 4. Evaluation v2: Kết quả 1.800 episodes
 
-| Cặp | Mean reward | Std reward | Episodes |
+### 4.1. Thống kê đầy đủ
+
+| Mode | Player 0 | Player 1 | Mean | Std | Bootstrap CI 95% | Unique rewards |
+|---|---|---|---:|---:|---|---:|
+| deterministic | Seed 1 | Seed 1 | 240.00 | 0.00 | [240.00, 240.00] | 1 |
+| deterministic | Seed 1 | Seed 2 | 240.00 | 0.00 | [240.00, 240.00] | 1 |
+| deterministic | Seed 1 | Seed 3 | 210.00 | 0.00 | [210.00, 210.00] | 1 |
+| deterministic | Seed 2 | Seed 1 | 240.00 | 0.00 | [240.00, 240.00] | 1 |
+| deterministic | Seed 2 | Seed 2 | 240.00 | 0.00 | [240.00, 240.00] | 1 |
+| deterministic | Seed 2 | Seed 3 | 240.00 | 0.00 | [240.00, 240.00] | 1 |
+| deterministic | Seed 3 | Seed 1 | 210.00 | 0.00 | [210.00, 210.00] | 1 |
+| deterministic | Seed 3 | Seed 2 | 20.00 | 0.00 | [20.00, 20.00] | 1 |
+| deterministic | Seed 3 | Seed 3 | 240.00 | 0.00 | [240.00, 240.00] | 1 |
+| stochastic | Seed 1 | Seed 1 | 239.60 | 2.81 | [239.00, 240.00] | 2 |
+| stochastic | Seed 1 | Seed 2 | 239.40 | 4.22 | [238.50, 240.00] | 2 |
+| stochastic | Seed 1 | Seed 3 | 214.60 | 14.66 | [211.70, 217.40] | 5 |
+| stochastic | Seed 2 | Seed 1 | 238.90 | 6.95 | [237.40, 240.00] | 4 |
+| stochastic | Seed 2 | Seed 2 | 235.70 | 28.82 | [229.00, 240.00] | 4 |
+| stochastic | Seed 2 | Seed 3 | 237.90 | 10.38 | [235.60, 239.60] | 4 |
+| stochastic | Seed 3 | Seed 1 | 215.50 | 17.25 | [212.00, 218.80] | 6 |
+| stochastic | Seed 3 | Seed 2 | 232.30 | 13.09 | [229.70, 234.80] | 3 |
+| stochastic | Seed 3 | Seed 3 | 239.80 | 2.00 | [239.40, 240.00] | 2 |
+
+Nguồn: `results/evaluation/v2/episode_rewards.csv` (1.800 dòng), `results/evaluation/v2/evaluation_summary_100.csv` (18 nhóm). `evaluation_summary.csv` là thống kê gốc từ Kaggle; file `_100.csv` bổ sung bootstrap CI 95%.
+
+### 4.2. So sánh deterministic–stochastic theo từng cặp có thứ tự
+
+| Player 0 × Player 1 | Deterministic mean | Stochastic mean | Δ (Stoch − Det) |
 |---|---:|---:|---:|
-| Seed 1 × Seed 1 | 240,00 | 0,00 | 50 |
-| Seed 2 × Seed 2 | 240,00 | 0,00 | 50 |
-| Seed 3 × Seed 3 | 240,00 | 0,00 | 50 |
+| Seed 1 × Seed 1 | 240.00 | 239.60 | -0.40 |
+| Seed 1 × Seed 2 | 240.00 | 239.40 | -0.60 |
+| Seed 1 × Seed 3 | 210.00 | 214.60 | +4.60 |
+| Seed 2 × Seed 1 | 240.00 | 238.90 | -1.10 |
+| Seed 2 × Seed 2 | 240.00 | 235.70 | -4.30 |
+| Seed 2 × Seed 3 | 240.00 | 237.90 | -2.10 |
+| Seed 3 × Seed 1 | 210.00 | 215.50 | +5.50 |
+| Seed 3 × Seed 2 | 20.00 | 232.30 | +212.30 |
+| Seed 3 × Seed 3 | 240.00 | 239.80 | -0.20 |
 
-Tất cả các cặp tự phối hợp của ba seeds đạt sparse reward 240 trong protocol deterministic đã chạy.
+**Các nhận xét chính:**
 
-### 4.2. Cross-play 3 × 3
+- **Seed 3 × Seed 2** thay đổi mạnh nhất: deterministic **20.00 ± 0.00**, stochastic **232.30 ± 13.09** (`Δ = +212.30`). Sampling action làm thay đổi hành vi phối hợp trong cặp này; cần phân tích trajectory trước khi kết luận cơ chế gây ra khác biệt.
+- Đảo thứ tự agent cho kết quả bất đối xứng: Seed 2 × Seed 3 deterministic = **240.00**, Seed 3 × Seed 2 = **20.00**. Vì vậy cần nêu rõ hàng/Player 0 và cột/Player 1 khi trình bày cross-play.
+- Ở deterministic, cả 9 cấu hình có **một giá trị reward duy nhất** trong 100 episodes (`std=0`, CI điểm). Điều này phù hợp với policy và khởi tạo cố định trong giao thức; **không chứng minh** tính ổn định trong môi trường thay đổi hoặc trước unseen partners.
+- Ở stochastic, variance không đồng đều; ví dụ Seed 2 × Seed 2 có **235.70 ± 28.82**. Mean cao không đồng nghĩa mọi episode đều đạt 240.
 
-Hàng là policy của **Player 0**, cột là policy của **Player 1**; thứ tự hai chính sách được giữ cố định trong từng phép đánh giá.
+Hiệu số bootstrap CI của từng cặp nằm trong `results/evaluation/v2/deterministic_vs_stochastic.csv`; không thay thế nó bằng kiểm định ý nghĩa thống kê chưa được thực hiện.
 
-| Player 0 \ Player 1 | Seed 1 | Seed 2 | Seed 3 |
-|---|---:|---:|---:|
-| **Seed 1** | 240 ± 0 | 240 ± 0 | 210 ± 0 |
-| **Seed 2** | 240 ± 0 | 240 ± 0 | 240 ± 0 |
-| **Seed 3** | 210 ± 0 | **20 ± 0** | 240 ± 0 |
+### 4.3. Cross-play heatmaps
 
-**Quan sát:**
+**Hàng = Player 0; cột = Player 1.** Mỗi ô ghi mean ± sample std trên 100 episodes.
 
-- Các cặp Self-Play trên đường chéo đều đạt 240.
-- Một số cặp Cross-play thấp hơn Self-Play, đặc biệt **Seed 3 (Player 0) × Seed 2 (Player 1) = 20**, trong khi thứ tự ngược lại đạt 240.
-- Cross-play trung bình trên toàn bộ 9 cặp có thứ tự là **208,89**; nếu chỉ xét 6 cặp khác seed là **193,33**.
-- Mỗi cặp có 50 reward được ghi lại và chỉ có **1 giá trị reward duy nhất** (`unique_rewards = 1`), nên sample standard deviation bằng 0. Kết quả này phù hợp với evaluation deterministic từ cùng trạng thái xuất phát, **không chứng minh** độ bền vững trước môi trường hoặc hành động stochastic.
+![Deterministic cross-play heatmap](../results/evaluation/v2/crossplay_heatmap_deterministic_100.png)
 
-Tính bất đối xứng giữa hai thứ tự agent là kết quả đáng chú ý và cần được xem xét thêm khi phân tích khả năng phối hợp với unseen partners.
+![Stochastic cross-play heatmap](../results/evaluation/v2/crossplay_heatmap_stochastic_100.png)
 
-### 4.3. Random × Random
+### 4.4. So sánh với Evaluation v1
 
-| Baseline | Episodes | Mean reward | Std reward | Min | Max |
-|---|---:|---:|---:|---:|---:|
-| Random × Random | 50 | **-0,80** | **2,74** | -10,00 | 0,00 |
+Lần Evaluation trước dùng **deterministic, 50 episodes/cặp**; các cặp Self-Play đều đạt 240 và ma trận cross-play ghi nhận các ô 210, 20 hoặc 240. v2 mở rộng lên **100 episodes/cặp trong hai chế độ**, giúp quan sát biến thiên khi sampling hành động. **Không gộp 50 episodes của v1 với 100 episodes của v2** để tính mean/CI.
 
-Hai agent chọn độc lập, đồng xác suất trong 6 primitive actions. Mô phỏng sử dụng trực tiếp `OvercookedGridworld` thuộc `overcooked_new`, horizon tối đa 400 steps, random seed 2026. Reward âm có thể xuất hiện khi môi trường áp dụng penalty; không nên mặc định sparse reward luôn không âm.
+Dữ liệu lịch sử: `results/evaluation/sp_selfplay.csv`, `crossplay_3x3.csv`, `crossplay_episodes.csv` (nếu đã lưu).
 
-**Lưu ý về so sánh:** Random × Random được đánh giá bằng script gọi trực tiếp MDP, còn MAPPO được đánh giá qua runner ZSC-Eval. Cần xác nhận các thiết lập order list, reward configuration, trạng thái ban đầu và điều kiện kết thúc tương đương trước khi diễn giải khoảng cách reward như một so sánh hoàn toàn kiểm soát được mọi biến.
+## 5. Random × Random: Xác minh reward âm
 
-## 5. Tài nguyên và giới hạn đo lường
+Ở baseline v1, hai agent độc lập chọn đều trên 6 primitive actions, seed `2026`, 50 episodes × 400 steps. Script random chạy **trực tiếp MDP** (khác với cross-play thông qua ZSC-Eval runner).
 
-Các file `resource_usage.csv` và `resource_usage.html` là tài liệu bổ trợ về cấu hình/giám sát tài nguyên đã tổng hợp. Báo cáo này **không đưa ra số đo CPU/RAM/GPU peak mới** khi chưa đối chiếu trực tiếp với các file nguồn. Thông tin GPU khả dụng không được trình bày thành GPU utilization thực tế. Nếu cần peak RSS/GPU memory chính xác cho từng run, phải đo bằng monitoring tương ứng.
+| Chỉ số | Kết quả |
+|---|---:|
+| Episodes | 50 |
+| Mean reward | **−0.80** |
+| Sample std | **2.7405** |
+| Min / Max | **−10 / 0** |
+| Episodes có reward −10 | **1, 5, 21, 36** (4/50 = 8%) |
+| Episodes có reward 0 | **46/50 = 92%** |
 
-## 6. Nhận xét và kết luận
+**Xác minh mã nguồn:** hàm `get_recipe_value()` trong `zsceval/envs/overcooked_new/src/overcooked_ai_py/mdp/overcooked_mdp.py` trả `−10` nếu một recipe được giao **không nằm trong `state.all_orders`**. File layout `cramped_room.layout` khai báo `start_all_orders` là recipe **3 hành**. Cơ chế này giải thích hợp lý các episodes nhận reward âm và loại trừ suy đoán rằng sparse reward bắt buộc không âm.
 
-Baseline E0 đã hoàn thành huấn luyện Self-Play cho **3 seeds × 10 triệu steps** và thu được learning curve, Self-Play, Cross-play 3 × 3 cùng Random × Random. Các Self-Play pairs đạt reward 240; tuy nhiên hiệu suất Cross-play không đồng đều, đặc biệt bất đối xứng giữa cặp Seed 2 và Seed 3 khi hoán đổi vị trí player. Đây là dấu hiệu cho thấy hiệu quả phối hợp với partner khác có thể phụ thuộc vào policy pairing và player role.
+**Giới hạn chứng cứ:** `random_episodes.csv` chỉ có tổng reward theo episode (episode, reward, steps), **không chứa timestep/action/recipe tại thời điểm giao soup**. Vì vậy ta xác nhận **episode nào nhận −10** và **cơ chế phạt trong source**, nhưng chưa thể chỉ ra chính xác hành động cụ thể nào gây phạt. Không cần chạy lại baseline để khẳng định các thống kê đã lưu; replay chi tiết chỉ cần nếu cô yêu cầu bằng chứng ở cấp timestep.
 
-Các hạn chế chính: evaluation deterministic từ trạng thái khởi tạo cố định khiến độ lệch chuẩn trong từng cặp bằng 0; đánh giá Random × Random được triển khai qua MDP trực tiếp; không có human evaluation; và một số chỉ số tài nguyên chưa được xác minh từ monitoring đầy đủ. Vì vậy chưa thể kết luận về khả năng tổng quát hóa sang người chơi hoặc tính ổn định trước các nhiễu ngẫu nhiên.
+**Dữ liệu:** `results/evaluation/random_baseline.csv` và `results/evaluation/random_episodes.csv` (copy file episode CSV vào repo nếu chưa có). Khi so sánh với MAPPO, cần lưu ý MDP baseline và runner evaluation chưa được chứng minh đồng nhất hoàn toàn mọi cấu hình.
 
-**Hướng mở rộng:** đánh giá stochastic và/hoặc nhiều trạng thái ban đầu khác nhau; kiểm tra reward theo từng player role; chuẩn hóa Random × Random với cùng một runner/config; lưu dữ liệu monitoring theo thời gian.
+## 6. Tính toàn vẹn checkpoint (SHA-256)
 
-## 7. Tệp kết quả và khả năng tái lập
+Đã hash **3 actor checkpoints** và **3 `policy_config.pkl`** từ file trên Windows; thuật toán SHA-256.
 
-Cấu trúc đề xuất trong repository:
+| Seed | Actor checkpoint SHA-256 | Policy config SHA-256 |
+|---|---|---|
+| Seed 1 | `df51024f143ba0205790f57f49479bd0d407624f96222087db8a800d8242929a` | `76886a1443e1f872c0d7cad2f9bce20ba9cc21603bed4743b18570a58e1ecf2e` |
+| Seed 2 | `f1de72086c93a7330d7526d0c202885daf698cfbdd7a796c485105606b6e16f9` | `eb0a942c4727cffc384f57a630155678ecf9b82a1c0e9c975283d265c4ab7462` |
+| Seed 3 | `ddc81dcdd9b07322caf424fc1ea62d75bf706d81d9ca6da8a025b2becb063a1b` | `a9b7a17a6e8df623de2bb75c2103109136d81d0aae7a1bf1112046afe7de0b5d` |
 
-```text
-E0_ZSC_Eval/
-├── reports/
-│   └── E0_Report.md
-└── results/
-    └── evaluation/
-        ├── learning_curve.png
-        ├── sp_selfplay.csv
-        ├── crossplay_3x3.csv
-        ├── random_baseline.csv
-        └── runtime_summary.csv
-```
+Machine-readable: `results/evaluation/v2/checkpoint_sha256.json` và `checkpoint_sha256.csv`. Các hash nhận được không chứng minh một mình tính tái lập; cần lưu cùng phiên bản code, config, environment và checkpoint bytes.
 
-Các tệp bổ trợ nên lưu giữ (nếu có): `learning_curve.csv`, `crossplay_episodes.csv`, `random_episodes.csv`, `resource_usage.csv`, `resource_usage.html`, `eval_crossplay.py`, `eval_random_random.py` và log/config/checkpoints. Riêng bản Cross-play đã chỉnh sửa script evaluation để cố định Player 0/Player 1 và lưu reward từng episode; cần giữ script này để tái lập đúng protocol.
+## 7. Scripts, thay đổi so với upstream và tái lập
 
-**Nguồn kết quả:** các log huấn luyện và bảng kết quả E0 do nhóm thực nghiệm tạo ra; thời gian ba seeds lấy từ `runtime_summary.csv`; các điểm evaluation lấy từ `sp_selfplay.csv`, `crossplay_3x3.csv` và `random_baseline.csv`.
+**Scripts cần lưu:**
+
+| File | Vai trò |
+|---|---|
+| `scripts/eval_crossplay_v2.py` | Bản patched ZSC-Eval evaluation script đã chạy trong Kaggle; cố định agent→player roles; xuất reward từng episode |
+| `scripts/complete_e0_v2.py` | Kiểm tra 1.800 rewards, tính thống kê/bootstrap/CI, bảng so sánh và heatmaps, hash checkpoint, cập nhật tài liệu |
+| `scripts/plot_learning_curves_v2.py` | Trích TensorBoard sparse + shaped, nội suy, vẽ mean ± std |
+| `scripts/verify_negative_reward.py` | Script hỗ trợ replay sâu Random × Random (tùy chọn; chưa chạy trong protocol đã báo cáo) |
+
+**Các thay đổi so với ZSC-Eval gốc** (commit `f940869afc42b688332a385892d8dbb57a190f95`):
+
+1. Sửa `eval.py` thành `eval_crossplay_v2.py`: thay mapping **đảo vai trò trong nửa số rollout threads** thành luôn `agent0 → Player 0`, `agent1 → Player 1`, đồng thời đồng bộ thứ tự featurization. Mục tiêu là đánh giá đúng **ordered pairs**.
+2. Nhận output per-episode từ `runner.evaluate_with_multi_policy()` và lưu `*_episodes.json` (sau đó tổng hợp `episode_rewards.csv`); upstream thông thường lưu giá trị tổng hợp.
+3. Chạy hai chế độ thông qua flag **sẵn có** `--eval_stochastic` (không phải huấn luyện mô hình mới); thêm lập trình hậu xử lý, heatmaps, bootstrap CI và hashes.
+4. **Không thay đổi** MAPPO training, kiến trúc actor, checkpoint hoặc luật reward/transition của Overcooked.
+
+Mô tả thay đổi và SHA-256 script: `results/evaluation/v2/eval_source_modifications.md`. Đây là **change description**, **chưa phải file `git diff` nguyên văn**. Notebook Evaluation v2: `e0-evaluation-fixed.ipynb` (nên lưu vào `notebooks/` trong repo nếu chưa có).
+
+**Đường dẫn sản phẩm chính** tính từ `E0_ZSC_Eval/`:
+
+- **Raw evaluation:** `results/evaluation/v2/episode_rewards.csv`, `evaluation_summary.csv`, các JSON và log cho từng cặp.
+- **Processed evaluation:** `results/evaluation/v2/evaluation_summary_100.csv`, `deterministic_vs_stochastic.csv`, `crossplay_heatmap_deterministic_100.png`, `crossplay_heatmap_stochastic_100.png`.
+- **Learning curves:** `results/evaluation/v2/learning_curve_sparse_mean_std.png`, `learning_curve_shaped_mean_std.png`, `learning_curve_mean_std.csv`, `learning_curve_sources.json`.
+- **Reproducibility:** `results/evaluation/v2/checkpoint_sha256.json`, `checkpoint_sha256.csv`, `evaluation_protocol_v2.json`, `eval_source_modifications.md`.
+- **Báo cáo:** `reports/E0_Report.md`; tài liệu hướng dẫn `README.md`.
+
+Tái lập hậu xử lý trên JupyterLab Windows: sử dụng `complete_e0_v2.py` với `E0_Evaluation_V2_Complete.zip` và TensorBoard logs/checkpoints gốc, **không cần huấn luyện hay chạy lại 1.800 episodes**. Cần lưu ý script này **tự chèn/cập nhật khối nội dung tự động** trong README/report; bản đã biên tập này không chứa khối đánh dấu nên nếu chạy lại sẽ bị chèn thêm nội dung và trùng lặp. **Sao lưu bản báo cáo trước khi tái chạy.**
+
+## 8. Kết luận, giới hạn và các bước còn lại
+
+E0 cho thấy 3 checkpoint MAPPO SP đạt mức sparse reward cao khi tự phối hợp, nhưng cross-play phụ thuộc vào **cặp chính sách, vai trò player và chế độ chọn action**. Trường hợp Seed 3 × Seed 2 biến đổi rất lớn giữa deterministic và stochastic là một phát hiện thực nghiệm cần phân tích sâu bằng trajectory; không phải bằng chứng trực tiếp về human adaptability.
+
+**Giới hạn:** (i) chỉ có 3 training seeds và cùng training setup, (ii) deterministic dùng start/protocol cố định nên lặp 100 episodes không tạo thêm đa dạng hành vi, (iii) bootstrap CI có điều kiện theo protocol hiện tại, (iv) baseline random chạy qua MDP trực tiếp, (v) pilot thiếu log gốc, và (vi) **chưa có human study**.

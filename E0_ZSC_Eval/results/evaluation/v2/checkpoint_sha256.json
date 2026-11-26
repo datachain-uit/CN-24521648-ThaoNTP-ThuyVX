@@ -1,0 +1,26 @@
+{
+  "hash_algorithm": "SHA-256",
+  "checkpoints": {
+    "seed1": {
+      "actor_path": "checkpoints\\seed1\\actor_periodic_10000000.pt",
+      "actor_bytes": 384730,
+      "actor_sha256": "df51024f143ba0205790f57f49479bd0d407624f96222087db8a800d8242929a",
+      "policy_config_path": "checkpoints\\seed1\\policy_config.pkl",
+      "policy_config_sha256": "76886a1443e1f872c0d7cad2f9bce20ba9cc21603bed4743b18570a58e1ecf2e"
+    },
+    "seed2": {
+      "actor_path": "checkpoints\\seed2\\actor_periodic_10000000.pt",
+      "actor_bytes": 384730,
+      "actor_sha256": "f1de72086c93a7330d7526d0c202885daf698cfbdd7a796c485105606b6e16f9",
+      "policy_config_path": "checkpoints\\seed2\\policy_config.pkl",
+      "policy_config_sha256": "eb0a942c4727cffc384f57a630155678ecf9b82a1c0e9c975283d265c4ab7462"
+    },
+    "seed3": {
+      "actor_path": "checkpoints\\seed3\\actor_periodic_10000000.pt",
+      "actor_bytes": 384730,
+      "actor_sha256": "ddc81dcdd9b07322caf424fc1ea62d75bf706d81d9ca6da8a025b2becb063a1b",
+      "policy_config_path": "checkpoints\\seed3\\policy_config.pkl",
+      "policy_config_sha256": "a9b7a17a6e8df623de2bb75c2103109136d81d0aae7a1bf1112046afe7de0b5d"
+    }
+  }
+}

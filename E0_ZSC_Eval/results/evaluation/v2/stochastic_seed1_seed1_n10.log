@@ -1,0 +1,18 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/kaggle/working/micromamba/envs/zsceval/lib/python3.9/site-packages/pygame/pkgdata.py:25: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_stream, resource_exists
+/kaggle/working/micromamba/envs/zsceval/lib/python3.9/site-packages/gym/envs/registration.py:595: UserWarning: [33mWARN: Overriding environment Overcooked-v0[0m
+  logger.warn(f"Overriding environment {id}")
+choose to use cpu...
+2026-11-25 15:33:34.470 +00:00 | INFO     | zsceval.runner.shared.base_runner:__init__:136 - Action space Discrete(6), Obs space (5, 4, 25), Share obs space (5, 4, 50)
+Pickle dump policy config at /root/ZSC/results/Overcooked/cramped_room/population/E0_cross_stochastic_seed1_seed1_n10/run1/policy_config.pkl
+2026-11-25 15:33:34.471 +00:00 | INFO     | __main__:main:198 - population_yaml_path: /kaggle/working/E0_evaluation_v2/population_3seeds.yml
+/kaggle/input/notebooks/tivinkhoghnh/e0-sp-seed1-10m/ZSC-Eval/zsceval/algorithms/r_mappo/algorithm/rMAPPOPolicy.py:157: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  self.actor.load_state_dict(torch.load(ckpt_path["actor"], map_location=self.device))
+2026-11-25 15:33:36.280 +00:00 | DEBUG    | zsceval.runner.shared.overcooked_runner:evaluate_with_multi_policy:509 - evaluate 3 policies with 10 episodes
+Evaluate with Population:   0%|          | 0/5 [00:00<?, ?it/s]Evaluate with Population:  20%|██        | 1/5 [00:01<00:06,  1.52s/it]Evaluate with Population:  40%|████      | 2/5 [00:03<00:04,  1.51s/it]Evaluate with Population:  60%|██████    | 3/5 [00:04<00:03,  1.51s/it]Evaluate with Population:  80%|████████  | 4/5 [00:06<00:01,  1.51s/it]Evaluate with Population: 100%|██████████| 5/5 [00:07<00:00,  1.51s/it]Evaluate with Population: 100%|██████████| 5/5 [00:07<00:00,  1.51s/it]
+2026-11-25 15:33:43.843 +00:00 | SUCCESS  | zsceval.runner.shared.overcooked_runner:evaluate_with_multi_policy:540 - eval average sparse rewards:
+{'either-seed1-eval_ep_sparse_r': '238.00', 'either-seed1-eval_ep_sparse_r-as_agent_0': '238.00', 'either-seed1-eval_ep_sparse_r-as_agent_1': '238.00', 'seed1-seed1-eval_ep_sparse_r': '238.00'}
+2026-11-25 15:33:43.844 +00:00 | DEBUG    | zsceval.runner.shared.overcooked_runner:evaluate_with_multi_policy:572 - dump eval_infos to /kaggle/working/E0_evaluation_v2/stochastic_seed1_seed1_n10.json

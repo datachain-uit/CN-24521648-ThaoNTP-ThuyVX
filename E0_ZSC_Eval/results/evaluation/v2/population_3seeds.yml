@@ -1,0 +1,15 @@
+seed1:
+  policy_config_path: /kaggle/input/notebooks/tivinkhoghnh/e0-sp-seed1-10m/E0_seed1/policy_config.pkl
+  model_path:
+    actor: /kaggle/input/notebooks/tivinkhoghnh/e0-sp-seed1-10m/E0_seed1/models/actor_periodic_10000000.pt
+  featurize_type: ppo
+seed2:
+  policy_config_path: /kaggle/input/notebooks/tivinkhoghnh/e0-sp-seed2-10m/E0_seed2/policy_config.pkl
+  model_path:
+    actor: /kaggle/input/notebooks/tivinkhoghnh/e0-sp-seed2-10m/E0_seed2/models/actor_periodic_10000000.pt
+  featurize_type: ppo
+seed3:
+  policy_config_path: /kaggle/input/notebooks/tivinkhoghnh/e0-sp-seed3-10m/E0_seed3/policy_config.pkl
+  model_path:
+    actor: /kaggle/input/notebooks/tivinkhoghnh/e0-sp-seed3-10m/E0_seed3/models/actor_periodic_10000000.pt
+  featurize_type: ppo

@@ -1,0 +1,57 @@
+{
+  "seed1_sparse": {
+    "n_observed_points": 51,
+    "min_step": 20000,
+    "max_step": 10000000,
+    "source_event_files": [
+      "C:\\Users\\Thao\\Desktop\\NCKH\\CN-24521648-ThaoNTP-ThuyVX\\E0_ZSC_Eval\\results\\seed1\\tensorboard_logs\\ep_sparse_r\\ep_sparse_r\\events.out.tfevents.1794496990.d2023dc735a2"
+    ]
+  },
+  "seed2_sparse": {
+    "n_observed_points": 51,
+    "min_step": 20000,
+    "max_step": 10000000,
+    "source_event_files": [
+      "C:\\Users\\Thao\\Desktop\\NCKH\\CN-24521648-ThaoNTP-ThuyVX\\E0_ZSC_Eval\\results\\seed2\\tensorboard_logs\\ep_sparse_r\\ep_sparse_r\\events.out.tfevents.1794561474.a2a130a24c93"
+    ]
+  },
+  "seed3_sparse": {
+    "n_observed_points": 51,
+    "min_step": 20000,
+    "max_step": 10000000,
+    "source_event_files": [
+      "C:\\Users\\Thao\\Desktop\\NCKH\\CN-24521648-ThaoNTP-ThuyVX\\E0_ZSC_Eval\\results\\seed3\\tensorboard_logs\\ep_sparse_r\\ep_sparse_r\\events.out.tfevents.1794580773.4fd213b27595"
+    ]
+  },
+  "seed1_shaped": {
+    "n_observed_points": 51,
+    "min_step": 20000,
+    "max_step": 10000000,
+    "source_event_files": [
+      "C:\\Users\\Thao\\Desktop\\NCKH\\CN-24521648-ThaoNTP-ThuyVX\\E0_ZSC_Eval\\results\\seed1\\tensorboard_logs\\ep_shaped_r\\ep_shaped_r\\events.out.tfevents.1794496990.d2023dc735a2"
+    ]
+  },
+  "seed2_shaped": {
+    "n_observed_points": 51,
+    "min_step": 20000,
+    "max_step": 10000000,
+    "source_event_files": [
+      "C:\\Users\\Thao\\Desktop\\NCKH\\CN-24521648-ThaoNTP-ThuyVX\\E0_ZSC_Eval\\results\\seed2\\tensorboard_logs\\ep_shaped_r\\ep_shaped_r\\events.out.tfevents.1794561474.a2a130a24c93"
+    ]
+  },
+  "seed3_shaped": {
+    "n_observed_points": 51,
+    "min_step": 20000,
+    "max_step": 10000000,
+    "source_event_files": [
+      "C:\\Users\\Thao\\Desktop\\NCKH\\CN-24521648-ThaoNTP-ThuyVX\\E0_ZSC_Eval\\results\\seed3\\tensorboard_logs\\ep_shaped_r\\ep_shaped_r\\events.out.tfevents.1794580773.4fd213b27595"
+    ]
+  },
+  "alignment": {
+    "method": "linear_interpolation_on_union_of_logged_steps_within_all_six_series_overlap",
+    "xmin": 20000,
+    "xmax": 10000000,
+    "n_grid_steps": 51,
+    "std_definition": "sample_std_across_3_seeds_ddof_1"
+  }
+}
