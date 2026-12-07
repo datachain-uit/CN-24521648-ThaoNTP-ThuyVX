@@ -1,6 +1,6 @@
 # Báo cáo E0 — MAPPO Self-Play và Cross-play trên Overcooked (ZSC-Eval)
 
-**Ngày cập nhật:** 26/11/2026  
+**Ngày cập nhật:** 07/12/2026 · **Đối chiếu:** Review 07 (04/12/2026)  
 **Môi trường:** Overcooked (`overcooked_version=new`, `cramped_room`)  
 **Thuật toán:** MAPPO Self-Play  
 **Quy mô:** 3 independent seeds × 10.000.000 environment steps/seed  
@@ -53,11 +53,17 @@ Tổng thời gian trên là **tổng thời lượng từng run**, không tự 
 
 ![Sparse learning curve](../results/evaluation/v2/learning_curve_sparse_mean_std.png)
 
+*Hình 1. Sparse reward ghi nhận từ **training rollouts** trên 3 seeds; đường biểu diễn mean, dải là **mean ± sample std giữa 3 seeds** (không phải CI evaluation).*
+
 ### 3.2. Shaped learning curve — ba seeds, mean ± std
 
 ![Shaped learning curve](../results/evaluation/v2/learning_curve_shaped_mean_std.png)
 
+*Hình 2. Shaped reward ghi nhận từ **training rollouts** trên 3 seeds; đường biểu diễn mean, dải là **mean ± sample std giữa 3 seeds**.*
+
 Cả hai biểu đồ được trích xuất từ TensorBoard training logs, mỗi seed có **51 logged points** ở mỗi metric, từ khoảng **20.000 tới 10.000.000 environment steps**. Các chuỗi được căn chỉnh **bằng nội suy tuyến tính chỉ trong miền chung**, rồi tính mean và sample std (`ddof=1`) **qua ba seeds**, chứ không phải độ lệch chuẩn của reward 100 episodes/cặp. Dữ liệu và provenance: `results/evaluation/v2/learning_curve_mean_std.csv`, `learning_curve_sources.json`. Shaped reward dùng để theo dõi quá trình học; **cross-play score vẫn là sparse reward**.
+
+**Lưu ý đọc hình (Review 07):** tại một vài mốc, đặc biệt gần 9 triệu steps, dải mean + std có thể vượt mốc 240. Đây là phép cộng thống kê mean và sample std trên **3 đường training rollout reward**, không phải phần thưởng đánh giá của một episode vượt ngưỡng 240.
 
 ## 4. Evaluation v2: Kết quả 1.800 episodes
 
@@ -100,14 +106,15 @@ Nguồn: `results/evaluation/v2/episode_rewards.csv` (1.800 dòng), `results/eva
 | Seed 3 × Seed 2 | 20.00 | 232.30 | +212.30 |
 | Seed 3 × Seed 3 | 240.00 | 239.80 | -0.20 |
 
-**Các nhận xét chính:**
+**Diễn giải theo Review 07 (04/12/2026):**
 
-- **Seed 3 × Seed 2** thay đổi mạnh nhất: deterministic **20.00 ± 0.00**, stochastic **232.30 ± 13.09** (`Δ = +212.30`). Sampling action làm thay đổi hành vi phối hợp trong cặp này; cần phân tích trajectory trước khi kết luận cơ chế gây ra khác biệt.
-- Đảo thứ tự agent cho kết quả bất đối xứng: Seed 2 × Seed 3 deterministic = **240.00**, Seed 3 × Seed 2 = **20.00**. Vì vậy cần nêu rõ hàng/Player 0 và cột/Player 1 khi trình bày cross-play.
-- Ở deterministic, cả 9 cấu hình có **một giá trị reward duy nhất** trong 100 episodes (`std=0`, CI điểm). Điều này phù hợp với policy và khởi tạo cố định trong giao thức; **không chứng minh** tính ổn định trong môi trường thay đổi hoặc trước unseen partners.
-- Ở stochastic, variance không đồng đều; ví dụ Seed 2 × Seed 2 có **235.70 ± 28.82**. Mean cao không đồng nghĩa mọi episode đều đạt 240.
+- **Lấy stochastic làm chuẩn đánh giá từ M1.** SP × SP đạt **239,6 / 235,7 / 239,8** tương ứng Seeds 1/2/3. Sáu ordered cross-play khác seed đạt từ **214,6 đến 239,4**.
+- **Seed 3 × Seed 2:** deterministic **20,0 ± 0,0**, stochastic **232,3 ± 13,09**; Δ = **+212,3**, bootstrap CI 95% của hiệu số **[209,7; 214,8]**. Sự chênh lệch mạnh phù hợp với giải thích **kẹt do lựa chọn argmax trong deterministic**, thay vì khẳng định xung đột quy ước cố hữu giữa hai chính sách. Để nhận diện cơ chế chính xác vẫn cần xem trajectory.
+- **Bất đối xứng theo vai trò giảm mạnh ở stochastic:** Seed 2 × Seed 3 = **237,9**, Seed 3 × Seed 2 = **232,3**, thay vì **240** và **20** ở deterministic.
+- **Khoảng cách cross-play còn nhất quán:** Seed 1 × Seed 3 = **214,6** và chiều đảo = **215,5**. Theo Review 07, đây là trường hợp lệch quy ước đáng chú ý hơn ô deterministic = 20; chưa có bằng chứng để quy kết nguyên nhân ở cấp hành động.
+- **Giới hạn diễn giải:** deterministic có 1 reward duy nhất trong mỗi cặp (100/100 episodes giống nhau), nên `std=0`/CI điểm chỉ phản ánh giao thức hiện tại. Stochastic thay đổi độ phân tán giữa các cặp; ví dụ Seed 2 × Seed 2 = **235,7 ± 28,82**. Bootstrap CI mô tả bất định có điều kiện trên protocol, không chứng minh khả năng phối hợp với người thật hoặc unseen partner đa dạng.
 
-Hiệu số bootstrap CI của từng cặp nằm trong `results/evaluation/v2/deterministic_vs_stochastic.csv`; không thay thế nó bằng kiểm định ý nghĩa thống kê chưa được thực hiện.
+Bảng hiệu số và bootstrap CI đầy đủ: `results/evaluation/v2/deterministic_vs_stochastic.csv`; không coi CI là kiểm định nhân quả cho cơ chế argmax.
 
 ### 4.3. Cross-play heatmaps
 
@@ -172,7 +179,7 @@ Machine-readable: `results/evaluation/v2/checkpoint_sha256.json` và `checkpoint
 3. Chạy hai chế độ thông qua flag **sẵn có** `--eval_stochastic` (không phải huấn luyện mô hình mới); thêm lập trình hậu xử lý, heatmaps, bootstrap CI và hashes.
 4. **Không thay đổi** MAPPO training, kiến trúc actor, checkpoint hoặc luật reward/transition của Overcooked.
 
-Mô tả thay đổi và SHA-256 script: `results/evaluation/v2/eval_source_modifications.md`. Đây là **change description**, **chưa phải file `git diff` nguyên văn**. Notebook Evaluation v2: `e0-evaluation-fixed.ipynb` (nên lưu vào `notebooks/` trong repo nếu chưa có).
+Mô tả thay đổi và SHA-256 script: `results/evaluation/v2/eval_source_modifications.md`. Đây là **change description**, **chưa phải file `git diff` nguyên văn**. Notebook Evaluation v2: [`notebooks/e0-evaluation-fixed.ipynb`](../notebooks/e0-evaluation-fixed.ipynb). Minh chứng dữ liệu/scripts E0 v2: [commit `5b05b40`](https://github.com/datachain-uit/CN-24521648-ThaoNTP-ThuyVX/commit/5b05b4031b9257b45ad32edd649e702d1b507ad1).
 
 **Đường dẫn sản phẩm chính** tính từ `E0_ZSC_Eval/`:
 

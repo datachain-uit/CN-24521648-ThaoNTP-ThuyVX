@@ -7,6 +7,7 @@
 Thí nghiệm E0 là baseline **MAPPO Self-Play** trên Overcooked (`overcooked_version=new`, layout `cramped_room`). Mục tiêu là kiểm tra quy trình huấn luyện/tái lập, khả năng Self-Play và hiệu quả **cross-play giữa các checkpoint từ ba seed**. Đây là **agent–agent evaluation**, không phải thí nghiệm với người thật, cũng không chứng minh tổng quát hóa sang unseen human partners.
 
 - **Nguồn gốc:** [sjtu-marl/ZSC-Eval](https://github.com/sjtu-marl/ZSC-Eval), commit `f940869afc42b688332a385892d8dbb57a190f95`.
+- **Minh chứng E0 v2:** [commit 5b05b40 (26/11/2026)](https://github.com/datachain-uit/CN-24521648-ThaoNTP-ThuyVX/commit/5b05b4031b9257b45ad32edd649e702d1b507ad1); [notebook E0 v2](notebooks/e0-evaluation-fixed.ipynb); [tóm tắt M0 nửa trang](reports/E0_M0_Summary.md).
 - **Training:** MAPPO Self-Play, seeds `1, 2, 3`, mỗi seed `10,000,000` environment steps, horizon `400`, `n_rollout_threads=50`, `ppo_epoch=15`.
 - **Hệ thống:** Kaggle, Python 3.9.23 (micromamba), PyTorch 2.5.1, CUDA 11.8. Kaggle phát hiện 2 × Tesla T4; **không khẳng định cả hai GPU đã được sử dụng**.
 - **Evaluation v2:** 9 *ordered pairs* (Player 0 × Player 1) × 2 chế độ (deterministic/stochastic) × 100 episodes = **1.800 episodes**; eval seed `2026`, 2 evaluation rollout threads, 400 steps/episode. Kết quả này **thay thế protocol 50 episodes cho mục đích báo cáo chính**, nhưng dữ liệu v1 vẫn giữ để truy xuất lịch sử.
@@ -27,9 +28,10 @@ Bảng dưới là **mean episodic sparse reward**; thứ tự cặp luôn là `
 | Seed 3 × Seed 2 | 20.00 | 232.30 | +212.30 |
 | Seed 3 × Seed 3 | 240.00 | 239.80 | -0.20 |
 
-- **Phát hiện nổi bật:** Seed 3 × Seed 2 đạt 20.00 ở deterministic nhưng 232.30 ở stochastic (**Δ = +212.30**). Đây là khác biệt giữa *hai chế độ chọn hành động trên cùng cặp checkpoint*, không được mặc nhiên diễn giải là mô hình cải thiện sau huấn luyện hay thích nghi tốt với con người.
-- Cùng cặp nhưng **đảo thứ tự player** có thể cho kết quả khác: Seed 2 × Seed 3 deterministic = 240.00, Seed 3 × Seed 2 = 20.00.
-- Deterministic cho `std=0` ở cả 9 cặp trong protocol hiện tại; không coi đây là bằng chứng robust trước thay đổi trạng thái khởi tạo hoặc partner.
+- **Stochastic là chế độ đánh giá chuẩn từ M1** theo Review 07 (04/12/2026): SP × SP đạt lần lượt **239,6 / 235,7 / 239,8**; cross-play khác seed dao động **214,6–239,4**.
+- **Seed 3 (Player 0) × Seed 2 (Player 1):** deterministic **20,0**, stochastic **232,3**; hiệu số **+212,3** với bootstrap CI 95% **[209,7; 214,8]**. Kết quả **phù hợp với hiện tượng kẹt ở lựa chọn argmax**, không nên diễn giải ô 20 thành xung đột quy ước bền vững; chưa có trajectory cấp timestep để kết luận nguyên nhân một cách trực tiếp.
+- **Bất đối xứng giảm rõ rệt trong stochastic:** Seed 2 × Seed 3 đạt **237,9**, chiều ngược lại đạt **232,3**, trong khi deterministic lần lượt **240** và **20**. Chênh lệch cross-play còn nhất quán ở cặp Seed 1 ↔ Seed 3 (**214,6** và **215,5**), là trường hợp đáng lưu ý để nghiên cứu thêm về khác biệt quy ước.
+- Deterministic cho `std=0` ở cả 9 cặp do giao thức với hành động argmax và trạng thái đầu cố định; không chứng minh độ bền vững trước partner/trạng thái mới.
 
 **Thống kê đầy đủ (18 nhóm):** `results/evaluation/v2/evaluation_summary_100.csv` gồm mean, sample std (`ddof=1`), percentile bootstrap CI 95% (10.000 resamples) và số giá trị reward phân biệt; bảng chênh lệch + CI ở `deterministic_vs_stochastic.csv`. Reward từng episode được lưu trong `episode_rewards.csv` (**1.800 dòng**).
 
@@ -40,7 +42,7 @@ Bảng dưới là **mean episodic sparse reward**; thứ tự cặp luôn là `
 - [Deterministic cross-play heatmap](results/evaluation/v2/crossplay_heatmap_deterministic_100.png)
 - [Stochastic cross-play heatmap](results/evaluation/v2/crossplay_heatmap_stochastic_100.png)
 
-Hai learning curves được trích xuất từ TensorBoard (51 điểm/seed/metric, khoảng 20.000–10.000.000 steps); các chuỗi được **nội suy tuyến tính trên miền steps giao nhau**, sau đó tính mean ± sample std **qua ba seed**, không phải CI của rewards từng episode. Chi tiết điểm nguồn/căn chỉnh: `results/evaluation/v2/learning_curve_sources.json`; dữ liệu vẽ: `learning_curve_mean_std.csv`.
+**Chú thích learning curves (sparse và shaped):** Tung độ là **reward ghi nhận trong các training rollouts** từ TensorBoard, **không phải reward của Evaluation v2**. Mỗi đường thể hiện trung bình trên **3 training seeds**, vùng tô là **mean ± sample std giữa 3 seed**, với 51 điểm/seed/metric được căn chỉnh bằng nội suy tuyến tính trong miền steps giao nhau (20.000–10.000.000 steps). Vùng mean + std có thể vượt **240** quanh 9 triệu steps vì đó là dải thống kê giữa các seed, **không có nghĩa một episode evaluation đã vượt giới hạn 240**. Dữ liệu vẽ: `learning_curve_mean_std.csv`; provenance: `learning_curve_sources.json`.
 
 ## 3. Random × Random (baseline v1)
 
@@ -55,7 +57,8 @@ Hai learning curves được trích xuất từ TensorBoard (51 điểm/seed/met
 ```text
 E0_ZSC_Eval/
 ├── README.md
-├── notebooks/                       # training/evaluation notebooks (giữ file thực tế đã chạy)
+├── notebooks/
+│   └── e0-evaluation-fixed.ipynb    # notebook E0 v2 đã chạy, 1.800 episodes
 ├── configs/                         # environment.yml, freeze, hệ thống
 ├── checkpoints/
 │   ├── seed1/                       # actor_periodic_10000000.pt, policy_config.pkl
@@ -91,7 +94,7 @@ E0_ZSC_Eval/
     └── E0_Report.md
 ```
 
-*Các mục trong sơ đồ là đường dẫn cần lưu trữ; kiểm tra file thực sự tồn tại trước khi commit. Các log `*.json`, `*.log` và checkpoint nằm tại thư mục con tương ứng.*
+*Các file JSON/log và checkpoint được lưu theo layout và seed trong các thư mục tương ứng.*
 
 ## 5. Khả năng tái lập và thay đổi so với ZSC-Eval gốc
 
@@ -108,7 +111,6 @@ E0_ZSC_Eval/
 - Ba seed huấn luyện không tương đương với 100 partners độc lập; 100 episodes cùng checkpoint/eval seed không xác nhận generalization sang unseen humans.
 - CI bootstrap chỉ mô tả biến thiên reward của **protocol hiện tại**, không phải khoảng tin cậy cho chất lượng phối hợp với mọi đối tác.
 - Pilot 1M đã được báo cáo runtime **18,53 phút**, nhưng log gốc không còn đầy đủ; không xem là bằng chứng đo lại.
-- Trước khi push, kiểm tra có đủ **PNG, CSV, notebook v2, patched eval script**, và copy `random_episodes.csv` từ bản đã lưu về đúng vị trí nếu chưa có.
 - Không commit token, `kaggle.json` hay dữ liệu nhạy cảm; dùng Git LFS hoặc kho artifact ngoài Git nếu checkpoint quá lớn.
 
 ## 7. Tài liệu
