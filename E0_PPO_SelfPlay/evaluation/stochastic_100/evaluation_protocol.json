@@ -1,0 +1,105 @@
+{
+  "source_commit": "f940869afc42b688332a385892d8dbb57a190f95",
+  "e0_evaluator_sha256": "59c48e9bb5959145257e40ebcfcec32fb01b0100cf33b72d44cb12dff3b9292d",
+  "driver_sha256": "c484f6fd7499fd17b5518af6ed0fdc47116bdc0bf900003ad1ae329a4ac10b84",
+  "layouts": [
+    "random0",
+    "random1",
+    "unident_s"
+  ],
+  "overcooked_version": "old",
+  "mode": "stochastic",
+  "algorithm_name": "population",
+  "algorithm_type": "co-play",
+  "episode_length": 400,
+  "episodes_per_pair": 100,
+  "eval_seed": 2026,
+  "n_eval_rollout_threads": 2,
+  "device": "cpu",
+  "ordered_pairs": [
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      3,
+      3
+    ]
+  ],
+  "smoke": false,
+  "role_mapping": "agent0 player0 / agent1 player1",
+  "checkpoint_hashes": {
+    "random0": {
+      "seed1": {
+        "actor_sha256": "4ee61f2439831cdd9a2f9299f391b19a922b8fabbfafb2e821e3234b1549d722",
+        "policy_config_sha256": "2d7f80fecc17703f1ceb7604d39b5347b445292d7d0af894cc09bc0578137427"
+      },
+      "seed2": {
+        "actor_sha256": "f0ea0bcf662174847298850372ae5625fa7ca6ae5f04a6b726544eb7b9b47e5b",
+        "policy_config_sha256": "2e77eb3741ec2aba1152b194714a943770135bf62a87ce962e76af0134e0d0d4"
+      },
+      "seed3": {
+        "actor_sha256": "6d9a6f7816ca1b7bf704002d63f34e8a3ca3652cc14fcfbdc82979b70d953b71",
+        "policy_config_sha256": "dc7eededb85fff101abe5e32adf365160cbb823b2bd8bd68abf85adbaf4239af"
+      }
+    },
+    "random1": {
+      "seed1": {
+        "actor_sha256": "d938fff9ae90146b5e9a6e30875eb27ecc8ac2af331e38d2c7e0ff7867d8a01e",
+        "policy_config_sha256": "aaa20394d29608b9469d2d69d712509b05cd3db506f39eeaea9d4936868b03ea"
+      },
+      "seed2": {
+        "actor_sha256": "81bff988136eeb836db842401b7c2f9505879f6405ece21a78bbdfb4573e9d72",
+        "policy_config_sha256": "16395400cc0a06d4f1ada8d16369bc2d13a632ea4ae6c2ab4c0978a869090139"
+      },
+      "seed3": {
+        "actor_sha256": "7238bfaf373ee1d1ce6004b7b31818f57d2291a67b41964f99f73613138d8769",
+        "policy_config_sha256": "28fd7d7d8db921592154fa27fe83bacc33132d47062734048d2b3b36041d8219"
+      }
+    },
+    "unident_s": {
+      "seed1": {
+        "actor_sha256": "388336d93d6d22d3afa8dd4a458344f619a71fcc56c32474ec384720ac0a819b",
+        "policy_config_sha256": "08da4addf6195767da208ce17a06e8c63c61cf337f7b4e90236d2cacfc59bb95"
+      },
+      "seed2": {
+        "actor_sha256": "cbd3b51602ae7f114f4bc57b0e184f7fcd281944ffc10647705a0d89bd64491c",
+        "policy_config_sha256": "f9dc64af8183cd2bbfe247078d642137cf7bc2f842fc7dc8e97e6f7a296dabbf"
+      },
+      "seed3": {
+        "actor_sha256": "2b129b84fb07af07dd83555e9d77b7ba7d09f5de5ac99eb18f5553473adca955",
+        "policy_config_sha256": "22f70b3e59c3226165dc7f39255050cd900a413c130b7f8c4cb997c635fd802a"
+      }
+    }
+  },
+  "std": "sample, ddof=1",
+  "bootstrap": "percentile 95% CI, 10000 resamples"
+}

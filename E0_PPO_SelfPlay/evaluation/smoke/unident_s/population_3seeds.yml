@@ -1,0 +1,15 @@
+seed1:
+  policy_config_path: /mnt/c/Users/Thao/Desktop/NCKH/CN-24521648-ThaoNTP-ThuyVX/E0_PPO_SelfPlay/unident_s/seed1/policy_config.pkl
+  model_path:
+    actor: /mnt/c/Users/Thao/Desktop/NCKH/CN-24521648-ThaoNTP-ThuyVX/E0_PPO_SelfPlay/unident_s/seed1/models/actor_periodic_10000000.pt
+  featurize_type: ppo
+seed2:
+  policy_config_path: /mnt/c/Users/Thao/Desktop/NCKH/CN-24521648-ThaoNTP-ThuyVX/E0_PPO_SelfPlay/unident_s/seed2/policy_config.pkl
+  model_path:
+    actor: /mnt/c/Users/Thao/Desktop/NCKH/CN-24521648-ThaoNTP-ThuyVX/E0_PPO_SelfPlay/unident_s/seed2/models/actor_periodic_10000000.pt
+  featurize_type: ppo
+seed3:
+  policy_config_path: /mnt/c/Users/Thao/Desktop/NCKH/CN-24521648-ThaoNTP-ThuyVX/E0_PPO_SelfPlay/unident_s/seed3/policy_config.pkl
+  model_path:
+    actor: /mnt/c/Users/Thao/Desktop/NCKH/CN-24521648-ThaoNTP-ThuyVX/E0_PPO_SelfPlay/unident_s/seed3/models/actor_periodic_10000000.pt
+  featurize_type: ppo

@@ -1,0 +1,7 @@
+layout,layout_label,mode,seed_a,seed_b,pair_type,n_episodes,mean,std,bootstrap_ci95_low,bootstrap_ci95_high,n_unique_rewards
+random0,Forced Coordination,stochastic,1,1,SP,2,220.0,0.0,220.0,220.0,1
+random0,Forced Coordination,stochastic,1,2,XP,2,220.0,0.0,220.0,220.0,1
+random1,Coordination Ring,stochastic,1,1,SP,2,320.0,0.0,320.0,320.0,1
+random1,Coordination Ring,stochastic,1,2,XP,2,260.0,28.284271247461902,240.0,280.0,2
+unident_s,Asymmetric Advantages,stochastic,1,1,SP,2,490.0,14.142135623730951,480.0,500.0,2
+unident_s,Asymmetric Advantages,stochastic,1,2,XP,2,470.0,42.42640687119285,440.0,500.0,2

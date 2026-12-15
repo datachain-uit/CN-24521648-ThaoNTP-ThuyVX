@@ -1,0 +1,24 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/home/phowrgaf/miniconda3/envs/zsceval/lib/python3.9/site-packages/pygame/pkgdata.py:25: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_stream, resource_exists
+/home/phowrgaf/miniconda3/envs/zsceval/lib/python3.9/site-packages/gym/envs/registration.py:595: UserWarning: [33mWARN: Overriding environment Overcooked-v0[0m
+  logger.warn(f"Overriding environment {id}")
+choose to use cpu...
+Recomputing planner due to:Recomputing planner due to: [Errno 2] No such file or directory: '/home/phowrgaf/ZSC-Eval/zsceval/envs/overcooked/overcooked_ai_py/data/planners/random1_am.pkl' 
+Computing MediumLevelPlanner to be saved in /home/phowrgaf/ZSC-Eval/zsceval/envs/overcooked/overcooked_ai_py/data/planners/random1_am.pkl[Errno 2] No such file or directory: '/home/phowrgaf/ZSC-Eval/zsceval/envs/overcooked/overcooked_ai_py/data/planners/random1_am.pkl'
+
+Computing MediumLevelPlanner to be saved in /home/phowrgaf/ZSC-Eval/zsceval/envs/overcooked/overcooked_ai_py/data/planners/random1_am.pkl
+It took 0.24448251724243164 seconds to create mlp
+It took 0.25061750411987305 seconds to create mlp
+2026-12-15 13:08:46.080 | INFO     | zsceval.runner.shared.base_runner:__init__:136 - Action space Discrete(6), Obs space (5, 5, 20), Share obs space (5, 5, 40)
+Pickle dump policy config at /home/phowrgaf/ZSC/results/Overcooked/random1/population/Task9_random1_stochastic_seed1_seed1_n2/run1/policy_config.pkl
+2026-12-15 13:08:46.082 | INFO     | __main__:main:198 - population_yaml_path: /mnt/c/Users/Thao/Desktop/NCKH/CN-24521648-ThaoNTP-ThuyVX/E0_PPO_SelfPlay/evaluation/smoke/random1/population_3seeds.yml
+/home/phowrgaf/ZSC-Eval/zsceval/algorithms/r_mappo/algorithm/rMAPPOPolicy.py:157: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  self.actor.load_state_dict(torch.load(ckpt_path["actor"], map_location=self.device))
+2026-12-15 13:08:47.244 | DEBUG    | zsceval.runner.shared.overcooked_runner:evaluate_with_multi_policy:509 - evaluate 3 policies with 2 episodes
+Evaluate with Population:   0%|          | 0/1 [00:00<?, ?it/s]Evaluate with Population: 100%|██████████| 1/1 [00:00<00:00,  1.02it/s]Evaluate with Population: 100%|██████████| 1/1 [00:00<00:00,  1.02it/s]
+2026-12-15 13:08:48.232 | SUCCESS  | zsceval.runner.shared.overcooked_runner:evaluate_with_multi_policy:540 - eval average sparse rewards:
+{'either-seed1-eval_ep_sparse_r': '320.00', 'either-seed1-eval_ep_sparse_r-as_agent_0': '320.00', 'either-seed1-eval_ep_sparse_r-as_agent_1': '320.00', 'seed1-seed1-eval_ep_sparse_r': '320.00'}
+2026-12-15 13:08:48.233 | DEBUG    | zsceval.runner.shared.overcooked_runner:evaluate_with_multi_policy:572 - dump eval_infos to /mnt/c/Users/Thao/Desktop/NCKH/CN-24521648-ThaoNTP-ThuyVX/E0_PPO_SelfPlay/evaluation/smoke/random1/stochastic_seed1_seed1_n2.json

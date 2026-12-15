@@ -1,0 +1,13 @@
+layout,layout_label,mode,seed_a,seed_b,pair_type,episode,sparse_reward
+random0,Forced Coordination,stochastic,1,1,SP,1,220.0
+random0,Forced Coordination,stochastic,1,1,SP,2,220.0
+random0,Forced Coordination,stochastic,1,2,XP,1,220.0
+random0,Forced Coordination,stochastic,1,2,XP,2,220.0
+random1,Coordination Ring,stochastic,1,1,SP,1,320.0
+random1,Coordination Ring,stochastic,1,1,SP,2,320.0
+random1,Coordination Ring,stochastic,1,2,XP,1,280.0
+random1,Coordination Ring,stochastic,1,2,XP,2,240.0
+unident_s,Asymmetric Advantages,stochastic,1,1,SP,1,500.0
+unident_s,Asymmetric Advantages,stochastic,1,1,SP,2,480.0
+unident_s,Asymmetric Advantages,stochastic,1,2,XP,1,440.0
+unident_s,Asymmetric Advantages,stochastic,1,2,XP,2,500.0
