@@ -1,0 +1,354 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-14T15:54:15.759146+00:00",
+  "layout": "random1",
+  "layout_label": "Coordination Ring",
+  "seed": 3,
+  "smoke": false,
+  "target_environment_steps": 10000000,
+  "n_rollout_threads": 50,
+  "eval_mode": "stochastic",
+  "n_eval_episodes_during_training": 100,
+  "final_crossplay_protocol": "3x3 ordered pairs, >=100 episodes/pair, stochastic (after all seeds)",
+  "overcooked_version": "old",
+  "framework": "ZSC-Eval",
+  "algorithm": "MAPPO Self-Play",
+  "expected_source_commit": "f940869afc42b688332a385892d8dbb57a190f95",
+  "observed_source_commit": "f940869afc42b688332a385892d8dbb57a190f95",
+  "train_entrypoint_sha256": "918814dc674df4ff1ec8ea77c37665f3856d7b2745e5605ad35ca007ddeafb73",
+  "python": "/home/aclab/task9-runtime/micromamba/envs/zsceval/bin/python3.9",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "command": [
+    "/home/aclab/task9-runtime/micromamba/envs/zsceval/bin/python3.9",
+    "-u",
+    "train/train_sp.py",
+    "--env_name",
+    "Overcooked",
+    "--algorithm_name",
+    "mappo",
+    "--experiment_name",
+    "sp_task9_random1_seed3",
+    "--layout_name",
+    "random1",
+    "--num_agents",
+    "2",
+    "--seed",
+    "3",
+    "--n_training_threads",
+    "1",
+    "--n_rollout_threads",
+    "50",
+    "--dummy_batch_size",
+    "2",
+    "--num_mini_batch",
+    "1",
+    "--episode_length",
+    "400",
+    "--num_env_steps",
+    "10000000",
+    "--reward_shaping_horizon",
+    "100000000",
+    "--overcooked_version",
+    "old",
+    "--ppo_epoch",
+    "15",
+    "--entropy_coefs",
+    "0.2",
+    "0.05",
+    "0.01",
+    "--entropy_coef_horizons",
+    "0",
+    "5000000",
+    "10000000",
+    "--cnn_layers_params",
+    "32,3,1,1 64,3,1,1 32,3,1,1",
+    "--use_recurrent_policy",
+    "--use_proper_time_limits",
+    "--save_interval",
+    "25",
+    "--log_interval",
+    "10",
+    "--use_eval",
+    "--eval_interval",
+    "20",
+    "--n_eval_rollout_threads",
+    "10",
+    "--eval_episodes",
+    "100",
+    "--eval_stochastic",
+    "--use_wandb"
+  ],
+  "run_root": "/home/aclab/task9-seed3/SP_3Layouts_Task9/training/random1/seed3",
+  "completed_at_utc": "2026-12-14T17:02:25.458705+00:00",
+  "runtime_seconds": 4089.7,
+  "exit_code": 0,
+  "actor_checkpoints": [
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_100000.pt",
+      "size_bytes": 419818,
+      "sha256": "43680a60bf317dcbe6516caef3e3829e1e247e37bf7b58e7b152280db5f79e84"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_10000000.pt",
+      "size_bytes": 419930,
+      "sha256": "7238bfaf373ee1d1ce6004b7b31818f57d2291a67b41964f99f73613138d8769"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_1020000.pt",
+      "size_bytes": 419906,
+      "sha256": "a00e75f72175e0f4541b6a7e116fd192bbe176e7694ab4adb06a8bf5faebd307"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_1120000.pt",
+      "size_bytes": 419906,
+      "sha256": "ee392f9d63490318d2817c935fe2955a34ebacc67289e0b1609a907dfc0f9bb3"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_1220000.pt",
+      "size_bytes": 419906,
+      "sha256": "291539a1df257aab22972325afc0bdb2d75fe7e64f396ac7c468d136078f7b6b"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_1320000.pt",
+      "size_bytes": 419906,
+      "sha256": "b938b646993c07ae86e89b0d019d4738311fb9eac97f16b43efc665017ca1963"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_140000.pt",
+      "size_bytes": 419818,
+      "sha256": "8708036dd2844f59ba0ee40f5d6e50dad5b0071a9444b86325c5e707df5e487d"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_1420000.pt",
+      "size_bytes": 419906,
+      "sha256": "50464363419291a111b38abb1cca4083cf1a92c9bffc903d607628eae21c6504"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_1520000.pt",
+      "size_bytes": 419906,
+      "sha256": "bc538f274081ff4f299540e85e649a5f80a7db03aefbea5cf325430a0c20bcc1"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_1620000.pt",
+      "size_bytes": 419906,
+      "sha256": "e1119835714339342ad464532e725a8ff07b958645d82c4d236c385e85d28e0c"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_1720000.pt",
+      "size_bytes": 419906,
+      "sha256": "a711d88326f7b147e03803df3ecba640dddf3d6495f3cbe424ebae28e68ada86"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_180000.pt",
+      "size_bytes": 419818,
+      "sha256": "54a16c8747798648b16bd43e04b58d0cbd655cff3403c236fdf1d2371eadae30"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_1820000.pt",
+      "size_bytes": 419906,
+      "sha256": "d56cc4c4c36a51b1a1d2c28a9ee721b9b9fd9166616a6dc72b4bc476b72eb0f3"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_1920000.pt",
+      "size_bytes": 419906,
+      "sha256": "251bd90e114e52f6c0e14cc760343ea49183cd1dbc46cd2ccad343ec688101db"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_20000.pt",
+      "size_bytes": 419794,
+      "sha256": "5d8554ba64cd14ce5bc9bd0e1f6e379d32cf1f979681399c9c2467b566ce6623"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_2020000.pt",
+      "size_bytes": 419906,
+      "sha256": "31f53d86a3ad76e6d8ec53bb58547264aaa971a06075fc908db8f66309696c4d"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_220000.pt",
+      "size_bytes": 419818,
+      "sha256": "06e91272e74e3c116b4e449e825e41dee3dd139003baaece9078ee02dbed727f"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_2520000.pt",
+      "size_bytes": 419906,
+      "sha256": "6fcfe4c7a5c00376d68c376fa8b3bf5e46f63280e0f60d8d346e5778af6f5379"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_260000.pt",
+      "size_bytes": 419818,
+      "sha256": "f80479bd5d93ba47dc0eac4b469b666c4b95d1700069fbf195948ced4df77592"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_300000.pt",
+      "size_bytes": 419818,
+      "sha256": "1fe4ac7d8c402096c23676b9aa403a5ad88f44a73926fab4e6b0e184e5683182"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_3020000.pt",
+      "size_bytes": 419906,
+      "sha256": "3be363f1c720e53b38ae5a2e5503e833fda26a5e3e5aaf1b3d2bde0e8d27cdfe"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_340000.pt",
+      "size_bytes": 419818,
+      "sha256": "381f1b5215238ee59f2d917d82595a6f977c1380b125ad698db748775c1b3457"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_3520000.pt",
+      "size_bytes": 419906,
+      "sha256": "2ea6f1679dc738b56b4ea93094e70dbbddf558d3c401fbee9a4265b692d06f32"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_380000.pt",
+      "size_bytes": 419818,
+      "sha256": "21c1b6d7b269e32ba180bf6544e3ba063fc5580b1c43046cb7aac88967378a6f"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_4020000.pt",
+      "size_bytes": 419906,
+      "sha256": "dda942e955de47d31579dce147e625cc5ecafbd15f946b5bff9d4c8b288393c0"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_420000.pt",
+      "size_bytes": 419818,
+      "sha256": "e85f17621858351bf3271d7e00296c2068f962865a4753c59a5806fa36c119cb"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_4520000.pt",
+      "size_bytes": 419906,
+      "sha256": "bba70f332132dc1cf236af14a01bd8afb5eb05877bbaa7da3a7cfca047a04afe"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_460000.pt",
+      "size_bytes": 419818,
+      "sha256": "d14aedbfe3cb943e1d18880b02d2927832c7623fd90569cd2db735c541bef720"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_500000.pt",
+      "size_bytes": 419818,
+      "sha256": "e67caf6351d9aea1af1267d1e5b677911cf53404236fcc9ae2237dac6d3e06d0"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_5020000.pt",
+      "size_bytes": 419906,
+      "sha256": "216ca09490d2ce32c33ecfd2f2659c9cca8d0c4207939bd56201eae4e116c245"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_540000.pt",
+      "size_bytes": 419818,
+      "sha256": "8c294856eca8b001b40ff400703113953cc293b5247ec0f86440985e66a83216"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_5520000.pt",
+      "size_bytes": 419906,
+      "sha256": "d131822dab23e92179fcaead8deff0eb96e447c2b568bc06f0a867bb9bff2968"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_580000.pt",
+      "size_bytes": 419818,
+      "sha256": "76923a142ea52bdaf74aa0959325e27906f1b4dca19d379afa7fa4a6dbdc434d"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_60000.pt",
+      "size_bytes": 419794,
+      "sha256": "9ee98ceee20cd58e35dccf7652016ed4856463813005b937b4510c0c0c49cb72"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_6020000.pt",
+      "size_bytes": 419906,
+      "sha256": "fa3e8e2bdae94abf4992c590e8aeabb28739390e02cbd95e499647027eae0648"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_620000.pt",
+      "size_bytes": 419818,
+      "sha256": "4911147866eb9e7b0d86e4f5d391d2bd5f110f3fd8fb7ea672cb85d9438ba9db"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_6520000.pt",
+      "size_bytes": 419906,
+      "sha256": "d8c44972c8cb850240ad8d5c74fda35f155e480b78facb783bcf9e03d6a1c16e"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_660000.pt",
+      "size_bytes": 419818,
+      "sha256": "01a225505a2006889193392a10586856d8c06520f246151e44957630322993e8"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_700000.pt",
+      "size_bytes": 419818,
+      "sha256": "8eafe80e3bed455cbb84d5b1014200b0b85774e8f0f61ef5b8586922461ee0df"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_7020000.pt",
+      "size_bytes": 419906,
+      "sha256": "adf0fdcaf0e50540914c1e404b0042ca2413b25fc2e29a3e1f253c731365baed"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_740000.pt",
+      "size_bytes": 419818,
+      "sha256": "845e26449f045d49b97926ca6d2a11099ba17afab1e47b06dc283a69ec93fa9a"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_7520000.pt",
+      "size_bytes": 419906,
+      "sha256": "4cdc32fb27ccbbc9abf9a5efcb2de82a63d4cc998d74ece0147b0c7818f1954d"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_780000.pt",
+      "size_bytes": 419818,
+      "sha256": "479c2a9f559dd8e7db96ff88ebe76d21cf2f9713a5cb8828150633d677bd112b"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_8020000.pt",
+      "size_bytes": 419906,
+      "sha256": "8b515eba6f66125c3035c4b6f6107cecb7d41be2d0379324b0a34491d13fc5a2"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_820000.pt",
+      "size_bytes": 419818,
+      "sha256": "aa67ea870e7655ab47fa76c33503d64949cc88c9f7b02bfe4f21f61ae962dcdc"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_8520000.pt",
+      "size_bytes": 419906,
+      "sha256": "e7b2d88e0d8c88888d2ad62f19ecdd57f2c0832c9eef6759f1da372fda93834e"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_860000.pt",
+      "size_bytes": 419818,
+      "sha256": "c448ddc9a8cfd917d2a6390fe93aecc8940467d3fb653980e4f96e76c97f64c5"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_900000.pt",
+      "size_bytes": 419818,
+      "sha256": "61f23ec0b7d276216c890c964c58be6b05994ba38c6572250b1a12540c743006"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_9020000.pt",
+      "size_bytes": 419906,
+      "sha256": "ab535b7162f7ea7c0bfdb708a02d5136521833fed02aef76a32beef119555d2c"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_940000.pt",
+      "size_bytes": 419818,
+      "sha256": "dcd2e6e2d8af38e6329c8d8edf1b0b5aa0018f88bd74feb62b435f6623c4a8cb"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_9520000.pt",
+      "size_bytes": 419906,
+      "sha256": "b1298a82a1807c3c0e0c496791dbe2ecf353244a199560928b3cd3c215d0472d"
+    },
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/models/actor_periodic_980000.pt",
+      "size_bytes": 419818,
+      "sha256": "1dbba4f1ca71ddf2cadd1612c29f6a88695521fa4bc0fb56a4880ef2ce1640af"
+    }
+  ],
+  "policy_configs": [
+    {
+      "path": "_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed3/run1/policy_config.pkl",
+      "sha256": "28fd7d7d8db921592154fa27fe83bacc33132d47062734048d2b3b36041d8219"
+    }
+  ],
+  "checkpoint_count": 52
+}

@@ -1,0 +1,1018 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/home/aclab/task9-runtime/micromamba/envs/zsceval/lib/python3.9/site-packages/pygame/pkgdata.py:25: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_stream, resource_exists
+/home/aclab/task9-runtime/micromamba/envs/zsceval/lib/python3.9/site-packages/gym/envs/registration.py:595: UserWarning: [33mWARN: Overriding environment Overcooked-v0[0m
+  logger.warn(f"Overriding environment {id}")
+choose to use gpu...
+[32m2026-12-11 06:55:35.905 +07:00[0m | [1mINFO    [0m | [36m__main__[0m:[36mmain[0m:[36m190[0m - [1m{'activation_id': 1,
+ 'algorithm_name': 'mappo',
+ 'algorithm_type': 'co-play',
+ 'attn_N': 1,
+ 'attn_heads': 4,
+ 'attn_size': 64,
+ 'clip_param': 0.2,
+ 'cnn_layers_params': '32,3,1,1 64,3,1,1 32,3,1,1',
+ 'critic_lr': 0.0005,
+ 'critic_warmup_horizon': 0,
+ 'cuda': True,
+ 'cuda_deterministic': True,
+ 'data_chunk_length': 10,
+ 'data_parallel': False,
+ 'dropout': 0.0,
+ 'dummy_batch_size': 2,
+ 'entropy_coef_horizons': [0, 5000000, 10000000],
+ 'entropy_coefs': [0.2, 0.05, 0.01],
+ 'env_name': 'Overcooked',
+ 'episode_length': 400,
+ 'eval_episodes': 100,
+ 'eval_interval': 20,
+ 'eval_stochastic': True,
+ 'experiment_name': 'sp_task9_random1_seed2',
+ 'gae_lambda': 0.95,
+ 'gain': 0.01,
+ 'gamma': 0.99,
+ 'hidden_size': 64,
+ 'huber_delta': 10.0,
+ 'ifi': 0.1,
+ 'influence_layer_N': 1,
+ 'initial_reward_shaping_factor': 1.0,
+ 'layer_N': 1,
+ 'layer_after_N': 0,
+ 'layout_name': 'random1',
+ 'log_interval': 10,
+ 'lr': 0.0005,
+ 'max_grad_norm': 10.0,
+ 'mlp_hidden_size': 64,
+ 'model_dir': None,
+ 'n_eval_rollout_threads': 10,
+ 'n_render_rollout_threads': 1,
+ 'n_rollout_threads': 50,
+ 'n_training_threads': 1,
+ 'num_agents': 2,
+ 'num_env_steps': 10000000,
+ 'num_initial_state': 5,
+ 'num_mini_batch': 1,
+ 'num_v_out': 1,
+ 'old_dynamics': True,
+ 'opti_eps': 1e-05,
+ 'overcooked_version': 'old',
+ 'policy_value_loss_coef': 1,
+ 'ppo_epoch': 15,
+ 'random_index': False,
+ 'random_start_prob': 0.0,
+ 'recurrent_N': 1,
+ 'render_episodes': 5,
+ 'replay_return_threshold': 0.75,
+ 'reward_shaping_factor': 1.0,
+ 'reward_shaping_horizon': 100000000,
+ 'run_dir': PosixPath('/home/aclab/task9-notebook-new/SP_3Layouts_Task9/training/random1/seed2/_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed2'),
+ 'save_gifs': False,
+ 'save_interval': 25,
+ 'seed': 2,
+ 'share_policy': True,
+ 'stacked_frames': 1,
+ 'tau': 0.995,
+ 'use_agent_policy_id': False,
+ 'use_attn': False,
+ 'use_attn_internal': True,
+ 'use_available_actions': True,
+ 'use_average_pool': True,
+ 'use_cat_self': True,
+ 'use_centralized_V': True,
+ 'use_clipped_value_loss': True,
+ 'use_conv1d': False,
+ 'use_eval': True,
+ 'use_feature_normalization': True,
+ 'use_gae': True,
+ 'use_hsp': False,
+ 'use_huber_loss': True,
+ 'use_identity_feature': False,
+ 'use_influence_policy': False,
+ 'use_linear_lr_decay': False,
+ 'use_max_grad_norm': True,
+ 'use_maxpool2d': False,
+ 'use_naive_recurrent_policy': False,
+ 'use_obs_instead_of_state': False,
+ 'use_orthogonal': True,
+ 'use_peb': False,
+ 'use_phi': False,
+ 'use_policy_active_masks': True,
+ 'use_policy_vhead': False,
+ 'use_popart': False,
+ 'use_proper_time_limits': True,
+ 'use_random_player_pos': False,
+ 'use_random_terrain_state': False,
+ 'use_recurrent_policy': False,
+ 'use_render': False,
+ 'use_single_network': False,
+ 'use_stacked_frames': False,
+ 'use_task_v_out': False,
+ 'use_timestep_feature': False,
+ 'use_value_active_masks': True,
+ 'use_valuenorm': True,
+ 'use_wandb': False,
+ 'user_name': 'aclab',
+ 'value_loss_coef': 1,
+ 'w0': '1,1,1,1',
+ 'w0_offset': 0,
+ 'w1': '1,1,1,1',
+ 'wandb_name': 'wandb_name',
+ 'wandb_tags': [],
+ 'weight_decay': 0}[0m
+[32m2026-12-11 06:55:36.814 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.base_runner[0m:[36m__init__[0m:[36m136[0m - [1mAction space Discrete(6), Obs space (5, 5, 20), Share obs space (5, 5, 40)[0m
+Pickle dump policy config at /home/aclab/task9-notebook-new/SP_3Layouts_Task9/training/random1/seed2/_home/ZSC/results/Overcooked/random1/mappo/sp_task9_random1_seed2/run1/policy_config.pkl
+[32m2026-12-11 06:55:43.280 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:53:32                │
+│ Episodes        │ 0                      │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3106                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 20000                  │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 06:55:43.281 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 0/500 episodes, total num timesteps 20000/10000000, FPS 3106, ETA 0:53:32.[0m
+[32m2026-12-11 06:55:43.281 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 3.980[0m
+[32m2026-12-11 06:55:43.335 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 0.000[0m
+[32m2026-12-11 06:55:44.235 +07:00[0m | [32m[1mSUCCESS [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36meval[0m:[36m375[0m - [32m[1meval average sparse rewards 0.000 10 episodes, total num timesteps 20000/10000000[0m
+[32m2026-12-11 06:56:46.472 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:51:35                │
+│ Episodes        │ 10                     │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3158                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 220000                 │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 06:56:46.472 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 10/500 episodes, total num timesteps 220000/10000000, FPS 3158, ETA 0:51:35.[0m
+[32m2026-12-11 06:56:46.472 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 35.695[0m
+[32m2026-12-11 06:56:46.474 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 18.800[0m
+[32m2026-12-11 06:57:49.363 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:50:23                │
+│ Episodes        │ 20                     │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3168                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 420000                 │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 06:57:49.363 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 20/500 episodes, total num timesteps 420000/10000000, FPS 3168, ETA 0:50:23.[0m
+[32m2026-12-11 06:57:49.363 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 90.911[0m
+[32m2026-12-11 06:57:49.366 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 62.000[0m
+[32m2026-12-11 06:57:50.271 +07:00[0m | [32m[1mSUCCESS [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36meval[0m:[36m375[0m - [32m[1meval average sparse rewards 70.000 10 episodes, total num timesteps 420000/10000000[0m
+[32m2026-12-11 06:58:51.814 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:49:09                │
+│ Episodes        │ 30                     │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3179                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 620000                 │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 06:58:51.814 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 30/500 episodes, total num timesteps 620000/10000000, FPS 3179, ETA 0:49:09.[0m
+[32m2026-12-11 06:58:51.814 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 173.395[0m
+[32m2026-12-11 06:58:51.818 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 120.400[0m
+[32m2026-12-11 06:59:54.075 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:47:59                │
+│ Episodes        │ 40                     │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3187                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 820000                 │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 06:59:54.075 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 40/500 episodes, total num timesteps 820000/10000000, FPS 3187, ETA 0:47:59.[0m
+[32m2026-12-11 06:59:54.075 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 202.265[0m
+[32m2026-12-11 06:59:54.078 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 140.400[0m
+[32m2026-12-11 06:59:54.954 +07:00[0m | [32m[1mSUCCESS [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36meval[0m:[36m375[0m - [32m[1meval average sparse rewards 140.000 10 episodes, total num timesteps 820000/10000000[0m
+[32m2026-12-11 07:00:56.897 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:46:57                │
+│ Episodes        │ 50                     │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3186                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 1020000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:00:56.897 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 50/500 episodes, total num timesteps 1020000/10000000, FPS 3186, ETA 0:46:57.[0m
+[32m2026-12-11 07:00:56.897 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 220.222[0m
+[32m2026-12-11 07:00:56.899 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 152.800[0m
+[32m2026-12-11 07:01:58.702 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:45:48                │
+│ Episodes        │ 60                     │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3194                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 1220000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:01:58.702 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 60/500 episodes, total num timesteps 1220000/10000000, FPS 3194, ETA 0:45:48.[0m
+[32m2026-12-11 07:01:58.703 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 232.423[0m
+[32m2026-12-11 07:01:58.705 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 160.800[0m
+[32m2026-12-11 07:01:59.589 +07:00[0m | [32m[1mSUCCESS [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36meval[0m:[36m375[0m - [32m[1meval average sparse rewards 162.000 10 episodes, total num timesteps 1220000/10000000[0m
+[32m2026-12-11 07:03:01.230 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:44:45                │
+│ Episodes        │ 70                     │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3195                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 1420000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:03:01.230 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 70/500 episodes, total num timesteps 1420000/10000000, FPS 3195, ETA 0:44:45.[0m
+[32m2026-12-11 07:03:01.230 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 239.395[0m
+[32m2026-12-11 07:03:01.232 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 165.600[0m
+[32m2026-12-11 07:04:04.066 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:43:43                │
+│ Episodes        │ 80                     │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3193                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 1620000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:04:04.066 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 80/500 episodes, total num timesteps 1620000/10000000, FPS 3193, ETA 0:43:43.[0m
+[32m2026-12-11 07:04:04.066 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 252.000[0m
+[32m2026-12-11 07:04:04.069 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 174.400[0m
+[32m2026-12-11 07:04:04.968 +07:00[0m | [32m[1mSUCCESS [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36meval[0m:[36m375[0m - [32m[1meval average sparse rewards 172.000 10 episodes, total num timesteps 1620000/10000000[0m
+[32m2026-12-11 07:05:06.828 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:42:41                │
+│ Episodes        │ 90                     │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3192                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 1820000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:05:06.829 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 90/500 episodes, total num timesteps 1820000/10000000, FPS 3192, ETA 0:42:41.[0m
+[32m2026-12-11 07:05:06.829 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 260.837[0m
+[32m2026-12-11 07:05:06.831 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 180.400[0m
+[32m2026-12-11 07:06:08.444 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:41:35                │
+│ Episodes        │ 100                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3198                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 2020000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:06:08.444 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 100/500 episodes, total num timesteps 2020000/10000000, FPS 3198, ETA 0:41:35.[0m
+[32m2026-12-11 07:06:08.444 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 260.246[0m
+[32m2026-12-11 07:06:08.447 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 179.600[0m
+[32m2026-12-11 07:06:09.366 +07:00[0m | [32m[1mSUCCESS [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36meval[0m:[36m375[0m - [32m[1meval average sparse rewards 174.000 10 episodes, total num timesteps 2020000/10000000[0m
+[32m2026-12-11 07:07:11.397 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:40:34                │
+│ Episodes        │ 110                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3196                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 2220000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:07:11.397 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 110/500 episodes, total num timesteps 2220000/10000000, FPS 3196, ETA 0:40:34.[0m
+[32m2026-12-11 07:07:11.398 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 275.730[0m
+[32m2026-12-11 07:07:11.400 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 190.800[0m
+[32m2026-12-11 07:08:14.295 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:39:32                │
+│ Episodes        │ 120                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3194                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 2420000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:08:14.295 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 120/500 episodes, total num timesteps 2420000/10000000, FPS 3194, ETA 0:39:32.[0m
+[32m2026-12-11 07:08:14.295 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 290.914[0m
+[32m2026-12-11 07:08:14.297 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 201.600[0m
+[32m2026-12-11 07:08:15.205 +07:00[0m | [32m[1mSUCCESS [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36meval[0m:[36m375[0m - [32m[1meval average sparse rewards 188.000 10 episodes, total num timesteps 2420000/10000000[0m
+[32m2026-12-11 07:09:17.428 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:38:31                │
+│ Episodes        │ 130                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3192                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 2620000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:09:17.428 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 130/500 episodes, total num timesteps 2620000/10000000, FPS 3192, ETA 0:38:31.[0m
+[32m2026-12-11 07:09:17.428 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 288.225[0m
+[32m2026-12-11 07:09:17.430 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 199.600[0m
+[32m2026-12-11 07:10:20.194 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:37:29                │
+│ Episodes        │ 140                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3192                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 2820000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:10:20.194 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 140/500 episodes, total num timesteps 2820000/10000000, FPS 3192, ETA 0:37:29.[0m
+[32m2026-12-11 07:10:20.195 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 302.238[0m
+[32m2026-12-11 07:10:20.197 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 208.800[0m
+[32m2026-12-11 07:10:21.121 +07:00[0m | [32m[1mSUCCESS [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36meval[0m:[36m375[0m - [32m[1meval average sparse rewards 206.000 10 episodes, total num timesteps 2820000/10000000[0m
+[32m2026-12-11 07:11:23.292 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:36:27                │
+│ Episodes        │ 150                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3190                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 3020000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:11:23.292 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 150/500 episodes, total num timesteps 3020000/10000000, FPS 3190, ETA 0:36:27.[0m
+[32m2026-12-11 07:11:23.292 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 302.827[0m
+[32m2026-12-11 07:11:23.294 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 209.600[0m
+[32m2026-12-11 07:12:26.461 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:35:25                │
+│ Episodes        │ 160                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3189                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 3220000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:12:26.461 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 160/500 episodes, total num timesteps 3220000/10000000, FPS 3189, ETA 0:35:25.[0m
+[32m2026-12-11 07:12:26.461 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 299.454[0m
+[32m2026-12-11 07:12:26.464 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 207.600[0m
+[32m2026-12-11 07:12:27.357 +07:00[0m | [32m[1mSUCCESS [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36meval[0m:[36m375[0m - [32m[1meval average sparse rewards 206.000 10 episodes, total num timesteps 3220000/10000000[0m
+[32m2026-12-11 07:13:29.741 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:34:24                │
+│ Episodes        │ 170                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3187                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 3420000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:13:29.741 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 170/500 episodes, total num timesteps 3420000/10000000, FPS 3187, ETA 0:34:24.[0m
+[32m2026-12-11 07:13:29.741 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 315.032[0m
+[32m2026-12-11 07:13:29.743 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 218.800[0m
+[32m2026-12-11 07:14:31.901 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:33:20                │
+│ Episodes        │ 180                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3189                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 3620000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:14:31.901 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 180/500 episodes, total num timesteps 3620000/10000000, FPS 3189, ETA 0:33:20.[0m
+[32m2026-12-11 07:14:31.901 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 320.448[0m
+[32m2026-12-11 07:14:31.903 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 222.400[0m
+[32m2026-12-11 07:14:32.814 +07:00[0m | [32m[1mSUCCESS [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36meval[0m:[36m375[0m - [32m[1meval average sparse rewards 212.000 10 episodes, total num timesteps 3620000/10000000[0m
+[32m2026-12-11 07:15:34.620 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:32:17                │
+│ Episodes        │ 190                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3189                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 3820000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:15:34.620 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 190/500 episodes, total num timesteps 3820000/10000000, FPS 3189, ETA 0:32:17.[0m
+[32m2026-12-11 07:15:34.620 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 329.078[0m
+[32m2026-12-11 07:15:34.622 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 228.800[0m
+[32m2026-12-11 07:16:36.817 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:31:14                │
+│ Episodes        │ 200                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3190                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 4020000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:16:36.817 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 200/500 episodes, total num timesteps 4020000/10000000, FPS 3190, ETA 0:31:14.[0m
+[32m2026-12-11 07:16:36.817 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 342.709[0m
+[32m2026-12-11 07:16:36.820 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 238.800[0m
+[32m2026-12-11 07:16:37.729 +07:00[0m | [32m[1mSUCCESS [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36meval[0m:[36m375[0m - [32m[1meval average sparse rewards 238.000 10 episodes, total num timesteps 4020000/10000000[0m
+[32m2026-12-11 07:17:40.612 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:30:13                │
+│ Episodes        │ 210                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3187                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 4220000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:17:40.613 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 210/500 episodes, total num timesteps 4220000/10000000, FPS 3187, ETA 0:30:13.[0m
+[32m2026-12-11 07:17:40.613 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 350.030[0m
+[32m2026-12-11 07:17:40.615 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 244.000[0m
+[32m2026-12-11 07:18:42.590 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:29:09                │
+│ Episodes        │ 220                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3189                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 4420000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:18:42.590 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 220/500 episodes, total num timesteps 4420000/10000000, FPS 3189, ETA 0:29:09.[0m
+[32m2026-12-11 07:18:42.590 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 354.538[0m
+[32m2026-12-11 07:18:42.592 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 247.200[0m
+[32m2026-12-11 07:18:43.497 +07:00[0m | [32m[1mSUCCESS [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36meval[0m:[36m375[0m - [32m[1meval average sparse rewards 250.000 10 episodes, total num timesteps 4420000/10000000[0m
+[32m2026-12-11 07:19:46.350 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:28:07                │
+│ Episodes        │ 230                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3187                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 4620000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:19:46.350 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 230/500 episodes, total num timesteps 4620000/10000000, FPS 3187, ETA 0:28:07.[0m
+[32m2026-12-11 07:19:46.350 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 373.169[0m
+[32m2026-12-11 07:19:46.352 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 261.200[0m
+[32m2026-12-11 07:20:48.420 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:27:04                │
+│ Episodes        │ 240                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3188                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 4820000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:20:48.420 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 240/500 episodes, total num timesteps 4820000/10000000, FPS 3188, ETA 0:27:04.[0m
+[32m2026-12-11 07:20:48.421 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 378.732[0m
+[32m2026-12-11 07:20:48.423 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 264.000[0m
+[32m2026-12-11 07:20:49.317 +07:00[0m | [32m[1mSUCCESS [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36meval[0m:[36m375[0m - [32m[1meval average sparse rewards 268.000 10 episodes, total num timesteps 4820000/10000000[0m
+[32m2026-12-11 07:21:51.797 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:26:02                │
+│ Episodes        │ 250                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3187                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 5020000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:21:51.797 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 250/500 episodes, total num timesteps 5020000/10000000, FPS 3187, ETA 0:26:02.[0m
+[32m2026-12-11 07:21:51.797 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 378.466[0m
+[32m2026-12-11 07:21:51.799 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 265.200[0m
+[32m2026-12-11 07:22:55.558 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:25:00                │
+│ Episodes        │ 260                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3185                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 5220000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:22:55.559 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 260/500 episodes, total num timesteps 5220000/10000000, FPS 3185, ETA 0:25:00.[0m
+[32m2026-12-11 07:22:55.559 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 388.214[0m
+[32m2026-12-11 07:22:55.561 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 272.400[0m
+[32m2026-12-11 07:22:56.451 +07:00[0m | [32m[1mSUCCESS [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36meval[0m:[36m375[0m - [32m[1meval average sparse rewards 262.000 10 episodes, total num timesteps 5220000/10000000[0m
+[32m2026-12-11 07:23:58.755 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:23:58                │
+│ Episodes        │ 270                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3184                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 5420000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:23:58.755 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 270/500 episodes, total num timesteps 5420000/10000000, FPS 3184, ETA 0:23:58.[0m
+[32m2026-12-11 07:23:58.755 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 388.814[0m
+[32m2026-12-11 07:23:58.758 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 272.800[0m
+[32m2026-12-11 07:25:00.937 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:22:54                │
+│ Episodes        │ 280                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3185                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 5620000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:25:00.937 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 280/500 episodes, total num timesteps 5620000/10000000, FPS 3185, ETA 0:22:54.[0m
+[32m2026-12-11 07:25:00.937 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 401.873[0m
+[32m2026-12-11 07:25:00.940 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 282.800[0m
+[32m2026-12-11 07:25:01.839 +07:00[0m | [32m[1mSUCCESS [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36meval[0m:[36m375[0m - [32m[1meval average sparse rewards 284.000 10 episodes, total num timesteps 5620000/10000000[0m
+[32m2026-12-11 07:26:05.060 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:21:53                │
+│ Episodes        │ 290                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3183                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 5820000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:26:05.060 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 290/500 episodes, total num timesteps 5820000/10000000, FPS 3183, ETA 0:21:53.[0m
+[32m2026-12-11 07:26:05.060 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 408.667[0m
+[32m2026-12-11 07:26:05.062 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 287.200[0m
+[32m2026-12-11 07:27:06.835 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:20:49                │
+│ Episodes        │ 300                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3185                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 6020000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:27:06.836 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 300/500 episodes, total num timesteps 6020000/10000000, FPS 3185, ETA 0:20:49.[0m
+[32m2026-12-11 07:27:06.836 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 416.524[0m
+[32m2026-12-11 07:27:06.838 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 293.200[0m
+[32m2026-12-11 07:27:07.746 +07:00[0m | [32m[1mSUCCESS [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36meval[0m:[36m375[0m - [32m[1meval average sparse rewards 298.000 10 episodes, total num timesteps 6020000/10000000[0m
+[32m2026-12-11 07:28:09.496 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:19:46                │
+│ Episodes        │ 310                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3185                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 6220000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:28:09.496 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 310/500 episodes, total num timesteps 6220000/10000000, FPS 3185, ETA 0:19:46.[0m
+[32m2026-12-11 07:28:09.497 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 426.179[0m
+[32m2026-12-11 07:28:09.499 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 299.600[0m
+[32m2026-12-11 07:29:12.113 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:18:43                │
+│ Episodes        │ 320                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3185                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 6420000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:29:12.114 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 320/500 episodes, total num timesteps 6420000/10000000, FPS 3185, ETA 0:18:43.[0m
+[32m2026-12-11 07:29:12.114 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 387.267[0m
+[32m2026-12-11 07:29:12.116 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 273.200[0m
+[32m2026-12-11 07:29:12.986 +07:00[0m | [32m[1mSUCCESS [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36meval[0m:[36m375[0m - [32m[1meval average sparse rewards 276.000 10 episodes, total num timesteps 6420000/10000000[0m
+[32m2026-12-11 07:30:14.606 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:17:40                │
+│ Episodes        │ 330                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3186                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 6620000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:30:14.606 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 330/500 episodes, total num timesteps 6620000/10000000, FPS 3186, ETA 0:17:40.[0m
+[32m2026-12-11 07:30:14.606 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 416.495[0m
+[32m2026-12-11 07:30:14.609 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 292.800[0m
+[32m2026-12-11 07:31:17.899 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:16:38                │
+│ Episodes        │ 340                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3185                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 6820000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:31:17.899 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 340/500 episodes, total num timesteps 6820000/10000000, FPS 3185, ETA 0:16:38.[0m
+[32m2026-12-11 07:31:17.899 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 61.373[0m
+[32m2026-12-11 07:31:17.902 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 38.400[0m
+[32m2026-12-11 07:31:18.804 +07:00[0m | [32m[1mSUCCESS [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36meval[0m:[36m375[0m - [32m[1meval average sparse rewards 52.000 10 episodes, total num timesteps 6820000/10000000[0m
+[32m2026-12-11 07:32:20.111 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:15:35                │
+│ Episodes        │ 350                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3186                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 7020000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:32:20.112 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 350/500 episodes, total num timesteps 7020000/10000000, FPS 3186, ETA 0:15:35.[0m
+[32m2026-12-11 07:32:20.112 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 298.982[0m
+[32m2026-12-11 07:32:20.114 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 210.000[0m
+[32m2026-12-11 07:33:21.789 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:14:32                │
+│ Episodes        │ 360                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3187                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 7220000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:33:21.789 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 360/500 episodes, total num timesteps 7220000/10000000, FPS 3187, ETA 0:14:32.[0m
+[32m2026-12-11 07:33:21.789 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 367.681[0m
+[32m2026-12-11 07:33:21.791 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 259.200[0m
+[32m2026-12-11 07:33:22.708 +07:00[0m | [32m[1mSUCCESS [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36meval[0m:[36m375[0m - [32m[1meval average sparse rewards 260.000 10 episodes, total num timesteps 7220000/10000000[0m
+[32m2026-12-11 07:34:25.335 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:13:29                │
+│ Episodes        │ 370                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3186                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 7420000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:34:25.335 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 370/500 episodes, total num timesteps 7420000/10000000, FPS 3186, ETA 0:13:29.[0m
+[32m2026-12-11 07:34:25.335 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 423.465[0m
+[32m2026-12-11 07:34:25.338 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 299.200[0m
+[32m2026-12-11 07:35:28.061 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:12:26                │
+│ Episodes        │ 380                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3186                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 7620000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:35:28.061 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 380/500 episodes, total num timesteps 7620000/10000000, FPS 3186, ETA 0:12:26.[0m
+[32m2026-12-11 07:35:28.061 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 450.309[0m
+[32m2026-12-11 07:35:28.064 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 317.600[0m
+[32m2026-12-11 07:35:28.971 +07:00[0m | [32m[1mSUCCESS [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36meval[0m:[36m375[0m - [32m[1meval average sparse rewards 292.000 10 episodes, total num timesteps 7620000/10000000[0m
+[32m2026-12-11 07:36:31.673 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:11:24                │
+│ Episodes        │ 390                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3185                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 7820000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:36:31.673 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 390/500 episodes, total num timesteps 7820000/10000000, FPS 3185, ETA 0:11:24.[0m
+[32m2026-12-11 07:36:31.673 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 460.566[0m
+[32m2026-12-11 07:36:31.675 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 325.600[0m
+[32m2026-12-11 07:37:34.175 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:10:21                │
+│ Episodes        │ 400                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3185                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 8020000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:37:34.175 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 400/500 episodes, total num timesteps 8020000/10000000, FPS 3185, ETA 0:10:21.[0m
+[32m2026-12-11 07:37:34.175 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 468.642[0m
+[32m2026-12-11 07:37:34.177 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 332.000[0m
+[32m2026-12-11 07:37:35.075 +07:00[0m | [32m[1mSUCCESS [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36meval[0m:[36m375[0m - [32m[1meval average sparse rewards 320.000 10 episodes, total num timesteps 8020000/10000000[0m
+[32m2026-12-11 07:38:37.311 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:09:18                │
+│ Episodes        │ 410                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3185                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 8220000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:38:37.311 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 410/500 episodes, total num timesteps 8220000/10000000, FPS 3185, ETA 0:09:18.[0m
+[32m2026-12-11 07:38:37.311 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 474.573[0m
+[32m2026-12-11 07:38:37.314 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 337.200[0m
+[32m2026-12-11 07:39:39.601 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:08:15                │
+│ Episodes        │ 420                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3186                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 8420000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:39:39.601 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 420/500 episodes, total num timesteps 8420000/10000000, FPS 3186, ETA 0:08:15.[0m
+[32m2026-12-11 07:39:39.601 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 396.497[0m
+[32m2026-12-11 07:39:39.603 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 280.800[0m
+[32m2026-12-11 07:39:40.501 +07:00[0m | [32m[1mSUCCESS [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36meval[0m:[36m375[0m - [32m[1meval average sparse rewards 318.000 10 episodes, total num timesteps 8420000/10000000[0m
+[32m2026-12-11 07:40:42.996 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:07:13                │
+│ Episodes        │ 430                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3185                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 8620000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:40:42.996 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 430/500 episodes, total num timesteps 8620000/10000000, FPS 3185, ETA 0:07:13.[0m
+[32m2026-12-11 07:40:42.996 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 475.711[0m
+[32m2026-12-11 07:40:42.999 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 338.800[0m
+[32m2026-12-11 07:41:45.315 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:06:10                │
+│ Episodes        │ 440                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3185                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 8820000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:41:45.315 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 440/500 episodes, total num timesteps 8820000/10000000, FPS 3185, ETA 0:06:10.[0m
+[32m2026-12-11 07:41:45.315 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 471.819[0m
+[32m2026-12-11 07:41:45.317 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 335.600[0m
+[32m2026-12-11 07:41:46.227 +07:00[0m | [32m[1mSUCCESS [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36meval[0m:[36m375[0m - [32m[1meval average sparse rewards 320.000 10 episodes, total num timesteps 8820000/10000000[0m
+[32m2026-12-11 07:42:48.999 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:05:07                │
+│ Episodes        │ 450                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3184                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 9020000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:42:49.000 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 450/500 episodes, total num timesteps 9020000/10000000, FPS 3184, ETA 0:05:07.[0m
+[32m2026-12-11 07:42:49.000 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 472.911[0m
+[32m2026-12-11 07:42:49.002 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 337.200[0m
+[32m2026-12-11 07:43:51.466 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:04:04                │
+│ Episodes        │ 460                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3185                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 9220000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:43:51.467 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 460/500 episodes, total num timesteps 9220000/10000000, FPS 3185, ETA 0:04:04.[0m
+[32m2026-12-11 07:43:51.467 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 230.484[0m
+[32m2026-12-11 07:43:51.469 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 162.800[0m
+[32m2026-12-11 07:43:52.376 +07:00[0m | [32m[1mSUCCESS [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36meval[0m:[36m375[0m - [32m[1meval average sparse rewards 304.000 10 episodes, total num timesteps 9220000/10000000[0m
+[32m2026-12-11 07:44:55.100 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:03:02                │
+│ Episodes        │ 470                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3184                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 9420000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:44:55.101 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 470/500 episodes, total num timesteps 9420000/10000000, FPS 3184, ETA 0:03:02.[0m
+[32m2026-12-11 07:44:55.101 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 474.230[0m
+[32m2026-12-11 07:44:55.103 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 338.400[0m
+[32m2026-12-11 07:45:57.811 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:01:59                │
+│ Episodes        │ 480                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3184                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 9620000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:45:57.811 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 480/500 episodes, total num timesteps 9620000/10000000, FPS 3184, ETA 0:01:59.[0m
+[32m2026-12-11 07:45:57.811 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 474.193[0m
+[32m2026-12-11 07:45:57.814 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 338.400[0m
+[32m2026-12-11 07:45:58.713 +07:00[0m | [32m[1mSUCCESS [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36meval[0m:[36m375[0m - [32m[1meval average sparse rewards 340.000 10 episodes, total num timesteps 9620000/10000000[0m
+[32m2026-12-11 07:47:01.449 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:00:56                │
+│ Episodes        │ 490                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3183                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 9820000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:47:01.449 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 490/500 episodes, total num timesteps 9820000/10000000, FPS 3183, ETA 0:00:56.[0m
+[32m2026-12-11 07:47:01.449 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 473.667[0m
+[32m2026-12-11 07:47:01.452 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 338.400[0m
+[32m2026-12-11 07:47:57.466 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m134[0m - [1mtraining process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:00:00                │
+│ Episodes        │ 499                    │
+│ Experiment      │ sp_task9_random1_seed2 │
+│ FPS             │ 3184                   │
+│ Layout          │ random1                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 10000000               │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+[0m
+[32m2026-12-11 07:47:57.466 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m135[0m - [1mLayout random1 Algo mappo Exp sp_task9_random1_seed2 Seed 2 updates 499/500 episodes, total num timesteps 10000000/10000000, FPS 3184, ETA 0:00:00.[0m
+[32m2026-12-11 07:47:57.466 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m151[0m - [1maverage episode rewards is 472.844[0m
+[32m2026-12-11 07:47:57.468 +07:00[0m | [1mINFO    [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36mrun[0m:[36m179[0m - [1maverage sparse rewards is 338.000[0m
+[32m2026-12-11 07:47:58.360 +07:00[0m | [32m[1mSUCCESS [0m | [36mzsceval.runner.shared.overcooked_runner[0m:[36meval[0m:[36m375[0m - [32m[1meval average sparse rewards 338.000 10 episodes, total num timesteps 10000000/10000000[0m

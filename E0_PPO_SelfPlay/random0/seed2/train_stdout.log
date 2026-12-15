@@ -1,0 +1,1018 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/kaggle/working/micromamba/envs/zsceval/lib/python3.9/site-packages/pygame/pkgdata.py:25: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_stream, resource_exists
+/kaggle/working/micromamba/envs/zsceval/lib/python3.9/site-packages/gym/envs/registration.py:595: UserWarning: [33mWARN: Overriding environment Overcooked-v0[0m
+  logger.warn(f"Overriding environment {id}")
+choose to use gpu...
+2026-12-07 09:59:42.457 +00:00 | INFO     | __main__:main:190 - {'activation_id': 1,
+ 'algorithm_name': 'mappo',
+ 'algorithm_type': 'co-play',
+ 'attn_N': 1,
+ 'attn_heads': 4,
+ 'attn_size': 64,
+ 'clip_param': 0.2,
+ 'cnn_layers_params': '32,3,1,1 64,3,1,1 32,3,1,1',
+ 'critic_lr': 0.0005,
+ 'critic_warmup_horizon': 0,
+ 'cuda': True,
+ 'cuda_deterministic': True,
+ 'data_chunk_length': 10,
+ 'data_parallel': False,
+ 'dropout': 0.0,
+ 'dummy_batch_size': 2,
+ 'entropy_coef_horizons': [0, 5000000, 10000000],
+ 'entropy_coefs': [0.2, 0.05, 0.01],
+ 'env_name': 'Overcooked',
+ 'episode_length': 400,
+ 'eval_episodes': 100,
+ 'eval_interval': 20,
+ 'eval_stochastic': True,
+ 'experiment_name': 'sp_task9_random0_seed2',
+ 'gae_lambda': 0.95,
+ 'gain': 0.01,
+ 'gamma': 0.99,
+ 'hidden_size': 64,
+ 'huber_delta': 10.0,
+ 'ifi': 0.1,
+ 'influence_layer_N': 1,
+ 'initial_reward_shaping_factor': 1.0,
+ 'layer_N': 1,
+ 'layer_after_N': 0,
+ 'layout_name': 'random0',
+ 'log_interval': 10,
+ 'lr': 0.0005,
+ 'max_grad_norm': 10.0,
+ 'mlp_hidden_size': 64,
+ 'model_dir': None,
+ 'n_eval_rollout_threads': 10,
+ 'n_render_rollout_threads': 1,
+ 'n_rollout_threads': 50,
+ 'n_training_threads': 1,
+ 'num_agents': 2,
+ 'num_env_steps': 10000000,
+ 'num_initial_state': 5,
+ 'num_mini_batch': 1,
+ 'num_v_out': 1,
+ 'old_dynamics': True,
+ 'opti_eps': 1e-05,
+ 'overcooked_version': 'old',
+ 'policy_value_loss_coef': 1,
+ 'ppo_epoch': 15,
+ 'random_index': False,
+ 'random_start_prob': 0.0,
+ 'recurrent_N': 1,
+ 'render_episodes': 5,
+ 'replay_return_threshold': 0.75,
+ 'reward_shaping_factor': 1.0,
+ 'reward_shaping_horizon': 100000000,
+ 'run_dir': PosixPath('/kaggle/working/SP_3Layouts_Task9/training/random0/seed2/_home/ZSC/results/Overcooked/random0/mappo/sp_task9_random0_seed2'),
+ 'save_gifs': False,
+ 'save_interval': 25,
+ 'seed': 2,
+ 'share_policy': True,
+ 'stacked_frames': 1,
+ 'tau': 0.995,
+ 'use_agent_policy_id': False,
+ 'use_attn': False,
+ 'use_attn_internal': True,
+ 'use_available_actions': True,
+ 'use_average_pool': True,
+ 'use_cat_self': True,
+ 'use_centralized_V': True,
+ 'use_clipped_value_loss': True,
+ 'use_conv1d': False,
+ 'use_eval': True,
+ 'use_feature_normalization': True,
+ 'use_gae': True,
+ 'use_hsp': False,
+ 'use_huber_loss': True,
+ 'use_identity_feature': False,
+ 'use_influence_policy': False,
+ 'use_linear_lr_decay': False,
+ 'use_max_grad_norm': True,
+ 'use_maxpool2d': False,
+ 'use_naive_recurrent_policy': False,
+ 'use_obs_instead_of_state': False,
+ 'use_orthogonal': True,
+ 'use_peb': False,
+ 'use_phi': False,
+ 'use_policy_active_masks': True,
+ 'use_policy_vhead': False,
+ 'use_popart': False,
+ 'use_proper_time_limits': True,
+ 'use_random_player_pos': False,
+ 'use_random_terrain_state': False,
+ 'use_recurrent_policy': False,
+ 'use_render': False,
+ 'use_single_network': False,
+ 'use_stacked_frames': False,
+ 'use_task_v_out': False,
+ 'use_timestep_feature': False,
+ 'use_value_active_masks': True,
+ 'use_valuenorm': True,
+ 'use_wandb': False,
+ 'user_name': 'root',
+ 'value_loss_coef': 1,
+ 'w0': '1,1,1,1',
+ 'w0_offset': 0,
+ 'w1': '1,1,1,1',
+ 'wandb_name': 'wandb_name',
+ 'wandb_tags': [],
+ 'weight_decay': 0}
+2026-12-07 09:59:44.288 +00:00 | INFO     | zsceval.runner.shared.base_runner:__init__:136 - Action space Discrete(6), Obs space (5, 5, 20), Share obs space (5, 5, 40)
+Pickle dump policy config at /kaggle/working/SP_3Layouts_Task9/training/random0/seed2/_home/ZSC/results/Overcooked/random0/mappo/sp_task9_random0_seed2/run1/policy_config.pkl
+2026-12-07 10:00:06.657 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 3:05:29                │
+│ Episodes        │ 0                      │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 896                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 20000                  │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 10:00:06.657 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 0/500 episodes, total num timesteps 20000/10000000, FPS 896, ETA 3:05:29.
+2026-12-07 10:00:06.657 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 2.310
+2026-12-07 10:00:06.731 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 0.000
+2026-12-07 10:00:09.612 +00:00 | SUCCESS  | zsceval.runner.shared.overcooked_runner:eval:375 - eval average sparse rewards 2.000 10 episodes, total num timesteps 20000/10000000
+2026-12-07 10:03:45.510 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 2:58:41                │
+│ Episodes        │ 10                     │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 912                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 220000                 │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 10:03:45.510 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 10/500 episodes, total num timesteps 220000/10000000, FPS 912, ETA 2:58:41.
+2026-12-07 10:03:45.510 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 8.828
+2026-12-07 10:03:45.516 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 3.200
+2026-12-07 10:07:22.062 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 2:54:00                │
+│ Episodes        │ 20                     │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 917                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 420000                 │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 10:07:22.062 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 20/500 episodes, total num timesteps 420000/10000000, FPS 917, ETA 2:54:00.
+2026-12-07 10:07:22.062 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 20.757
+2026-12-07 10:07:22.068 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 12.800
+2026-12-07 10:07:24.906 +00:00 | SUCCESS  | zsceval.runner.shared.overcooked_runner:eval:375 - eval average sparse rewards 22.000 10 episodes, total num timesteps 420000/10000000
+2026-12-07 10:11:00.157 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 2:50:24                │
+│ Episodes        │ 30                     │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 917                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 620000                 │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 10:11:00.157 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 30/500 episodes, total num timesteps 620000/10000000, FPS 917, ETA 2:50:24.
+2026-12-07 10:11:00.157 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 95.079
+2026-12-07 10:11:00.164 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 65.600
+2026-12-07 10:14:34.691 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 2:46:07                │
+│ Episodes        │ 40                     │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 920                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 820000                 │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 10:14:34.691 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 40/500 episodes, total num timesteps 820000/10000000, FPS 920, ETA 2:46:07.
+2026-12-07 10:14:34.692 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 174.994
+2026-12-07 10:14:34.702 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 121.600
+2026-12-07 10:14:37.659 +00:00 | SUCCESS  | zsceval.runner.shared.overcooked_runner:eval:375 - eval average sparse rewards 130.000 10 episodes, total num timesteps 820000/10000000
+2026-12-07 10:18:11.446 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 2:42:26                │
+│ Episodes        │ 50                     │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 921                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 1020000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 10:18:11.446 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 50/500 episodes, total num timesteps 1020000/10000000, FPS 921, ETA 2:42:26.
+2026-12-07 10:18:11.447 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 219.707
+2026-12-07 10:18:11.453 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 152.800
+2026-12-07 10:21:47.237 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 2:38:40                │
+│ Episodes        │ 60                     │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 922                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 1220000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 10:21:47.237 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 60/500 episodes, total num timesteps 1220000/10000000, FPS 922, ETA 2:38:40.
+2026-12-07 10:21:47.238 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 254.419
+2026-12-07 10:21:47.244 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 176.800
+2026-12-07 10:21:50.336 +00:00 | SUCCESS  | zsceval.runner.shared.overcooked_runner:eval:375 - eval average sparse rewards 176.000 10 episodes, total num timesteps 1220000/10000000
+2026-12-07 10:25:29.221 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 2:35:34                │
+│ Episodes        │ 70                     │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 919                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 1420000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 10:25:29.222 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 70/500 episodes, total num timesteps 1420000/10000000, FPS 919, ETA 2:35:34.
+2026-12-07 10:25:29.222 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 256.448
+2026-12-07 10:25:29.228 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 178.000
+2026-12-07 10:29:09.060 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 2:32:08                │
+│ Episodes        │ 80                     │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 917                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 1620000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 10:29:09.060 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 80/500 episodes, total num timesteps 1620000/10000000, FPS 917, ETA 2:32:08.
+2026-12-07 10:29:09.060 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 253.725
+2026-12-07 10:29:09.067 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 176.400
+2026-12-07 10:29:11.974 +00:00 | SUCCESS  | zsceval.runner.shared.overcooked_runner:eval:375 - eval average sparse rewards 174.000 10 episodes, total num timesteps 1620000/10000000
+2026-12-07 10:32:50.556 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 2:28:47                │
+│ Episodes        │ 90                     │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 916                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 1820000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 10:32:50.557 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 90/500 episodes, total num timesteps 1820000/10000000, FPS 916, ETA 2:28:47.
+2026-12-07 10:32:50.557 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 253.118
+2026-12-07 10:32:50.563 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 176.000
+2026-12-07 10:36:26.379 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 2:24:59                │
+│ Episodes        │ 100                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 917                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 2020000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 10:36:26.379 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 100/500 episodes, total num timesteps 2020000/10000000, FPS 917, ETA 2:24:59.
+2026-12-07 10:36:26.379 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 256.080
+2026-12-07 10:36:26.385 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 177.600
+2026-12-07 10:36:29.293 +00:00 | SUCCESS  | zsceval.runner.shared.overcooked_runner:eval:375 - eval average sparse rewards 180.000 10 episodes, total num timesteps 2020000/10000000
+2026-12-07 10:40:03.218 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 2:21:17                │
+│ Episodes        │ 110                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 917                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 2220000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 10:40:03.219 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 110/500 episodes, total num timesteps 2220000/10000000, FPS 917, ETA 2:21:17.
+2026-12-07 10:40:03.219 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 263.829
+2026-12-07 10:40:03.226 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 182.800
+2026-12-07 10:43:39.660 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 2:17:34                │
+│ Episodes        │ 120                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 918                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 2420000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 10:43:39.660 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 120/500 episodes, total num timesteps 2420000/10000000, FPS 918, ETA 2:17:34.
+2026-12-07 10:43:39.661 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 256.218
+2026-12-07 10:43:39.667 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 178.800
+2026-12-07 10:43:42.624 +00:00 | SUCCESS  | zsceval.runner.shared.overcooked_runner:eval:375 - eval average sparse rewards 180.000 10 episodes, total num timesteps 2420000/10000000
+2026-12-07 10:47:16.443 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 2:13:53                │
+│ Episodes        │ 130                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 918                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 2620000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 10:47:16.443 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 130/500 episodes, total num timesteps 2620000/10000000, FPS 918, ETA 2:13:53.
+2026-12-07 10:47:16.443 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 273.290
+2026-12-07 10:47:16.449 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 191.200
+2026-12-07 10:50:49.401 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 2:10:03                │
+│ Episodes        │ 140                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 920                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 2820000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 10:50:49.402 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 140/500 episodes, total num timesteps 2820000/10000000, FPS 920, ETA 2:10:03.
+2026-12-07 10:50:49.402 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 280.118
+2026-12-07 10:50:49.408 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 196.000
+2026-12-07 10:50:52.215 +00:00 | SUCCESS  | zsceval.runner.shared.overcooked_runner:eval:375 - eval average sparse rewards 200.000 10 episodes, total num timesteps 2820000/10000000
+2026-12-07 10:54:25.489 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 2:06:23                │
+│ Episodes        │ 150                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 920                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 3020000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 10:54:25.490 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 150/500 episodes, total num timesteps 3020000/10000000, FPS 920, ETA 2:06:23.
+2026-12-07 10:54:25.490 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 278.262
+2026-12-07 10:54:25.496 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 195.200
+2026-12-07 10:58:04.421 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 2:02:49                │
+│ Episodes        │ 160                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 919                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 3220000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 10:58:04.421 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 160/500 episodes, total num timesteps 3220000/10000000, FPS 919, ETA 2:02:49.
+2026-12-07 10:58:04.421 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 287.214
+2026-12-07 10:58:04.428 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 199.600
+2026-12-07 10:58:07.344 +00:00 | SUCCESS  | zsceval.runner.shared.overcooked_runner:eval:375 - eval average sparse rewards 200.000 10 episodes, total num timesteps 3220000/10000000
+2026-12-07 11:01:46.673 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 1:59:21                │
+│ Episodes        │ 170                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 918                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 3420000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 11:01:46.674 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 170/500 episodes, total num timesteps 3420000/10000000, FPS 918, ETA 1:59:21.
+2026-12-07 11:01:46.674 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 285.420
+2026-12-07 11:01:46.691 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 199.600
+2026-12-07 11:05:26.273 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 1:55:47                │
+│ Episodes        │ 180                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 918                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 3620000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 11:05:26.274 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 180/500 episodes, total num timesteps 3620000/10000000, FPS 918, ETA 1:55:47.
+2026-12-07 11:05:26.274 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 287.821
+2026-12-07 11:05:26.284 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 200.000
+2026-12-07 11:05:29.252 +00:00 | SUCCESS  | zsceval.runner.shared.overcooked_runner:eval:375 - eval average sparse rewards 202.000 10 episodes, total num timesteps 3620000/10000000
+2026-12-07 11:09:07.239 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 1:52:14                │
+│ Episodes        │ 190                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 917                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 3820000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 11:09:07.240 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 190/500 episodes, total num timesteps 3820000/10000000, FPS 917, ETA 1:52:14.
+2026-12-07 11:09:07.240 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 287.812
+2026-12-07 11:09:07.246 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 200.000
+2026-12-07 11:12:42.049 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 1:48:32                │
+│ Episodes        │ 200                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 918                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 4020000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 11:12:42.049 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 200/500 episodes, total num timesteps 4020000/10000000, FPS 918, ETA 1:48:32.
+2026-12-07 11:12:42.049 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 290.106
+2026-12-07 11:12:42.056 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 201.200
+2026-12-07 11:12:44.937 +00:00 | SUCCESS  | zsceval.runner.shared.overcooked_runner:eval:375 - eval average sparse rewards 200.000 10 episodes, total num timesteps 4020000/10000000
+2026-12-07 11:16:20.238 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 1:44:54                │
+│ Episodes        │ 210                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 918                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 4220000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 11:16:20.239 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 210/500 episodes, total num timesteps 4220000/10000000, FPS 918, ETA 1:44:54.
+2026-12-07 11:16:20.239 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 286.379
+2026-12-07 11:16:20.246 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 199.200
+2026-12-07 11:19:54.382 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 1:41:12                │
+│ Episodes        │ 220                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 918                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 4420000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 11:19:54.382 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 220/500 episodes, total num timesteps 4420000/10000000, FPS 918, ETA 1:41:12.
+2026-12-07 11:19:54.382 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 293.033
+2026-12-07 11:19:54.389 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 204.000
+2026-12-07 11:19:57.328 +00:00 | SUCCESS  | zsceval.runner.shared.overcooked_runner:eval:375 - eval average sparse rewards 204.000 10 episodes, total num timesteps 4420000/10000000
+2026-12-07 11:23:33.092 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 1:37:36                │
+│ Episodes        │ 230                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 918                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 4620000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 11:23:33.092 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 230/500 episodes, total num timesteps 4620000/10000000, FPS 918, ETA 1:37:36.
+2026-12-07 11:23:33.092 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 285.281
+2026-12-07 11:23:33.102 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 198.800
+2026-12-07 11:27:09.473 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 1:33:56                │
+│ Episodes        │ 240                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 918                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 4820000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 11:27:09.473 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 240/500 episodes, total num timesteps 4820000/10000000, FPS 918, ETA 1:33:56.
+2026-12-07 11:27:09.473 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 299.612
+2026-12-07 11:27:09.480 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 210.800
+2026-12-07 11:27:12.305 +00:00 | SUCCESS  | zsceval.runner.shared.overcooked_runner:eval:375 - eval average sparse rewards 212.000 10 episodes, total num timesteps 4820000/10000000
+2026-12-07 11:30:48.998 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 1:30:21                │
+│ Episodes        │ 250                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 918                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 5020000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 11:30:48.998 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 250/500 episodes, total num timesteps 5020000/10000000, FPS 918, ETA 1:30:21.
+2026-12-07 11:30:48.999 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 94.732
+2026-12-07 11:30:49.004 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 65.200
+2026-12-07 11:34:24.460 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 1:26:41                │
+│ Episodes        │ 260                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 918                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 5220000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 11:34:24.460 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 260/500 episodes, total num timesteps 5220000/10000000, FPS 918, ETA 1:26:41.
+2026-12-07 11:34:24.460 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 280.039
+2026-12-07 11:34:24.466 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 195.600
+2026-12-07 11:34:27.324 +00:00 | SUCCESS  | zsceval.runner.shared.overcooked_runner:eval:375 - eval average sparse rewards 200.000 10 episodes, total num timesteps 5220000/10000000
+2026-12-07 11:38:01.024 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 1:23:02                │
+│ Episodes        │ 270                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 919                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 5420000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 11:38:01.024 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 270/500 episodes, total num timesteps 5420000/10000000, FPS 919, ETA 1:23:02.
+2026-12-07 11:38:01.024 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 290.062
+2026-12-07 11:38:01.031 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 203.200
+2026-12-07 11:41:34.641 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 1:19:22                │
+│ Episodes        │ 280                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 919                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 5620000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 11:41:34.641 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 280/500 episodes, total num timesteps 5620000/10000000, FPS 919, ETA 1:19:22.
+2026-12-07 11:41:34.641 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 294.771
+2026-12-07 11:41:34.648 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 206.800
+2026-12-07 11:41:37.449 +00:00 | SUCCESS  | zsceval.runner.shared.overcooked_runner:eval:375 - eval average sparse rewards 204.000 10 episodes, total num timesteps 5620000/10000000
+2026-12-07 11:45:10.217 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 1:15:43                │
+│ Episodes        │ 290                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 920                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 5820000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 11:45:10.217 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 290/500 episodes, total num timesteps 5820000/10000000, FPS 920, ETA 1:15:43.
+2026-12-07 11:45:10.217 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 294.303
+2026-12-07 11:45:10.223 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 206.800
+2026-12-07 11:48:43.316 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 1:12:03                │
+│ Episodes        │ 300                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 920                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 6020000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 11:48:43.317 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 300/500 episodes, total num timesteps 6020000/10000000, FPS 920, ETA 1:12:03.
+2026-12-07 11:48:43.317 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 300.234
+2026-12-07 11:48:43.323 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 212.400
+2026-12-07 11:48:46.101 +00:00 | SUCCESS  | zsceval.runner.shared.overcooked_runner:eval:375 - eval average sparse rewards 208.000 10 episodes, total num timesteps 6020000/10000000
+2026-12-07 11:52:18.669 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 1:08:24                │
+│ Episodes        │ 310                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 920                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 6220000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 11:52:18.669 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 310/500 episodes, total num timesteps 6220000/10000000, FPS 920, ETA 1:08:24.
+2026-12-07 11:52:18.669 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 293.931
+2026-12-07 11:52:18.676 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 206.800
+2026-12-07 11:55:53.648 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 1:04:46                │
+│ Episodes        │ 320                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 921                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 6420000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 11:55:53.649 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 320/500 episodes, total num timesteps 6420000/10000000, FPS 921, ETA 1:04:46.
+2026-12-07 11:55:53.649 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 301.432
+2026-12-07 11:55:53.655 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 214.000
+2026-12-07 11:55:56.528 +00:00 | SUCCESS  | zsceval.runner.shared.overcooked_runner:eval:375 - eval average sparse rewards 212.000 10 episodes, total num timesteps 6420000/10000000
+2026-12-07 11:59:31.775 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 1:01:09                │
+│ Episodes        │ 330                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 921                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 6620000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 11:59:31.775 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 330/500 episodes, total num timesteps 6620000/10000000, FPS 921, ETA 1:01:09.
+2026-12-07 11:59:31.775 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 300.333
+2026-12-07 11:59:31.782 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 213.200
+2026-12-07 12:03:06.384 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:57:31                │
+│ Episodes        │ 340                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 921                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 6820000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 12:03:06.384 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 340/500 episodes, total num timesteps 6820000/10000000, FPS 921, ETA 0:57:31.
+2026-12-07 12:03:06.385 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 297.411
+2026-12-07 12:03:06.400 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 210.400
+2026-12-07 12:03:09.300 +00:00 | SUCCESS  | zsceval.runner.shared.overcooked_runner:eval:375 - eval average sparse rewards 216.000 10 episodes, total num timesteps 6820000/10000000
+2026-12-07 12:06:43.377 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:53:54                │
+│ Episodes        │ 350                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 921                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 7020000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 12:06:43.377 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 350/500 episodes, total num timesteps 7020000/10000000, FPS 921, ETA 0:53:54.
+2026-12-07 12:06:43.377 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 275.859
+2026-12-07 12:06:43.384 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 194.800
+2026-12-07 12:10:16.336 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:50:15                │
+│ Episodes        │ 360                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 921                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 7220000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 12:10:16.337 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 360/500 episodes, total num timesteps 7220000/10000000, FPS 921, ETA 0:50:15.
+2026-12-07 12:10:16.337 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 302.312
+2026-12-07 12:10:16.344 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 215.600
+2026-12-07 12:10:19.150 +00:00 | SUCCESS  | zsceval.runner.shared.overcooked_runner:eval:375 - eval average sparse rewards 208.000 10 episodes, total num timesteps 7220000/10000000
+2026-12-07 12:13:53.284 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:46:38                │
+│ Episodes        │ 370                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 921                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 7420000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 12:13:53.284 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 370/500 episodes, total num timesteps 7420000/10000000, FPS 921, ETA 0:46:38.
+2026-12-07 12:13:53.285 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 302.479
+2026-12-07 12:13:53.291 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 216.000
+2026-12-07 12:17:31.976 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:43:02                │
+│ Episodes        │ 380                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 921                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 7620000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 12:17:31.976 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 380/500 episodes, total num timesteps 7620000/10000000, FPS 921, ETA 0:43:02.
+2026-12-07 12:17:31.977 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 303.538
+2026-12-07 12:17:31.984 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 217.200
+2026-12-07 12:17:34.870 +00:00 | SUCCESS  | zsceval.runner.shared.overcooked_runner:eval:375 - eval average sparse rewards 218.000 10 episodes, total num timesteps 7620000/10000000
+2026-12-07 12:21:13.730 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:39:26                │
+│ Episodes        │ 390                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 921                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 7820000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 12:21:13.730 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 390/500 episodes, total num timesteps 7820000/10000000, FPS 921, ETA 0:39:26.
+2026-12-07 12:21:13.730 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 304.198
+2026-12-07 12:21:13.737 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 218.000
+2026-12-07 12:24:51.785 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:35:49                │
+│ Episodes        │ 400                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 921                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 8020000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 12:24:51.785 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 400/500 episodes, total num timesteps 8020000/10000000, FPS 921, ETA 0:35:49.
+2026-12-07 12:24:51.786 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 303.611
+2026-12-07 12:24:51.792 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 217.600
+2026-12-07 12:24:54.646 +00:00 | SUCCESS  | zsceval.runner.shared.overcooked_runner:eval:375 - eval average sparse rewards 220.000 10 episodes, total num timesteps 8020000/10000000
+2026-12-07 12:28:31.324 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:32:13                │
+│ Episodes        │ 410                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 920                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 8220000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 12:28:31.324 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 410/500 episodes, total num timesteps 8220000/10000000, FPS 920, ETA 0:32:13.
+2026-12-07 12:28:31.325 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 298.546
+2026-12-07 12:28:31.331 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 213.200
+2026-12-07 12:32:08.932 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:28:35                │
+│ Episodes        │ 420                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 920                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 8420000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 12:32:08.932 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 420/500 episodes, total num timesteps 8420000/10000000, FPS 920, ETA 0:28:35.
+2026-12-07 12:32:08.932 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 299.615
+2026-12-07 12:32:08.939 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 214.400
+2026-12-07 12:32:11.796 +00:00 | SUCCESS  | zsceval.runner.shared.overcooked_runner:eval:375 - eval average sparse rewards 216.000 10 episodes, total num timesteps 8420000/10000000
+2026-12-07 12:35:50.173 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:24:59                │
+│ Episodes        │ 430                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 920                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 8620000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 12:35:50.174 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 430/500 episodes, total num timesteps 8620000/10000000, FPS 920, ETA 0:24:59.
+2026-12-07 12:35:50.174 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 297.713
+2026-12-07 12:35:50.184 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 212.400
+2026-12-07 12:39:28.127 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:21:22                │
+│ Episodes        │ 440                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 920                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 8820000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 12:39:28.127 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 440/500 episodes, total num timesteps 8820000/10000000, FPS 920, ETA 0:21:22.
+2026-12-07 12:39:28.128 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 281.764
+2026-12-07 12:39:28.134 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 199.200
+2026-12-07 12:39:31.036 +00:00 | SUCCESS  | zsceval.runner.shared.overcooked_runner:eval:375 - eval average sparse rewards 200.000 10 episodes, total num timesteps 8820000/10000000
+2026-12-07 12:43:09.360 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:17:45                │
+│ Episodes        │ 450                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 919                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 9020000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 12:43:09.360 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 450/500 episodes, total num timesteps 9020000/10000000, FPS 919, ETA 0:17:45.
+2026-12-07 12:43:09.360 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 297.603
+2026-12-07 12:43:09.366 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 212.800
+2026-12-07 12:46:45.762 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:14:07                │
+│ Episodes        │ 460                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 920                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 9220000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 12:46:45.762 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 460/500 episodes, total num timesteps 9220000/10000000, FPS 920, ETA 0:14:07.
+2026-12-07 12:46:45.762 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 282.028
+2026-12-07 12:46:45.769 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 199.600
+2026-12-07 12:46:48.702 +00:00 | SUCCESS  | zsceval.runner.shared.overcooked_runner:eval:375 - eval average sparse rewards 200.000 10 episodes, total num timesteps 9220000/10000000
+2026-12-07 12:50:25.366 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:10:30                │
+│ Episodes        │ 470                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 919                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 9420000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 12:50:25.366 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 470/500 episodes, total num timesteps 9420000/10000000, FPS 919, ETA 0:10:30.
+2026-12-07 12:50:25.367 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 296.921
+2026-12-07 12:50:25.373 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 212.400
+2026-12-07 12:54:08.051 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:06:53                │
+│ Episodes        │ 480                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 919                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 9620000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 12:54:08.051 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 480/500 episodes, total num timesteps 9620000/10000000, FPS 919, ETA 0:06:53.
+2026-12-07 12:54:08.051 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 302.069
+2026-12-07 12:54:08.058 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 217.600
+2026-12-07 12:54:10.997 +00:00 | SUCCESS  | zsceval.runner.shared.overcooked_runner:eval:375 - eval average sparse rewards 218.000 10 episodes, total num timesteps 9620000/10000000
+2026-12-07 12:57:57.485 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:03:16                │
+│ Episodes        │ 490                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 918                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 9820000                │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 12:57:57.485 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 490/500 episodes, total num timesteps 9820000/10000000, FPS 918, ETA 0:03:16.
+2026-12-07 12:57:57.486 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 301.528
+2026-12-07 12:57:57.498 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 217.200
+2026-12-07 13:01:21.124 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:134 - training process:
+┌─────────────────┬────────────────────────┐
+│ Algorithm       │ mappo                  │
+│ ETA             │ 0:00:00                │
+│ Episodes        │ 499                    │
+│ Experiment      │ sp_task9_random0_seed2 │
+│ FPS             │ 917                    │
+│ Layout          │ random0                │
+│ Seed            │ 2                      │
+│ Timesteps       │ 10000000               │
+│ Total Episodes  │ 500                    │
+│ Total Timesteps │ 10000000               │
+└─────────────────┴────────────────────────┘
+
+2026-12-07 13:01:21.124 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:135 - Layout random0 Algo mappo Exp sp_task9_random0_seed2 Seed 2 updates 499/500 episodes, total num timesteps 10000000/10000000, FPS 917, ETA 0:00:00.
+2026-12-07 13:01:21.124 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:151 - average episode rewards is 298.469
+2026-12-07 13:01:21.140 +00:00 | INFO     | zsceval.runner.shared.overcooked_runner:run:179 - average sparse rewards is 214.400
+2026-12-07 13:01:24.169 +00:00 | SUCCESS  | zsceval.runner.shared.overcooked_runner:eval:375 - eval average sparse rewards 220.000 10 episodes, total num timesteps 10000000/10000000
