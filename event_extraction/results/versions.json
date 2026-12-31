@@ -1,0 +1,14 @@
+{
+  "repo": "63b69a58afca4160c93dfb28a8226fb800b5d500",
+  "checkpoints": "63b69a58afca4160c93dfb28a8226fb800b5d500",
+  "zsc_eval": "f940869afc42b688332a385892d8dbb57a190f95",
+  "code": "notebook snapshot",
+  "hashes": {
+    "src/event_extractor.py": "c504e894ca2133d4f181318f1416e31883a1710d9761d05155d4eacd1dd620d2",
+    "tests/test_events.py": "77c8b93188b16a9b76b4f5c5c4eed5f1fb9239ad38ea2c913cc5207f6e2fd82c",
+    "checks/check_self_play.py": "b4e7f98381f14116cdd0c6069a130bc24b3e4c8b77b1a789e8a24b07b1acd015",
+    "checks/check_scripted.py": "fa02e50f5a13ad018cd1193abeaffdd64490ed6f27d2ff44659d04469457289b"
+  },
+  "episodes_per_seed": 1,
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]"
+}

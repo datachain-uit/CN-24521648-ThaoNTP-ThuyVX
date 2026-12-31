@@ -1,0 +1,7 @@
+test_eight_steps (test_events.TestEvents.test_eight_steps) ... ok
+test_shared_target (test_events.TestEvents.test_shared_target) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.073s
+
+OK
