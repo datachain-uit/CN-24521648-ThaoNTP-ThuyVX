@@ -1,0 +1,1283 @@
+[
+  {
+    "layout_name": "random0",
+    "canonical": "forced_coordination",
+    "zsc_old": "random0",
+    "episode_alias": "demo_random0",
+    "cur_gameloop": 34,
+    "state": {
+      "players": [
+        {
+          "position": [
+            3,
+            1
+          ],
+          "orientation": [
+            -1,
+            0
+          ],
+          "held_object": null
+        },
+        {
+          "position": [
+            1,
+            2
+          ],
+          "orientation": [
+            0,
+            -1
+          ],
+          "held_object": null
+        }
+      ],
+      "objects": [],
+      "bonus_orders": [],
+      "all_orders": [
+        {
+          "ingredients": [
+            "onion"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "onion"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "onion",
+            "onion"
+          ]
+        },
+        {
+          "ingredients": [
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "tomato",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "tomato",
+            "tomato",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "onion",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "tomato",
+            "tomato"
+          ]
+        }
+      ],
+      "timestep": 0
+    },
+    "joint_action_raw": "[[0, 0], [0, 0]]",
+    "joint_action_old": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "reward": 0.0,
+    "score": 0.0
+  },
+  {
+    "layout_name": "random0",
+    "canonical": "forced_coordination",
+    "zsc_old": "random0",
+    "episode_alias": "demo_random0",
+    "cur_gameloop": 35,
+    "state": {
+      "players": [
+        {
+          "position": [
+            3,
+            1
+          ],
+          "orientation": [
+            -1,
+            0
+          ],
+          "held_object": null
+        },
+        {
+          "position": [
+            1,
+            2
+          ],
+          "orientation": [
+            0,
+            -1
+          ],
+          "held_object": null
+        }
+      ],
+      "objects": [],
+      "bonus_orders": [],
+      "all_orders": [
+        {
+          "ingredients": [
+            "onion"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "onion"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "onion",
+            "onion"
+          ]
+        },
+        {
+          "ingredients": [
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "tomato",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "tomato",
+            "tomato",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "onion",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "tomato",
+            "tomato"
+          ]
+        }
+      ],
+      "timestep": 0
+    },
+    "joint_action_raw": "['INTERACT', [0, 0]]",
+    "joint_action_old": [
+      "interact",
+      [
+        0,
+        0
+      ]
+    ],
+    "reward": 0.0,
+    "score": 0.0
+  },
+  {
+    "layout_name": "random0",
+    "canonical": "forced_coordination",
+    "zsc_old": "random0",
+    "episode_alias": "demo_random0",
+    "cur_gameloop": 36,
+    "state": {
+      "players": [
+        {
+          "position": [
+            3,
+            1
+          ],
+          "orientation": [
+            -1,
+            0
+          ],
+          "held_object": null
+        },
+        {
+          "position": [
+            1,
+            2
+          ],
+          "orientation": [
+            0,
+            -1
+          ],
+          "held_object": null
+        }
+      ],
+      "objects": [],
+      "bonus_orders": [],
+      "all_orders": [
+        {
+          "ingredients": [
+            "onion"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "onion"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "onion",
+            "onion"
+          ]
+        },
+        {
+          "ingredients": [
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "tomato",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "tomato",
+            "tomato",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "onion",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "tomato",
+            "tomato"
+          ]
+        }
+      ],
+      "timestep": 0
+    },
+    "joint_action_raw": "[[0, 0], [0, 0]]",
+    "joint_action_old": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "reward": 0.0,
+    "score": 0.0
+  },
+  {
+    "layout_name": "coordination_ring",
+    "canonical": "coordination_ring",
+    "zsc_old": "random1",
+    "episode_alias": "demo_random1",
+    "cur_gameloop": 24,
+    "state": {
+      "players": [
+        {
+          "position": [
+            2,
+            1
+          ],
+          "orientation": [
+            0,
+            -1
+          ],
+          "held_object": null
+        },
+        {
+          "position": [
+            1,
+            3
+          ],
+          "orientation": [
+            0,
+            1
+          ],
+          "held_object": null
+        }
+      ],
+      "objects": [],
+      "bonus_orders": [],
+      "all_orders": [
+        {
+          "ingredients": [
+            "onion"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "onion"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "onion",
+            "onion"
+          ]
+        },
+        {
+          "ingredients": [
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "tomato",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "tomato",
+            "tomato",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "onion",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "tomato",
+            "tomato"
+          ]
+        }
+      ],
+      "timestep": 0
+    },
+    "joint_action_raw": "[[1, 0], [0, 0]]",
+    "joint_action_old": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "reward": 0.0,
+    "score": 0.0
+  },
+  {
+    "layout_name": "coordination_ring",
+    "canonical": "coordination_ring",
+    "zsc_old": "random1",
+    "episode_alias": "demo_random1",
+    "cur_gameloop": 25,
+    "state": {
+      "players": [
+        {
+          "position": [
+            3,
+            1
+          ],
+          "orientation": [
+            1,
+            0
+          ],
+          "held_object": null
+        },
+        {
+          "position": [
+            1,
+            3
+          ],
+          "orientation": [
+            0,
+            1
+          ],
+          "held_object": null
+        }
+      ],
+      "objects": [],
+      "bonus_orders": [],
+      "all_orders": [
+        {
+          "ingredients": [
+            "onion"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "onion"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "onion",
+            "onion"
+          ]
+        },
+        {
+          "ingredients": [
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "tomato",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "tomato",
+            "tomato",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "onion",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "tomato",
+            "tomato"
+          ]
+        }
+      ],
+      "timestep": 0
+    },
+    "joint_action_raw": "[[0, 0], 'INTERACT']",
+    "joint_action_old": [
+      [
+        0,
+        0
+      ],
+      "interact"
+    ],
+    "reward": 0.0,
+    "score": 0.0
+  },
+  {
+    "layout_name": "coordination_ring",
+    "canonical": "coordination_ring",
+    "zsc_old": "random1",
+    "episode_alias": "demo_random1",
+    "cur_gameloop": 26,
+    "state": {
+      "players": [
+        {
+          "position": [
+            3,
+            1
+          ],
+          "orientation": [
+            1,
+            0
+          ],
+          "held_object": null
+        },
+        {
+          "position": [
+            1,
+            3
+          ],
+          "orientation": [
+            0,
+            1
+          ],
+          "held_object": {
+            "name": "onion",
+            "position": [
+              1,
+              3
+            ]
+          }
+        }
+      ],
+      "objects": [],
+      "bonus_orders": [],
+      "all_orders": [
+        {
+          "ingredients": [
+            "onion"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "onion"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "onion",
+            "onion"
+          ]
+        },
+        {
+          "ingredients": [
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "tomato",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "tomato",
+            "tomato",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "onion",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "tomato",
+            "tomato"
+          ]
+        }
+      ],
+      "timestep": 0
+    },
+    "joint_action_raw": "[[0, 0], [0, 0]]",
+    "joint_action_old": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "reward": 0.0,
+    "score": 0.0
+  },
+  {
+    "layout_name": "asymmetric_advantages",
+    "canonical": "asymmetric_advantages",
+    "zsc_old": "unident_s",
+    "episode_alias": "demo_unident_s",
+    "cur_gameloop": 25,
+    "state": {
+      "players": [
+        {
+          "position": [
+            6,
+            2
+          ],
+          "orientation": [
+            0,
+            -1
+          ],
+          "held_object": null
+        },
+        {
+          "position": [
+            1,
+            1
+          ],
+          "orientation": [
+            0,
+            -1
+          ],
+          "held_object": null
+        }
+      ],
+      "objects": [],
+      "bonus_orders": [],
+      "all_orders": [
+        {
+          "ingredients": [
+            "onion"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "onion"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "onion",
+            "onion"
+          ]
+        },
+        {
+          "ingredients": [
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "tomato",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "tomato",
+            "tomato",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "onion",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "tomato",
+            "tomato"
+          ]
+        }
+      ],
+      "timestep": 0
+    },
+    "joint_action_raw": "[[0, 0], [0, 0]]",
+    "joint_action_old": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "reward": 0.0,
+    "score": 0.0
+  },
+  {
+    "layout_name": "asymmetric_advantages",
+    "canonical": "asymmetric_advantages",
+    "zsc_old": "unident_s",
+    "episode_alias": "demo_unident_s",
+    "cur_gameloop": 26,
+    "state": {
+      "players": [
+        {
+          "position": [
+            6,
+            2
+          ],
+          "orientation": [
+            0,
+            -1
+          ],
+          "held_object": null
+        },
+        {
+          "position": [
+            1,
+            1
+          ],
+          "orientation": [
+            0,
+            -1
+          ],
+          "held_object": null
+        }
+      ],
+      "objects": [],
+      "bonus_orders": [],
+      "all_orders": [
+        {
+          "ingredients": [
+            "onion"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "onion"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "onion",
+            "onion"
+          ]
+        },
+        {
+          "ingredients": [
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "tomato",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "tomato",
+            "tomato",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "onion",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "tomato",
+            "tomato"
+          ]
+        }
+      ],
+      "timestep": 0
+    },
+    "joint_action_raw": "['INTERACT', [0, 0]]",
+    "joint_action_old": [
+      "interact",
+      [
+        0,
+        0
+      ]
+    ],
+    "reward": 0.0,
+    "score": 0.0
+  },
+  {
+    "layout_name": "asymmetric_advantages",
+    "canonical": "asymmetric_advantages",
+    "zsc_old": "unident_s",
+    "episode_alias": "demo_unident_s",
+    "cur_gameloop": 27,
+    "state": {
+      "players": [
+        {
+          "position": [
+            6,
+            2
+          ],
+          "orientation": [
+            0,
+            -1
+          ],
+          "held_object": null
+        },
+        {
+          "position": [
+            1,
+            1
+          ],
+          "orientation": [
+            0,
+            -1
+          ],
+          "held_object": null
+        }
+      ],
+      "objects": [],
+      "bonus_orders": [],
+      "all_orders": [
+        {
+          "ingredients": [
+            "onion"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "onion"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "onion",
+            "onion"
+          ]
+        },
+        {
+          "ingredients": [
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "tomato",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "tomato",
+            "tomato",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "onion",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "tomato",
+            "tomato"
+          ]
+        }
+      ],
+      "timestep": 0
+    },
+    "joint_action_raw": "[[0, 0], 'INTERACT']",
+    "joint_action_old": [
+      [
+        0,
+        0
+      ],
+      "interact"
+    ],
+    "reward": 0.0,
+    "score": 0.0
+  },
+  {
+    "layout_name": "cramped_room",
+    "canonical": "cramped_room",
+    "zsc_old": "simple",
+    "episode_alias": "demo_simple",
+    "cur_gameloop": 22,
+    "state": {
+      "players": [
+        {
+          "position": [
+            1,
+            1
+          ],
+          "orientation": [
+            -1,
+            0
+          ],
+          "held_object": null
+        },
+        {
+          "position": [
+            3,
+            1
+          ],
+          "orientation": [
+            0,
+            -1
+          ],
+          "held_object": null
+        }
+      ],
+      "objects": [],
+      "bonus_orders": [],
+      "all_orders": [
+        {
+          "ingredients": [
+            "onion"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "onion"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "onion",
+            "onion"
+          ]
+        },
+        {
+          "ingredients": [
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "tomato",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "tomato",
+            "tomato",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "onion",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "tomato",
+            "tomato"
+          ]
+        }
+      ],
+      "timestep": 0
+    },
+    "joint_action_raw": "[[0, 0], [-1, 0]]",
+    "joint_action_old": [
+      [
+        0,
+        0
+      ],
+      [
+        -1,
+        0
+      ]
+    ],
+    "reward": 0.0,
+    "score": 0.0
+  },
+  {
+    "layout_name": "cramped_room",
+    "canonical": "cramped_room",
+    "zsc_old": "simple",
+    "episode_alias": "demo_simple",
+    "cur_gameloop": 23,
+    "state": {
+      "players": [
+        {
+          "position": [
+            1,
+            1
+          ],
+          "orientation": [
+            -1,
+            0
+          ],
+          "held_object": null
+        },
+        {
+          "position": [
+            2,
+            1
+          ],
+          "orientation": [
+            -1,
+            0
+          ],
+          "held_object": null
+        }
+      ],
+      "objects": [],
+      "bonus_orders": [],
+      "all_orders": [
+        {
+          "ingredients": [
+            "onion"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "onion"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "onion",
+            "onion"
+          ]
+        },
+        {
+          "ingredients": [
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "tomato",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "tomato",
+            "tomato",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "onion",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "tomato",
+            "tomato"
+          ]
+        }
+      ],
+      "timestep": 0
+    },
+    "joint_action_raw": "['INTERACT', [0, 0]]",
+    "joint_action_old": [
+      "interact",
+      [
+        0,
+        0
+      ]
+    ],
+    "reward": 0.0,
+    "score": 0.0
+  },
+  {
+    "layout_name": "cramped_room",
+    "canonical": "cramped_room",
+    "zsc_old": "simple",
+    "episode_alias": "demo_simple",
+    "cur_gameloop": 24,
+    "state": {
+      "players": [
+        {
+          "position": [
+            1,
+            1
+          ],
+          "orientation": [
+            -1,
+            0
+          ],
+          "held_object": {
+            "name": "onion",
+            "position": [
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "position": [
+            2,
+            1
+          ],
+          "orientation": [
+            -1,
+            0
+          ],
+          "held_object": null
+        }
+      ],
+      "objects": [],
+      "bonus_orders": [],
+      "all_orders": [
+        {
+          "ingredients": [
+            "onion"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "onion"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "onion",
+            "onion"
+          ]
+        },
+        {
+          "ingredients": [
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "tomato",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "tomato",
+            "tomato",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "onion",
+            "tomato"
+          ]
+        },
+        {
+          "ingredients": [
+            "onion",
+            "tomato",
+            "tomato"
+          ]
+        }
+      ],
+      "timestep": 0
+    },
+    "joint_action_raw": "[[0, 0], [0, 0]]",
+    "joint_action_old": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "reward": 0.0,
+    "score": 0.0
+  }
+]
