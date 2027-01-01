@@ -1,0 +1,5 @@
+role,episodes,IDs,pairs,forced_coordination,coordination_ring,asymmetric_advantages,cramped_room
+train,34,20,10,6,9,10,9
+validation,11,6,3,2,3,3,3
+human_test,11,6,3,2,3,3,3
+hproxy,12,8,4,2,3,3,4

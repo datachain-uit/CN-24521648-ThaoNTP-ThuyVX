@@ -1,0 +1,9 @@
+layout,split,legacy_trials,current_trials
+forced_coordination,train,6,9
+coordination_ring,train,8,13
+asymmetric_advantages,train,9,14
+cramped_room,train,8,14
+forced_coordination,test,6,3
+coordination_ring,test,8,5
+asymmetric_advantages,test,8,5
+cramped_room,test,8,5

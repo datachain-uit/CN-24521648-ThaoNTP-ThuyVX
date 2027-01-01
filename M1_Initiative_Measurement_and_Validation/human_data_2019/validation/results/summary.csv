@@ -1,0 +1,6 @@
+layout,episodes,unique_IDs,train_IDs,test_IDs,overlap_IDs,train_episodes,test_episodes,shared_trials,timesteps
+forced_coordination,12,24,18,6,0,9,3,0,14375
+coordination_ring,18,36,26,10,0,13,5,0,21589
+asymmetric_advantages,19,38,28,10,0,14,5,0,22793
+cramped_room,19,38,28,10,0,14,5,0,22801
+ALL4,68,40,36,26,22,50,18,0,81558

@@ -1,0 +1,7 @@
+left,right,IDs,trials
+train,validation,0,0
+train,human_test,0,0
+train,hproxy,0,0
+validation,human_test,0,0
+validation,hproxy,0,0
+human_test,hproxy,0,0

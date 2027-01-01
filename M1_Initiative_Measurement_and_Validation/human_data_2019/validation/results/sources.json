@@ -1,0 +1,24 @@
+{
+  "commits": {
+    "HumanCompatibleAI/overcooked_ai": "739950a079cdaed5a44fcc662efc40244c205d06",
+    "HumanCompatibleAI/human_aware_rl": "55c37ae04e77f867cf452a0df4c98642d2034027",
+    "datachain-uit/CN-24521648-ThaoNTP-ThuyVX": "61c804f19e26ee30771004c44de67f3b78c84c9b",
+    "sjtu-marl/ZSC-Eval": "f940869afc42b688332a385892d8dbb57a190f95"
+  },
+  "sha256": {
+    "overcooked_ai/src/human_aware_rl/static/human_data/cleaned/2019_hh_trials_all.pickle": "ea5a05654173406c63436d8ffc0df4e2421c2bd5b82d2429d0173920710e7e01",
+    "overcooked_ai/src/human_aware_rl/static/human_data/cleaned/2019_hh_trials_test.pickle": "4ec605a7560bfeb7f59be2d9e34fbd6b4ecb1419a22de1971082018c1239d42b",
+    "overcooked_ai/src/human_aware_rl/static/human_data/cleaned/2019_hh_trials_train.pickle": "5c9e67f62284b233dde900ca54f34e97e09925c1d5f5066bf8633cee6e7cd97d",
+    "human_aware_rl/human_aware_rl/data/human/anonymized/clean_test_trials.pkl": "59979552a053f1efe762de976f37dd83e269d70d19b67613c61e856c86705666",
+    "human_aware_rl/human_aware_rl/data/human/anonymized/clean_train_trials.pkl": "28659cfd09ee033d82b56bed905b239f078877e1b09d1f1b916e4bc0480ca4fa",
+    "CN-24521648-ThaoNTP-ThuyVX/M1_Initiative_Measurement_and_Validation/event_extraction/src/event_extractor.py": "c504e894ca2133d4f181318f1416e31883a1710d9761d05155d4eacd1dd620d2",
+    "ZSC-Eval/zsceval/envs/overcooked/overcooked_ai_py/data/layouts/__init__.py": "ac9e67fa348fc40db37da1829e058d9d9c0eaf9e4fa64857edee6376ac273162",
+    "ZSC-Eval/zsceval/envs/overcooked/overcooked_ai_py/data/layouts/random0.layout": "74a9f30599769e85fbee9ebbb863986d72ae4a6b8e869f88d057f36812c1289f",
+    "ZSC-Eval/zsceval/envs/overcooked/overcooked_ai_py/data/layouts/random1.layout": "aca8337def4d248d071a96973b66fa8802377993d80e57a4ca18a108b85df7e8",
+    "ZSC-Eval/zsceval/envs/overcooked/overcooked_ai_py/data/layouts/simple.layout": "6e0cbef4a8d90336d9fb105ed62be0262b8a206e069723468d90ca5ee5c44239",
+    "ZSC-Eval/zsceval/envs/overcooked/overcooked_ai_py/data/layouts/unident_s.layout": "25f57092e567ea88dcd0d204a4e8a8336e94334e7923e756b2b839b0e9c9bc52",
+    "ZSC-Eval/zsceval/envs/overcooked/overcooked_ai_py/mdp/actions.py": "8eda11d984fcf2a24bff032e4db811f4066d273c6e626ca9edf96fc5a16abf67",
+    "ZSC-Eval/zsceval/envs/overcooked/overcooked_ai_py/mdp/overcooked_mdp.py": "e0debc8a06d291053d89828ba4f3b2c901ec02fb5b08fbb6591d07c523d82641",
+    "ZSC-Eval/zsceval/envs/overcooked/overcooked_ai_py/utils.py": "efc121143f6453f7da0b58ea23f0db227538ce54d9acdc22072e7d7cfc943742"
+  }
+}

@@ -1,0 +1,5 @@
+TRAIN rows / TEST columns,forced_coordination,coordination_ring,asymmetric_advantages,cramped_room
+forced_coordination,0,4,2,6
+coordination_ring,2,0,4,6
+asymmetric_advantages,2,6,0,8
+cramped_room,6,8,8,0

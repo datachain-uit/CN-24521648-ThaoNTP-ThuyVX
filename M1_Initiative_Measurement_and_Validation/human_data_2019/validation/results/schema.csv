@@ -1,0 +1,22 @@
+column,dtype,missing
+Unnamed: 0,int64,0
+cur_gameloop,float64,0
+joint_action,object,0
+layout,object,0
+layout_name,object,0
+reward,float64,0
+score,float64,0
+state,object,0
+time_elapsed,float64,0
+time_left,float64,0
+trial_id,int64,0
+player_0_is_human,bool,0
+player_1_is_human,bool,0
+player_0_id,int64,0
+player_1_id,int64,0
+cur_gameloop_total,int64,0
+score_total,float64,0
+button_press,int64,0
+button_press_total,int64,0
+timesteps_since_interact,int64,0
+button_presses_per_timstep,float64,0
