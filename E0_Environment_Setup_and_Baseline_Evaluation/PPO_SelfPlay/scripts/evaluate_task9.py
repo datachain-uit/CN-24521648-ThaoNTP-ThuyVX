@@ -60,9 +60,9 @@ def main():
     args = ap.parse_args()
     repo = args.repo.expanduser().resolve()
     source = args.source.expanduser().resolve()
-    root = repo / 'E0_PPO_SelfPlay'
-    evaluator = repo / 'E0_ZSC_Eval/scripts/eval_crossplay_v2.py'
-    e0_protocol = repo / 'E0_ZSC_Eval/results/evaluation/v2/evaluation_protocol_v2.json'
+    root = repo / 'E0_Environment_Setup_and_Baseline_Evaluation/PPO_SelfPlay'
+    evaluator = repo / 'E0_Environment_Setup_and_Baseline_Evaluation/ZSC_Eval/scripts/eval_crossplay_v2.py'
+    e0_protocol = repo / 'E0_Environment_Setup_and_Baseline_Evaluation/ZSC_Eval/results/evaluation/v2/evaluation_protocol_v2.json'
     if not (source / 'zsceval').is_dir():
         raise SystemExit(f'ZSC-Eval source not found: {source}')
     if not evaluator.is_file() or not e0_protocol.is_file():

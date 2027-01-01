@@ -55,7 +55,7 @@ Bảng dưới là **mean episodic sparse reward**; thứ tự cặp luôn là `
 ## 4. Cấu trúc artifacts
 
 ```text
-E0_ZSC_Eval/
+E0_Environment_Setup_and_Baseline_Evaluation/ZSC_Eval/
 ├── README.md
 ├── notebooks/
 │   └── e0-evaluation-fixed.ipynb    # notebook E0 v2 đã chạy, 1.800 episodes

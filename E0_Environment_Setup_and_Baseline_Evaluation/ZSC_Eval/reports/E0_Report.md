@@ -181,7 +181,7 @@ Machine-readable: `results/evaluation/v2/checkpoint_sha256.json` và `checkpoint
 
 Mô tả thay đổi và SHA-256 script: `results/evaluation/v2/eval_source_modifications.md`. Đây là **change description**, **chưa phải file `git diff` nguyên văn**. Notebook Evaluation v2: [`notebooks/e0-evaluation-fixed.ipynb`](../notebooks/e0-evaluation-fixed.ipynb). Minh chứng dữ liệu/scripts E0 v2: [commit `5b05b40`](https://github.com/datachain-uit/CN-24521648-ThaoNTP-ThuyVX/commit/5b05b4031b9257b45ad32edd649e702d1b507ad1).
 
-**Đường dẫn sản phẩm chính** tính từ `E0_ZSC_Eval/`:
+**Đường dẫn sản phẩm chính** tính từ `E0_Environment_Setup_and_Baseline_Evaluation/ZSC_Eval/`:
 
 - **Raw evaluation:** `results/evaluation/v2/episode_rewards.csv`, `evaluation_summary.csv`, các JSON và log cho từng cặp.
 - **Processed evaluation:** `results/evaluation/v2/evaluation_summary_100.csv`, `deterministic_vs_stochastic.csv`, `crossplay_heatmap_deterministic_100.png`, `crossplay_heatmap_stochastic_100.png`.

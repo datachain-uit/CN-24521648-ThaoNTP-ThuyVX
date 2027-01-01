@@ -25,7 +25,7 @@ Xem thêm [điểm từng episode](./evaluation/stochastic_100/episode_rewards.c
 
 - Framework và thuật toán dùng cho cả 9 lượt là ZSC-Eval và MAPPO Self-Play. Cả 9 lượt đều khớp với [commit upstream f940869](https://github.com/sjtu-marl/ZSC-Eval/tree/f940869afc42b688332a385892d8dbb57a190f95).
 - SHA-256 của training entrypoint là `918814dc674df4ff1ec8ea77c37665f3856d7b2745e5605ad35ca007ddeafb73`.
-- Môi trường Overcooked `old` có 2 agent, horizon 400. Tham khảo [E0 v2](../E0_ZSC_Eval/README.md) cho môi trường `new`.
+- Môi trường Overcooked `old` có 2 agent, horizon 400. Tham khảo [E0 v2](../ZSC_Eval/README.md) cho môi trường `new`.
 - Mỗi lượt chạy 10 triệu environment steps với recurrent policy, 50 rollout threads, 15 PPO epochs và reward shaping horizon 100 triệu bước. Hệ số entropy lần lượt là 0.2, 0.05 và 0.01 tại các mốc 0, 5 triệu và 10 triệu bước.
 - Lệnh đánh giá trong training dùng `--eval_stochastic --eval_episodes 100 --n_eval_rollout_threads 10`. Log tại mốc 10 triệu bước ghi nhận 10 episode mỗi lần đánh giá.
 

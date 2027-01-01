@@ -159,7 +159,7 @@ def run(root: Path, out: Path):
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("--e0-root", type=Path, required=True,
-                   help="Local path to CN-.../E0_ZSC_Eval directory")
+                   help="Local path to CN-.../E0_Environment_Setup_and_Baseline_Evaluation/ZSC_Eval directory")
     p.add_argument("--out", type=Path, default=None)
     a = p.parse_args()
     run(a.e0_root, a.out or a.e0_root / "results" / "evaluation")

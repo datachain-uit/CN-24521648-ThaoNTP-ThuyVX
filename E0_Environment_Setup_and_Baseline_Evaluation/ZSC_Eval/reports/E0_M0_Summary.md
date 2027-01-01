@@ -8,4 +8,4 @@
 
 **Sản phẩm và giới hạn.** Đã lưu notebook, script, checkpoint/SHA-256, logs, dữ liệu episode, CI, heatmap và báo cáo; chưa đánh giá với người thật. E0 v2 được cô xác nhận đạt yêu cầu ngày 04/12/2026.
 
-**Minh chứng:** [commit E0 v2 `5b05b40`](https://github.com/datachain-uit/CN-24521648-ThaoNTP-ThuyVX/commit/5b05b4031b9257b45ad32edd649e702d1b507ad1) · [báo cáo](https://github.com/datachain-uit/CN-24521648-ThaoNTP-ThuyVX/blob/main/E0_ZSC_Eval/reports/E0_Report.md) · [kết quả](https://github.com/datachain-uit/CN-24521648-ThaoNTP-ThuyVX/tree/main/E0_ZSC_Eval/results/evaluation/v2).
+**Minh chứng:** [commit E0 v2 `5b05b40`](https://github.com/datachain-uit/CN-24521648-ThaoNTP-ThuyVX/commit/5b05b4031b9257b45ad32edd649e702d1b507ad1) · [báo cáo](https://github.com/datachain-uit/CN-24521648-ThaoNTP-ThuyVX/blob/main/E0_Environment_Setup_and_Baseline_Evaluation/ZSC_Eval/reports/E0_Report.md) · [kết quả](https://github.com/datachain-uit/CN-24521648-ThaoNTP-ThuyVX/tree/main/E0_Environment_Setup_and_Baseline_Evaluation/ZSC_Eval/results/evaluation/v2).
