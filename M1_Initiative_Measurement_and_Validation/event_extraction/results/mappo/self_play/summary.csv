@@ -1,0 +1,10 @@
+layout,seed,episode,steps,events,handoffs,pot_events,pot_counter,deliveries,sparse,status
+random0,1,0,400,243,44,33,33,11,220,PASS
+random0,2,0,400,240,44,33,33,11,220,PASS
+random0,3,0,400,241,44,33,33,11,220,PASS
+random1,1,0,400,173,8,50,50,16,320,PASS
+random1,2,0,400,214,17,55,55,17,340,PASS
+random1,3,0,400,228,25,52,52,16,320,PASS
+unident_s,1,0,400,242,0,78,78,25,500,PASS
+unident_s,2,0,400,242,0,79,79,25,500,PASS
+unident_s,3,0,400,237,0,79,79,25,500,PASS

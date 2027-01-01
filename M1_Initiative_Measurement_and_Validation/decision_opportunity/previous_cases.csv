@@ -1,0 +1,11 @@
+﻿case,previous_choices,layout,partner,episode,t,agent,opportunity,choice,initiation,response,yield_choice,persistence,wait_option,trigger,events,job,partner_job,hand,choices,complementary,targets,onion_needed,dish_needed,position,conflict,exits,state,baseline
+1,get_dish|get_onion,FC,SP,FC_SP_seed2,117,1,0,0,0,0,0,0,0,completion,put_on_counter,NA,get_onion,empty,get_onion,,"{'get_onion': [(0, 1), (0, 2)]}",4,0,"(1, 1)",None,"[(1, 2)]",constrained,1
+2,get_dish|get_onion,CR,SP,CR_SP_seed2,376,1,1,1,0,0,0,1,0,partner_change,,get_onion,NA,empty,get_dish|get_onion,,"{'get_onion': [(0, 3), (1, 4)], 'get_dish': [(0, 2)]}",2,1,"(1, 3)",None,"[(2, 3), (1, 2)]",choice,1
+3,get_dish|get_onion,AA,SP,AA_SP_seed2,199,0,1,1,1,0,0,0,0,completion,put_onion_in_pot,NA,serve,empty,get_dish|get_onion,get_dish|get_onion,"{'get_onion': [(5, 1)], 'get_dish': [(5, 4)]}",2,1,"(5, 3)",None,"[(6, 3), (5, 2)]",choice,1
+4,get_dish|get_onion,AA,SP,AA_SP_seed2,248,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,NA,empty,get_onion,get_onion,"{'get_onion': [(5, 1)]}",1,0,"(5, 2)",None,"[(6, 2), (5, 3)]",constrained,1
+5,get_dish|get_onion,FC,SP,FC_SP_seed1,348,1,0,0,0,0,0,0,0,completion,put_on_counter,NA,NA,empty,get_onion,,"{'get_onion': [(0, 1), (0, 2)]}",3,0,"(1, 2)",None,"[(1, 3), (1, 1)]",constrained,1
+6,get_dish|get_onion,CR,SP,CR_SP_seed1,262,0,1,1,1,0,0,0,1,partner_change,,NA,NA,empty,get_dish|get_onion,,"{'get_onion': [(0, 3), (1, 4)], 'get_dish': [(0, 2)]}",2,1,"(2, 3)",None,"[(3, 3), (1, 3)]",choice,1
+7,get_dish|get_onion,AA,SP,AA_SP_seed3,358,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,NA,empty,get_onion,get_onion,"{'get_onion': [(5, 1)]}",1,0,"(5, 3)",None,"[(6, 3), (5, 2)]",constrained,1
+8,get_dish|get_onion,AA,SP,AA_SP_seed3,105,0,1,1,1,0,0,0,0,completion,put_onion_in_pot,NA,serve,empty,get_dish|get_onion,get_dish|get_onion,"{'get_onion': [(5, 1)], 'get_dish': [(5, 4)]}",2,1,"(5, 3)",None,"[(6, 3), (5, 2)]",choice,1
+9,get_dish|get_onion,AA,SP,AA_SP_seed1,121,1,1,1,1,0,0,0,0,completion,deliver_soup,NA,fill_pot,empty,get_dish|get_onion,get_dish,"{'get_onion': [(0, 1)], 'get_dish': [(3, 4)]}",2,1,"(3, 2)",None,"[(2, 2), (3, 3)]",choice,1
+10,get_dish|get_onion,AA,SP,AA_SP_seed3,199,0,1,1,0,0,0,1,0,partner_change,,get_onion,NA,empty,get_dish|get_onion,,"{'get_onion': [(5, 1)], 'get_dish': [(5, 4)]}",2,1,"(5, 2)",None,"[(6, 2), (5, 3)]",choice,1

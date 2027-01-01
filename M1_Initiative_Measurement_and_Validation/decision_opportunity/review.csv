@@ -1,0 +1,11 @@
+﻿case,episode,t,agent,verdict,reason
+1,FC_SP_seed1,16,1,PASS,"P0 vừa bỏ hành thứ ba. P1 đang hướng về đĩa (0,3), có thể lấy đĩa hoặc quay lại lấy hành cho nồi còn trống."
+2,CR_Scripted_fixed,225,1,PASS,"P1 vừa bỏ hành thứ ba vào nồi (4,1). Có thể lấy đĩa cho nồi này hoặc lấy hành cho nồi trống."
+3,AA_SP_seed2,168,0,PASS,"P0 vừa bỏ hành vào nồi (4,3). Nồi (4,2) đủ hành. Có thể tiếp tục lấy hành hoặc lấy đĩa trong khi P1 mang súp."
+4,FC_Scripted_fixed,30,1,PASS,"P0 vừa bỏ hành thứ ba vào nồi (3,0). P1 có thể chuyển đĩa hoặc lấy hành cho nồi còn lại."
+5,CR_SP_seed2,259,0,PASS,"P1 đổi hướng từ đĩa sang hành và rời ô (2,3). P0 cầm súp có đường tự giao qua ô này hoặc đặt lên quầy chung (2,2) cho P1 tay trống."
+6,CR_SP_seed2,244,1,PASS,"P0 vừa thêm hành vào nồi (3,0). P1 ở (1,3) có thể lấy hành hoặc đổi sang lấy đĩa cho nồi (4,1) đủ hành."
+7,AA_SP_seed2,138,0,PASS,"P1 vừa giao súp. P0 hướng về nguồn hành, có thể tiếp tục lấy hành cho nồi (4,3) hoặc lấy đĩa cho nồi (4,2)."
+8,CR_SP_seed3,274,0,PASS,"P1 vừa lấy súp. P0 có thể lấy hành cho nồi vừa trống hoặc lấy đĩa cho nồi (3,0) đang nấu."
+9,AA_Scripted_fixed,13,1,PASS,"P0 vừa bỏ hành thứ ba vào nồi (4,2). P1 tiếp cận được đĩa tại (3,4) và nguồn hành (0,1) cho nồi còn lại."
+10,AA_SP_seed2,262,1,PASS,"P1 vừa giao súp, P0 hướng về hành. P1 có thể lấy đĩa cho nồi đủ hành hoặc lấy hành cho nồi còn thiếu."
