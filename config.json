@@ -1,0 +1,11 @@
+{
+  "research_commit": "f7e6e64cdea178787cc887d87bab1e46e36ecb13",
+  "environment_commit": "f940869afc42b688332a385892d8dbb57a190f95",
+  "window": 50,
+  "radius": 2,
+  "sample_seed": 2027,
+  "sample_size": 10,
+  "stage": "development only, thresholds not locked",
+  "allow_wait": true,
+  "dish_min": 3
+}

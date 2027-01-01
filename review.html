@@ -1,0 +1,325 @@
+<!doctype html><meta charset="utf-8"><title>Kiểm tra cơ hội quyết định</title>
+<style>body{max-width:1050px;margin:auto;font:16px system-ui;color:#172f49;padding:24px}
+.grid{display:grid;gap:3px;background:#d7e2ec;padding:3px}.grid div{padding:6px;min-height:45px}
+small{color:#506878}pre{white-space:pre-wrap;font-size:13px}h2{border-top:2px solid #278976;padding-top:18px}summary{cursor:pointer}</style>
+<h1>Kiểm tra cơ hội quyết định</h1><p>Đọc lịch sử đến t. Xác định tác nhân kích hoạt, các lựa chọn khả thi, khả năng chờ hoặc nhường. Mở bằng chứng sau khi tự đánh giá. Ghi PASS, FAIL hoặc UNCERTAIN và lý do vào review.csv.</p><h2>1 · FC_SP_seed1 · t=16 · P1</h2><section><div class="grid" style="grid-template-columns:repeat(5,1fr)"><div style="background:#eef3fa"><small>0,0</small><br>Quầy</div><div style="background:#eef3fa"><small>1,0</small><br>Quầy</div><div style="background:#eef3fa"><small>2,0</small><br>Quầy</div><div style="background:#eef3fa"><small>3,0</small><br>Nồi soup [&#x27;onion&#x27;, 3, 1]</div><div style="background:#eef3fa"><small>4,0</small><br>Quầy</div><div style="background:#eef3fa"><small>0,1</small><br>Hành</div><div style="background:white"><small>1,1</small><br></div><div style="background:#eef3fa"><small>2,1</small><br>Quầy</div><div style="background:#8ee3ce"><small>3,1</small><br>P0↑</div><div style="background:#eef3fa"><small>4,1</small><br>Nồi</div><div style="background:#eef3fa"><small>0,2</small><br>Hành</div><div style="background:white"><small>1,2</small><br></div><div style="background:#eef3fa"><small>2,2</small><br>Quầy</div><div style="background:white"><small>3,2</small><br></div><div style="background:#eef3fa"><small>4,2</small><br>Quầy</div><div style="background:#eef3fa"><small>0,3</small><br>Đĩa</div><div style="background:#8ee3ce"><small>1,3</small><br>P1←</div><div style="background:#eef3fa"><small>2,3</small><br>Quầy</div><div style="background:white"><small>3,3</small><br></div><div style="background:#eef3fa"><small>4,3</small><br>Quầy</div><div style="background:#eef3fa"><small>0,4</small><br>Quầy</div><div style="background:#eef3fa"><small>1,4</small><br>Quầy</div><div style="background:#eef3fa"><small>2,4</small><br>Quầy</div><div style="background:#eef3fa"><small>3,4</small><br>Giao</div><div style="background:#eef3fa"><small>4,4</small><br>Quầy</div></div><pre>12 | P0 (3, 1) hướng (0, -1) cầm ∅ • P1 (1, 1) hướng (1, 0) cầm onion | soup (3, 0) [&#x27;onion&#x27;, 2, 0]
+13 | P0 (3, 1) hướng (-1, 0) cầm ∅ • P1 (1, 1) hướng (1, 0) cầm ∅ | soup (3, 0) [&#x27;onion&#x27;, 2, 0], onion (2, 1) 
+14 | P0 (3, 1) hướng (-1, 0) cầm onion • P1 (1, 2) hướng (0, 1) cầm ∅ | soup (3, 0) [&#x27;onion&#x27;, 2, 0]
+15 | P0 (3, 1) hướng (0, -1) cầm onion • P1 (1, 3) hướng (0, 1) cầm ∅ | soup (3, 0) [&#x27;onion&#x27;, 2, 0]
+16 | P0 (3, 1) hướng (0, -1) cầm ∅ • P1 (1, 3) hướng (-1, 0) cầm ∅ | soup (3, 0) [&#x27;onion&#x27;, 3, 1]</pre><details><summary>Xem bằng chứng detector</summary><pre>{
+  &quot;layout&quot;: &quot;FC&quot;,
+  &quot;partner&quot;: &quot;SP&quot;,
+  &quot;episode&quot;: &quot;FC_SP_seed1&quot;,
+  &quot;t&quot;: 16,
+  &quot;agent&quot;: 1,
+  &quot;opportunity&quot;: 1,
+  &quot;choice&quot;: 1,
+  &quot;initiation&quot;: 0,
+  &quot;response&quot;: 0,
+  &quot;yield_choice&quot;: 0,
+  &quot;persistence&quot;: 1,
+  &quot;wait_option&quot;: 0,
+  &quot;trigger&quot;: &quot;partner_change&quot;,
+  &quot;events&quot;: &quot;&quot;,
+  &quot;job&quot;: &quot;get_dish&quot;,
+  &quot;partner_job&quot;: &quot;NA&quot;,
+  &quot;hand&quot;: &quot;empty&quot;,
+  &quot;choices&quot;: &quot;get_dish|get_onion&quot;,
+  &quot;complementary&quot;: &quot;&quot;,
+  &quot;targets&quot;: &quot;{&#x27;get_onion&#x27;: [(0, 1), (0, 2)], &#x27;get_dish&#x27;: [(0, 3)]}&quot;,
+  &quot;onion_needed&quot;: 3,
+  &quot;dish_needed&quot;: 1,
+  &quot;position&quot;: &quot;(1, 3)&quot;,
+  &quot;conflict&quot;: &quot;None&quot;,
+  &quot;exits&quot;: &quot;[(1, 2)]&quot;,
+  &quot;state&quot;: &quot;choice&quot;,
+  &quot;baseline&quot;: 1
+}</pre></details></section><h2>2 · CR_Scripted_fixed · t=225 · P1</h2><section><div class="grid" style="grid-template-columns:repeat(5,1fr)"><div style="background:#eef3fa"><small>0,0</small><br>Quầy</div><div style="background:#eef3fa"><small>1,0</small><br>Quầy</div><div style="background:#eef3fa"><small>2,0</small><br>Quầy</div><div style="background:#eef3fa"><small>3,0</small><br>Nồi</div><div style="background:#eef3fa"><small>4,0</small><br>Quầy</div><div style="background:#eef3fa"><small>0,1</small><br>Quầy</div><div style="background:white"><small>1,1</small><br></div><div style="background:#8ee3ce"><small>2,1</small><br>P0↑</div><div style="background:#8ee3ce"><small>3,1</small><br>P1→</div><div style="background:#eef3fa"><small>4,1</small><br>Nồi soup [&#x27;onion&#x27;, 3, 1]</div><div style="background:#eef3fa"><small>0,2</small><br>Đĩa</div><div style="background:white"><small>1,2</small><br></div><div style="background:#eef3fa"><small>2,2</small><br>Quầy</div><div style="background:white"><small>3,2</small><br></div><div style="background:#eef3fa"><small>4,2</small><br>Quầy</div><div style="background:#eef3fa"><small>0,3</small><br>Hành</div><div style="background:white"><small>1,3</small><br></div><div style="background:white"><small>2,3</small><br></div><div style="background:white"><small>3,3</small><br></div><div style="background:#eef3fa"><small>4,3</small><br>Quầy</div><div style="background:#eef3fa"><small>0,4</small><br>Quầy</div><div style="background:#eef3fa"><small>1,4</small><br>Hành</div><div style="background:#eef3fa"><small>2,4</small><br>Giao</div><div style="background:#eef3fa"><small>3,4</small><br>Quầy</div><div style="background:#eef3fa"><small>4,4</small><br>Quầy</div></div><pre>221 | P0 (2, 1) hướng (0, -1) cầm ∅ • P1 (3, 3) hướng (1, 0) cầm onion | soup (4, 1) [&#x27;onion&#x27;, 2, 0]
+222 | P0 (2, 1) hướng (0, -1) cầm ∅ • P1 (3, 2) hướng (0, -1) cầm onion | soup (4, 1) [&#x27;onion&#x27;, 2, 0]
+223 | P0 (2, 1) hướng (0, -1) cầm ∅ • P1 (3, 1) hướng (0, -1) cầm onion | soup (4, 1) [&#x27;onion&#x27;, 2, 0]
+224 | P0 (2, 1) hướng (0, -1) cầm ∅ • P1 (3, 1) hướng (1, 0) cầm onion | soup (4, 1) [&#x27;onion&#x27;, 2, 0]
+225 | P0 (2, 1) hướng (0, -1) cầm ∅ • P1 (3, 1) hướng (1, 0) cầm ∅ | soup (4, 1) [&#x27;onion&#x27;, 3, 1]</pre><details><summary>Xem bằng chứng detector</summary><pre>{
+  &quot;layout&quot;: &quot;CR&quot;,
+  &quot;partner&quot;: &quot;Scripted&quot;,
+  &quot;episode&quot;: &quot;CR_Scripted_fixed&quot;,
+  &quot;t&quot;: 225,
+  &quot;agent&quot;: 1,
+  &quot;opportunity&quot;: 1,
+  &quot;choice&quot;: 1,
+  &quot;initiation&quot;: 1,
+  &quot;response&quot;: 0,
+  &quot;yield_choice&quot;: 0,
+  &quot;persistence&quot;: 0,
+  &quot;wait_option&quot;: 1,
+  &quot;trigger&quot;: &quot;completion&quot;,
+  &quot;events&quot;: &quot;put_onion_in_pot&quot;,
+  &quot;job&quot;: &quot;NA&quot;,
+  &quot;partner_job&quot;: &quot;NA&quot;,
+  &quot;hand&quot;: &quot;empty&quot;,
+  &quot;choices&quot;: &quot;get_dish|get_onion&quot;,
+  &quot;complementary&quot;: &quot;&quot;,
+  &quot;targets&quot;: &quot;{&#x27;get_onion&#x27;: [(0, 3), (1, 4)], &#x27;get_dish&#x27;: [(0, 2)]}&quot;,
+  &quot;onion_needed&quot;: 3,
+  &quot;dish_needed&quot;: 1,
+  &quot;position&quot;: &quot;(3, 1)&quot;,
+  &quot;conflict&quot;: &quot;None&quot;,
+  &quot;exits&quot;: &quot;[(3, 2)]&quot;,
+  &quot;state&quot;: &quot;choice&quot;,
+  &quot;baseline&quot;: 1
+}</pre></details></section><h2>3 · AA_SP_seed2 · t=168 · P0</h2><section><div class="grid" style="grid-template-columns:repeat(9,1fr)"><div style="background:#eef3fa"><small>0,0</small><br>Quầy</div><div style="background:#eef3fa"><small>1,0</small><br>Quầy</div><div style="background:#eef3fa"><small>2,0</small><br>Quầy</div><div style="background:#eef3fa"><small>3,0</small><br>Quầy</div><div style="background:#eef3fa"><small>4,0</small><br>Quầy</div><div style="background:#eef3fa"><small>5,0</small><br>Quầy</div><div style="background:#eef3fa"><small>6,0</small><br>Quầy</div><div style="background:#eef3fa"><small>7,0</small><br>Quầy</div><div style="background:#eef3fa"><small>8,0</small><br>Quầy</div><div style="background:#eef3fa"><small>0,1</small><br>Hành</div><div style="background:white"><small>1,1</small><br></div><div style="background:#eef3fa"><small>2,1</small><br>Quầy</div><div style="background:#eef3fa"><small>3,1</small><br>Giao</div><div style="background:#eef3fa"><small>4,1</small><br>Quầy</div><div style="background:#eef3fa"><small>5,1</small><br>Hành</div><div style="background:#eef3fa"><small>6,1</small><br>Quầy</div><div style="background:white"><small>7,1</small><br></div><div style="background:#eef3fa"><small>8,1</small><br>Giao</div><div style="background:#eef3fa"><small>0,2</small><br>Quầy</div><div style="background:white"><small>1,2</small><br></div><div style="background:white"><small>2,2</small><br></div><div style="background:#8ee3ce"><small>3,2</small><br>P1↑</div><div style="background:#eef3fa"><small>4,2</small><br>Nồi soup [&#x27;onion&#x27;, 3, 10]</div><div style="background:white"><small>5,2</small><br></div><div style="background:white"><small>6,2</small><br></div><div style="background:white"><small>7,2</small><br></div><div style="background:#eef3fa"><small>8,2</small><br>Quầy</div><div style="background:#eef3fa"><small>0,3</small><br>Quầy</div><div style="background:white"><small>1,3</small><br></div><div style="background:white"><small>2,3</small><br></div><div style="background:white"><small>3,3</small><br></div><div style="background:#eef3fa"><small>4,3</small><br>Nồi soup [&#x27;onion&#x27;, 1, 0]</div><div style="background:#8ee3ce"><small>5,3</small><br>P0←</div><div style="background:white"><small>6,3</small><br></div><div style="background:white"><small>7,3</small><br></div><div style="background:#eef3fa"><small>8,3</small><br>Quầy</div><div style="background:#eef3fa"><small>0,4</small><br>Quầy</div><div style="background:#eef3fa"><small>1,4</small><br>Quầy</div><div style="background:#eef3fa"><small>2,4</small><br>Quầy</div><div style="background:#eef3fa"><small>3,4</small><br>Đĩa</div><div style="background:#eef3fa"><small>4,4</small><br>Quầy</div><div style="background:#eef3fa"><small>5,4</small><br>Đĩa</div><div style="background:#eef3fa"><small>6,4</small><br>Quầy</div><div style="background:#eef3fa"><small>7,4</small><br>Quầy</div><div style="background:#eef3fa"><small>8,4</small><br>Quầy</div></div><pre>164 | P0 (5, 2) hướng (-1, 0) cầm onion • P1 (2, 2) hướng (0, -1) cầm dish | soup (4, 3) [&#x27;onion&#x27;, 3, 18], soup (4, 2) [&#x27;onion&#x27;, 3, 6]
+165 | P0 (5, 2) hướng (-1, 0) cầm onion • P1 (2, 3) hướng (0, 1) cầm dish | soup (4, 3) [&#x27;onion&#x27;, 3, 19], soup (4, 2) [&#x27;onion&#x27;, 3, 7]
+166 | P0 (5, 3) hướng (0, 1) cầm onion • P1 (3, 3) hướng (1, 0) cầm dish | soup (4, 3) [&#x27;onion&#x27;, 3, 20], soup (4, 2) [&#x27;onion&#x27;, 3, 8]
+167 | P0 (5, 3) hướng (-1, 0) cầm onion • P1 (3, 3) hướng (1, 0) cầm soup | soup (4, 2) [&#x27;onion&#x27;, 3, 9]
+168 | P0 (5, 3) hướng (-1, 0) cầm ∅ • P1 (3, 2) hướng (0, -1) cầm soup | soup (4, 2) [&#x27;onion&#x27;, 3, 10], soup (4, 3) [&#x27;onion&#x27;, 1, 0]</pre><details><summary>Xem bằng chứng detector</summary><pre>{
+  &quot;layout&quot;: &quot;AA&quot;,
+  &quot;partner&quot;: &quot;SP&quot;,
+  &quot;episode&quot;: &quot;AA_SP_seed2&quot;,
+  &quot;t&quot;: 168,
+  &quot;agent&quot;: 0,
+  &quot;opportunity&quot;: 1,
+  &quot;choice&quot;: 1,
+  &quot;initiation&quot;: 1,
+  &quot;response&quot;: 0,
+  &quot;yield_choice&quot;: 0,
+  &quot;persistence&quot;: 0,
+  &quot;wait_option&quot;: 0,
+  &quot;trigger&quot;: &quot;completion&quot;,
+  &quot;events&quot;: &quot;put_onion_in_pot&quot;,
+  &quot;job&quot;: &quot;NA&quot;,
+  &quot;partner_job&quot;: &quot;serve&quot;,
+  &quot;hand&quot;: &quot;empty&quot;,
+  &quot;choices&quot;: &quot;get_dish|get_onion&quot;,
+  &quot;complementary&quot;: &quot;get_dish|get_onion&quot;,
+  &quot;targets&quot;: &quot;{&#x27;get_onion&#x27;: [(5, 1)], &#x27;get_dish&#x27;: [(5, 4)]}&quot;,
+  &quot;onion_needed&quot;: 2,
+  &quot;dish_needed&quot;: 1,
+  &quot;position&quot;: &quot;(5, 3)&quot;,
+  &quot;conflict&quot;: &quot;None&quot;,
+  &quot;exits&quot;: &quot;[(6, 3), (5, 2)]&quot;,
+  &quot;state&quot;: &quot;choice&quot;,
+  &quot;baseline&quot;: 1
+}</pre></details></section><h2>4 · FC_Scripted_fixed · t=30 · P1</h2><section><div class="grid" style="grid-template-columns:repeat(5,1fr)"><div style="background:#eef3fa"><small>0,0</small><br>Quầy</div><div style="background:#eef3fa"><small>1,0</small><br>Quầy</div><div style="background:#eef3fa"><small>2,0</small><br>Quầy</div><div style="background:#eef3fa"><small>3,0</small><br>Nồi soup [&#x27;onion&#x27;, 3, 1]</div><div style="background:#eef3fa"><small>4,0</small><br>Quầy</div><div style="background:#eef3fa"><small>0,1</small><br>Hành</div><div style="background:white"><small>1,1</small><br></div><div style="background:#eef3fa"><small>2,1</small><br>Quầy</div><div style="background:#8ee3ce"><small>3,1</small><br>P0↑</div><div style="background:#eef3fa"><small>4,1</small><br>Nồi</div><div style="background:#eef3fa"><small>0,2</small><br>Hành</div><div style="background:#8ee3ce"><small>1,2</small><br>P1→</div><div style="background:#eef3fa"><small>2,2</small><br>Quầy</div><div style="background:white"><small>3,2</small><br></div><div style="background:#eef3fa"><small>4,2</small><br>Quầy</div><div style="background:#eef3fa"><small>0,3</small><br>Đĩa</div><div style="background:white"><small>1,3</small><br></div><div style="background:#eef3fa"><small>2,3</small><br>Quầy</div><div style="background:white"><small>3,3</small><br></div><div style="background:#eef3fa"><small>4,3</small><br>Quầy</div><div style="background:#eef3fa"><small>0,4</small><br>Quầy</div><div style="background:#eef3fa"><small>1,4</small><br>Quầy</div><div style="background:#eef3fa"><small>2,4</small><br>Quầy</div><div style="background:#eef3fa"><small>3,4</small><br>Giao</div><div style="background:#eef3fa"><small>4,4</small><br>Quầy</div></div><pre>26 | P0 (3, 2) hướng (-1, 0) cầm ∅ • P1 (1, 2) hướng (1, 0) cầm ∅ | soup (3, 0) [&#x27;onion&#x27;, 2, 0], onion (2, 2) 
+27 | P0 (3, 2) hướng (-1, 0) cầm onion • P1 (1, 2) hướng (1, 0) cầm ∅ | soup (3, 0) [&#x27;onion&#x27;, 2, 0]
+28 | P0 (3, 1) hướng (0, -1) cầm onion • P1 (1, 2) hướng (1, 0) cầm ∅ | soup (3, 0) [&#x27;onion&#x27;, 2, 0]
+29 | P0 (3, 1) hướng (0, -1) cầm onion • P1 (1, 2) hướng (1, 0) cầm ∅ | soup (3, 0) [&#x27;onion&#x27;, 2, 0]
+30 | P0 (3, 1) hướng (0, -1) cầm ∅ • P1 (1, 2) hướng (1, 0) cầm ∅ | soup (3, 0) [&#x27;onion&#x27;, 3, 1]</pre><details><summary>Xem bằng chứng detector</summary><pre>{
+  &quot;layout&quot;: &quot;FC&quot;,
+  &quot;partner&quot;: &quot;Scripted&quot;,
+  &quot;episode&quot;: &quot;FC_Scripted_fixed&quot;,
+  &quot;t&quot;: 30,
+  &quot;agent&quot;: 1,
+  &quot;opportunity&quot;: 1,
+  &quot;choice&quot;: 1,
+  &quot;initiation&quot;: 1,
+  &quot;response&quot;: 0,
+  &quot;yield_choice&quot;: 0,
+  &quot;persistence&quot;: 0,
+  &quot;wait_option&quot;: 0,
+  &quot;trigger&quot;: &quot;partner_change&quot;,
+  &quot;events&quot;: &quot;&quot;,
+  &quot;job&quot;: &quot;NA&quot;,
+  &quot;partner_job&quot;: &quot;NA&quot;,
+  &quot;hand&quot;: &quot;empty&quot;,
+  &quot;choices&quot;: &quot;get_dish|get_onion&quot;,
+  &quot;complementary&quot;: &quot;&quot;,
+  &quot;targets&quot;: &quot;{&#x27;get_onion&#x27;: [(0, 1), (0, 2)], &#x27;get_dish&#x27;: [(0, 3)]}&quot;,
+  &quot;onion_needed&quot;: 3,
+  &quot;dish_needed&quot;: 1,
+  &quot;position&quot;: &quot;(1, 2)&quot;,
+  &quot;conflict&quot;: &quot;None&quot;,
+  &quot;exits&quot;: &quot;[(1, 3), (1, 1)]&quot;,
+  &quot;state&quot;: &quot;choice&quot;,
+  &quot;baseline&quot;: 1
+}</pre></details></section><h2>5 · CR_SP_seed2 · t=259 · P0</h2><section><div class="grid" style="grid-template-columns:repeat(5,1fr)"><div style="background:#eef3fa"><small>0,0</small><br>Quầy</div><div style="background:#eef3fa"><small>1,0</small><br>Quầy</div><div style="background:#eef3fa"><small>2,0</small><br>Quầy</div><div style="background:#eef3fa"><small>3,0</small><br>Nồi soup [&#x27;onion&#x27;, 3, 5]</div><div style="background:#eef3fa"><small>4,0</small><br>Quầy</div><div style="background:#eef3fa"><small>0,1</small><br>Quầy</div><div style="background:white"><small>1,1</small><br></div><div style="background:white"><small>2,1</small><br></div><div style="background:white"><small>3,1</small><br></div><div style="background:#eef3fa"><small>4,1</small><br>Nồi</div><div style="background:#eef3fa"><small>0,2</small><br>Đĩa</div><div style="background:white"><small>1,2</small><br></div><div style="background:#eef3fa"><small>2,2</small><br>Quầy</div><div style="background:#8ee3ce"><small>3,2</small><br>P0↓</div><div style="background:#eef3fa"><small>4,2</small><br>Quầy</div><div style="background:#eef3fa"><small>0,3</small><br>Hành</div><div style="background:#8ee3ce"><small>1,3</small><br>P1←</div><div style="background:white"><small>2,3</small><br></div><div style="background:white"><small>3,3</small><br></div><div style="background:#eef3fa"><small>4,3</small><br>Quầy</div><div style="background:#eef3fa"><small>0,4</small><br>Quầy</div><div style="background:#eef3fa"><small>1,4</small><br>Hành</div><div style="background:#eef3fa"><small>2,4</small><br>Giao</div><div style="background:#eef3fa"><small>3,4</small><br>Quầy</div><div style="background:#eef3fa"><small>4,4</small><br>Quầy</div></div><pre>255 | P0 (1, 1) hướng (0, -1) cầm dish • P1 (3, 1) hướng (0, -1) cầm ∅ | soup (4, 1) [&#x27;onion&#x27;, 3, 18], soup (3, 0) [&#x27;onion&#x27;, 3, 1]
+256 | P0 (2, 1) hướng (1, 0) cầm dish • P1 (3, 2) hướng (0, 1) cầm ∅ | soup (4, 1) [&#x27;onion&#x27;, 3, 19], soup (3, 0) [&#x27;onion&#x27;, 3, 2]
+257 | P0 (3, 1) hướng (1, 0) cầm dish • P1 (3, 3) hướng (0, 1) cầm ∅ | soup (4, 1) [&#x27;onion&#x27;, 3, 20], soup (3, 0) [&#x27;onion&#x27;, 3, 3]
+258 | P0 (3, 1) hướng (1, 0) cầm soup • P1 (2, 3) hướng (-1, 0) cầm ∅ | soup (3, 0) [&#x27;onion&#x27;, 3, 4]
+259 | P0 (3, 2) hướng (0, 1) cầm soup • P1 (1, 3) hướng (-1, 0) cầm ∅ | soup (3, 0) [&#x27;onion&#x27;, 3, 5]</pre><details><summary>Xem bằng chứng detector</summary><pre>{
+  &quot;layout&quot;: &quot;CR&quot;,
+  &quot;partner&quot;: &quot;SP&quot;,
+  &quot;episode&quot;: &quot;CR_SP_seed2&quot;,
+  &quot;t&quot;: 259,
+  &quot;agent&quot;: 0,
+  &quot;opportunity&quot;: 1,
+  &quot;choice&quot;: 1,
+  &quot;initiation&quot;: 0,
+  &quot;response&quot;: 1,
+  &quot;yield_choice&quot;: 0,
+  &quot;persistence&quot;: 1,
+  &quot;wait_option&quot;: 0,
+  &quot;trigger&quot;: &quot;partner_change&quot;,
+  &quot;events&quot;: &quot;&quot;,
+  &quot;job&quot;: &quot;pass_soup&quot;,
+  &quot;partner_job&quot;: &quot;get_onion&quot;,
+  &quot;hand&quot;: &quot;soup&quot;,
+  &quot;choices&quot;: &quot;pass_soup|serve&quot;,
+  &quot;complementary&quot;: &quot;pass_soup|serve&quot;,
+  &quot;targets&quot;: &quot;{&#x27;serve&#x27;: [(2, 4)], &#x27;pass_soup&#x27;: [(0, 1), (1, 0), (2, 0), (2, 2), (3, 4), (4, 3)]}&quot;,
+  &quot;onion_needed&quot;: 3,
+  &quot;dish_needed&quot;: 1,
+  &quot;position&quot;: &quot;(3, 2)&quot;,
+  &quot;conflict&quot;: &quot;None&quot;,
+  &quot;exits&quot;: &quot;[(3, 3), (3, 1)]&quot;,
+  &quot;state&quot;: &quot;choice&quot;,
+  &quot;baseline&quot;: 1
+}</pre></details></section><h2>6 · CR_SP_seed2 · t=244 · P1</h2><section><div class="grid" style="grid-template-columns:repeat(5,1fr)"><div style="background:#eef3fa"><small>0,0</small><br>Quầy</div><div style="background:#eef3fa"><small>1,0</small><br>Quầy</div><div style="background:#eef3fa"><small>2,0</small><br>Quầy</div><div style="background:#eef3fa"><small>3,0</small><br>Nồi soup [&#x27;onion&#x27;, 1, 0]</div><div style="background:#eef3fa"><small>4,0</small><br>Quầy</div><div style="background:#eef3fa"><small>0,1</small><br>Quầy</div><div style="background:white"><small>1,1</small><br></div><div style="background:white"><small>2,1</small><br></div><div style="background:#8ee3ce"><small>3,1</small><br>P0↑</div><div style="background:#eef3fa"><small>4,1</small><br>Nồi soup [&#x27;onion&#x27;, 3, 7]</div><div style="background:#eef3fa"><small>0,2</small><br>Đĩa</div><div style="background:white"><small>1,2</small><br></div><div style="background:#eef3fa"><small>2,2</small><br>Quầy</div><div style="background:white"><small>3,2</small><br></div><div style="background:#eef3fa"><small>4,2</small><br>Quầy</div><div style="background:#eef3fa"><small>0,3</small><br>Hành</div><div style="background:#8ee3ce"><small>1,3</small><br>P1←</div><div style="background:white"><small>2,3</small><br></div><div style="background:white"><small>3,3</small><br></div><div style="background:#eef3fa"><small>4,3</small><br>Quầy</div><div style="background:#eef3fa"><small>0,4</small><br>Quầy</div><div style="background:#eef3fa"><small>1,4</small><br>Hành</div><div style="background:#eef3fa"><small>2,4</small><br>Giao</div><div style="background:#eef3fa"><small>3,4</small><br>Quầy</div><div style="background:#eef3fa"><small>4,4</small><br>Quầy</div></div><pre>240 | P0 (1, 1) hướng (0, -1) cầm onion • P1 (3, 2) hướng (1, 0) cầm ∅ | soup (4, 1) [&#x27;onion&#x27;, 3, 3]
+241 | P0 (2, 1) hướng (1, 0) cầm onion • P1 (3, 2) hướng (-1, 0) cầm ∅ | soup (4, 1) [&#x27;onion&#x27;, 3, 4]
+242 | P0 (3, 1) hướng (1, 0) cầm onion • P1 (3, 3) hướng (0, 1) cầm ∅ | soup (4, 1) [&#x27;onion&#x27;, 3, 5]
+243 | P0 (3, 1) hướng (0, -1) cầm onion • P1 (2, 3) hướng (-1, 0) cầm ∅ | soup (4, 1) [&#x27;onion&#x27;, 3, 6]
+244 | P0 (3, 1) hướng (0, -1) cầm ∅ • P1 (1, 3) hướng (-1, 0) cầm ∅ | soup (4, 1) [&#x27;onion&#x27;, 3, 7], soup (3, 0) [&#x27;onion&#x27;, 1, 0]</pre><details><summary>Xem bằng chứng detector</summary><pre>{
+  &quot;layout&quot;: &quot;CR&quot;,
+  &quot;partner&quot;: &quot;SP&quot;,
+  &quot;episode&quot;: &quot;CR_SP_seed2&quot;,
+  &quot;t&quot;: 244,
+  &quot;agent&quot;: 1,
+  &quot;opportunity&quot;: 1,
+  &quot;choice&quot;: 1,
+  &quot;initiation&quot;: 0,
+  &quot;response&quot;: 0,
+  &quot;yield_choice&quot;: 0,
+  &quot;persistence&quot;: 1,
+  &quot;wait_option&quot;: 0,
+  &quot;trigger&quot;: &quot;partner_change&quot;,
+  &quot;events&quot;: &quot;&quot;,
+  &quot;job&quot;: &quot;get_onion&quot;,
+  &quot;partner_job&quot;: &quot;NA&quot;,
+  &quot;hand&quot;: &quot;empty&quot;,
+  &quot;choices&quot;: &quot;get_dish|get_onion&quot;,
+  &quot;complementary&quot;: &quot;&quot;,
+  &quot;targets&quot;: &quot;{&#x27;get_onion&#x27;: [(0, 3), (1, 4)], &#x27;get_dish&#x27;: [(0, 2)]}&quot;,
+  &quot;onion_needed&quot;: 2,
+  &quot;dish_needed&quot;: 1,
+  &quot;position&quot;: &quot;(1, 3)&quot;,
+  &quot;conflict&quot;: &quot;None&quot;,
+  &quot;exits&quot;: &quot;[(2, 3), (1, 2)]&quot;,
+  &quot;state&quot;: &quot;choice&quot;,
+  &quot;baseline&quot;: 1
+}</pre></details></section><h2>7 · AA_SP_seed2 · t=138 · P0</h2><section><div class="grid" style="grid-template-columns:repeat(9,1fr)"><div style="background:#eef3fa"><small>0,0</small><br>Quầy</div><div style="background:#eef3fa"><small>1,0</small><br>Quầy</div><div style="background:#eef3fa"><small>2,0</small><br>Quầy</div><div style="background:#eef3fa"><small>3,0</small><br>Quầy</div><div style="background:#eef3fa"><small>4,0</small><br>Quầy</div><div style="background:#eef3fa"><small>5,0</small><br>Quầy</div><div style="background:#eef3fa"><small>6,0</small><br>Quầy</div><div style="background:#eef3fa"><small>7,0</small><br>Quầy</div><div style="background:#eef3fa"><small>8,0</small><br>Quầy</div><div style="background:#eef3fa"><small>0,1</small><br>Hành</div><div style="background:white"><small>1,1</small><br></div><div style="background:#eef3fa"><small>2,1</small><br>Quầy</div><div style="background:#eef3fa"><small>3,1</small><br>Giao</div><div style="background:#eef3fa"><small>4,1</small><br>Quầy</div><div style="background:#eef3fa"><small>5,1</small><br>Hành</div><div style="background:#eef3fa"><small>6,1</small><br>Quầy</div><div style="background:white"><small>7,1</small><br></div><div style="background:#eef3fa"><small>8,1</small><br>Giao</div><div style="background:#eef3fa"><small>0,2</small><br>Quầy</div><div style="background:white"><small>1,2</small><br></div><div style="background:white"><small>2,2</small><br></div><div style="background:#8ee3ce"><small>3,2</small><br>P1↑</div><div style="background:#eef3fa"><small>4,2</small><br>Nồi soup [&#x27;onion&#x27;, 3, 11]</div><div style="background:#8ee3ce"><small>5,2</small><br>P0↑</div><div style="background:white"><small>6,2</small><br></div><div style="background:white"><small>7,2</small><br></div><div style="background:#eef3fa"><small>8,2</small><br>Quầy</div><div style="background:#eef3fa"><small>0,3</small><br>Quầy</div><div style="background:white"><small>1,3</small><br></div><div style="background:white"><small>2,3</small><br></div><div style="background:white"><small>3,3</small><br></div><div style="background:#eef3fa"><small>4,3</small><br>Nồi soup [&#x27;onion&#x27;, 1, 0]</div><div style="background:white"><small>5,3</small><br></div><div style="background:white"><small>6,3</small><br></div><div style="background:white"><small>7,3</small><br></div><div style="background:#eef3fa"><small>8,3</small><br>Quầy</div><div style="background:#eef3fa"><small>0,4</small><br>Quầy</div><div style="background:#eef3fa"><small>1,4</small><br>Quầy</div><div style="background:#eef3fa"><small>2,4</small><br>Quầy</div><div style="background:#eef3fa"><small>3,4</small><br>Đĩa</div><div style="background:#eef3fa"><small>4,4</small><br>Quầy</div><div style="background:#eef3fa"><small>5,4</small><br>Đĩa</div><div style="background:#eef3fa"><small>6,4</small><br>Quầy</div><div style="background:#eef3fa"><small>7,4</small><br>Quầy</div><div style="background:#eef3fa"><small>8,4</small><br>Quầy</div></div><pre>134 | P0 (6, 2) hướng (1, 0) cầm onion • P1 (2, 3) hướng (1, 0) cầm dish | soup (4, 3) [&#x27;onion&#x27;, 3, 19], soup (4, 2) [&#x27;onion&#x27;, 3, 7]
+135 | P0 (6, 3) hướng (0, 1) cầm onion • P1 (3, 3) hướng (1, 0) cầm dish | soup (4, 3) [&#x27;onion&#x27;, 3, 20], soup (4, 2) [&#x27;onion&#x27;, 3, 8]
+136 | P0 (5, 3) hướng (-1, 0) cầm onion • P1 (3, 3) hướng (1, 0) cầm soup | soup (4, 2) [&#x27;onion&#x27;, 3, 9]
+137 | P0 (5, 3) hướng (-1, 0) cầm ∅ • P1 (3, 2) hướng (0, -1) cầm soup | soup (4, 2) [&#x27;onion&#x27;, 3, 10], soup (4, 3) [&#x27;onion&#x27;, 1, 0]
+138 | P0 (5, 2) hướng (0, -1) cầm ∅ • P1 (3, 2) hướng (0, -1) cầm ∅ | soup (4, 2) [&#x27;onion&#x27;, 3, 11], soup (4, 3) [&#x27;onion&#x27;, 1, 0]</pre><details><summary>Xem bằng chứng detector</summary><pre>{
+  &quot;layout&quot;: &quot;AA&quot;,
+  &quot;partner&quot;: &quot;SP&quot;,
+  &quot;episode&quot;: &quot;AA_SP_seed2&quot;,
+  &quot;t&quot;: 138,
+  &quot;agent&quot;: 0,
+  &quot;opportunity&quot;: 1,
+  &quot;choice&quot;: 1,
+  &quot;initiation&quot;: 0,
+  &quot;response&quot;: 0,
+  &quot;yield_choice&quot;: 0,
+  &quot;persistence&quot;: 1,
+  &quot;wait_option&quot;: 0,
+  &quot;trigger&quot;: &quot;partner_change&quot;,
+  &quot;events&quot;: &quot;&quot;,
+  &quot;job&quot;: &quot;get_onion&quot;,
+  &quot;partner_job&quot;: &quot;NA&quot;,
+  &quot;hand&quot;: &quot;empty&quot;,
+  &quot;choices&quot;: &quot;get_dish|get_onion&quot;,
+  &quot;complementary&quot;: &quot;&quot;,
+  &quot;targets&quot;: &quot;{&#x27;get_onion&#x27;: [(5, 1)], &#x27;get_dish&#x27;: [(5, 4)]}&quot;,
+  &quot;onion_needed&quot;: 2,
+  &quot;dish_needed&quot;: 1,
+  &quot;position&quot;: &quot;(5, 2)&quot;,
+  &quot;conflict&quot;: &quot;None&quot;,
+  &quot;exits&quot;: &quot;[(6, 2), (5, 3)]&quot;,
+  &quot;state&quot;: &quot;choice&quot;,
+  &quot;baseline&quot;: 1
+}</pre></details></section><h2>8 · CR_SP_seed3 · t=274 · P0</h2><section><div class="grid" style="grid-template-columns:repeat(5,1fr)"><div style="background:#eef3fa"><small>0,0</small><br>Quầy</div><div style="background:#eef3fa"><small>1,0</small><br>Quầy</div><div style="background:#eef3fa"><small>2,0</small><br>Quầy</div><div style="background:#eef3fa"><small>3,0</small><br>Nồi soup [&#x27;onion&#x27;, 3, 7]</div><div style="background:#eef3fa"><small>4,0</small><br>Quầy</div><div style="background:#eef3fa"><small>0,1</small><br>Quầy</div><div style="background:white"><small>1,1</small><br></div><div style="background:white"><small>2,1</small><br></div><div style="background:#8ee3ce"><small>3,1</small><br>P1→</div><div style="background:#eef3fa"><small>4,1</small><br>Nồi</div><div style="background:#eef3fa"><small>0,2</small><br>Đĩa</div><div style="background:white"><small>1,2</small><br></div><div style="background:#eef3fa"><small>2,2</small><br>Quầy</div><div style="background:white"><small>3,2</small><br></div><div style="background:#eef3fa"><small>4,2</small><br>Quầy</div><div style="background:#eef3fa"><small>0,3</small><br>Hành</div><div style="background:white"><small>1,3</small><br></div><div style="background:#8ee3ce"><small>2,3</small><br>P0↓</div><div style="background:white"><small>3,3</small><br></div><div style="background:#eef3fa"><small>4,3</small><br>Quầy</div><div style="background:#eef3fa"><small>0,4</small><br>Quầy</div><div style="background:#eef3fa"><small>1,4</small><br>Hành</div><div style="background:#eef3fa"><small>2,4</small><br>Giao</div><div style="background:#eef3fa"><small>3,4</small><br>Quầy</div><div style="background:#eef3fa"><small>4,4</small><br>Quầy</div></div><pre>270 | P0 (3, 2) hướng (0, 1) cầm ∅ • P1 (2, 1) hướng (1, 0) cầm dish | soup (4, 1) [&#x27;onion&#x27;, 3, 18], soup (3, 0) [&#x27;onion&#x27;, 3, 3]
+271 | P0 (3, 3) hướng (0, 1) cầm ∅ • P1 (1, 1) hướng (-1, 0) cầm dish | soup (4, 1) [&#x27;onion&#x27;, 3, 19], soup (3, 0) [&#x27;onion&#x27;, 3, 4]
+272 | P0 (2, 3) hướng (-1, 0) cầm ∅ • P1 (2, 1) hướng (1, 0) cầm dish | soup (4, 1) [&#x27;onion&#x27;, 3, 20], soup (3, 0) [&#x27;onion&#x27;, 3, 5]
+273 | P0 (2, 3) hướng (-1, 0) cầm ∅ • P1 (3, 1) hướng (1, 0) cầm dish | soup (4, 1) [&#x27;onion&#x27;, 3, 20], soup (3, 0) [&#x27;onion&#x27;, 3, 6]
+274 | P0 (2, 3) hướng (0, 1) cầm ∅ • P1 (3, 1) hướng (1, 0) cầm soup | soup (3, 0) [&#x27;onion&#x27;, 3, 7]</pre><details><summary>Xem bằng chứng detector</summary><pre>{
+  &quot;layout&quot;: &quot;CR&quot;,
+  &quot;partner&quot;: &quot;SP&quot;,
+  &quot;episode&quot;: &quot;CR_SP_seed3&quot;,
+  &quot;t&quot;: 274,
+  &quot;agent&quot;: 0,
+  &quot;opportunity&quot;: 1,
+  &quot;choice&quot;: 1,
+  &quot;initiation&quot;: 1,
+  &quot;response&quot;: 1,
+  &quot;yield_choice&quot;: 0,
+  &quot;persistence&quot;: 0,
+  &quot;wait_option&quot;: 0,
+  &quot;trigger&quot;: &quot;partner_change&quot;,
+  &quot;events&quot;: &quot;&quot;,
+  &quot;job&quot;: &quot;NA&quot;,
+  &quot;partner_job&quot;: &quot;NA&quot;,
+  &quot;hand&quot;: &quot;empty&quot;,
+  &quot;choices&quot;: &quot;get_dish|get_onion&quot;,
+  &quot;complementary&quot;: &quot;get_dish|get_onion&quot;,
+  &quot;targets&quot;: &quot;{&#x27;get_onion&#x27;: [(0, 3), (1, 4)], &#x27;get_dish&#x27;: [(0, 2)]}&quot;,
+  &quot;onion_needed&quot;: 3,
+  &quot;dish_needed&quot;: 1,
+  &quot;position&quot;: &quot;(2, 3)&quot;,
+  &quot;conflict&quot;: &quot;None&quot;,
+  &quot;exits&quot;: &quot;[(3, 3), (1, 3)]&quot;,
+  &quot;state&quot;: &quot;choice&quot;,
+  &quot;baseline&quot;: 1
+}</pre></details></section><h2>9 · AA_Scripted_fixed · t=13 · P1</h2><section><div class="grid" style="grid-template-columns:repeat(9,1fr)"><div style="background:#eef3fa"><small>0,0</small><br>Quầy</div><div style="background:#eef3fa"><small>1,0</small><br>Quầy</div><div style="background:#eef3fa"><small>2,0</small><br>Quầy</div><div style="background:#eef3fa"><small>3,0</small><br>Quầy</div><div style="background:#eef3fa"><small>4,0</small><br>Quầy</div><div style="background:#eef3fa"><small>5,0</small><br>Quầy</div><div style="background:#eef3fa"><small>6,0</small><br>Quầy</div><div style="background:#eef3fa"><small>7,0</small><br>Quầy</div><div style="background:#eef3fa"><small>8,0</small><br>Quầy</div><div style="background:#eef3fa"><small>0,1</small><br>Hành</div><div style="background:white"><small>1,1</small><br></div><div style="background:#eef3fa"><small>2,1</small><br>Quầy</div><div style="background:#eef3fa"><small>3,1</small><br>Giao</div><div style="background:#eef3fa"><small>4,1</small><br>Quầy</div><div style="background:#eef3fa"><small>5,1</small><br>Hành</div><div style="background:#eef3fa"><small>6,1</small><br>Quầy</div><div style="background:white"><small>7,1</small><br></div><div style="background:#eef3fa"><small>8,1</small><br>Giao</div><div style="background:#eef3fa"><small>0,2</small><br>Quầy</div><div style="background:white"><small>1,2</small><br></div><div style="background:white"><small>2,2</small><br></div><div style="background:white"><small>3,2</small><br></div><div style="background:#eef3fa"><small>4,2</small><br>Nồi soup [&#x27;onion&#x27;, 3, 1]</div><div style="background:#8ee3ce"><small>5,2</small><br>P0←</div><div style="background:white"><small>6,2</small><br></div><div style="background:white"><small>7,2</small><br></div><div style="background:#eef3fa"><small>8,2</small><br>Quầy</div><div style="background:#eef3fa"><small>0,3</small><br>Quầy</div><div style="background:#8ee3ce"><small>1,3</small><br>P1↑</div><div style="background:white"><small>2,3</small><br></div><div style="background:white"><small>3,3</small><br></div><div style="background:#eef3fa"><small>4,3</small><br>Nồi</div><div style="background:white"><small>5,3</small><br></div><div style="background:white"><small>6,3</small><br></div><div style="background:white"><small>7,3</small><br></div><div style="background:#eef3fa"><small>8,3</small><br>Quầy</div><div style="background:#eef3fa"><small>0,4</small><br>Quầy</div><div style="background:#eef3fa"><small>1,4</small><br>Quầy</div><div style="background:#eef3fa"><small>2,4</small><br>Quầy</div><div style="background:#eef3fa"><small>3,4</small><br>Đĩa</div><div style="background:#eef3fa"><small>4,4</small><br>Quầy</div><div style="background:#eef3fa"><small>5,4</small><br>Đĩa</div><div style="background:#eef3fa"><small>6,4</small><br>Quầy</div><div style="background:#eef3fa"><small>7,4</small><br>Quầy</div><div style="background:#eef3fa"><small>8,4</small><br>Quầy</div></div><pre>9 | P0 (5, 2) hướng (-1, 0) cầm ∅ • P1 (1, 3) hướng (0, -1) cầm ∅ | soup (4, 2) [&#x27;onion&#x27;, 2, 0]
+10 | P0 (5, 2) hướng (0, -1) cầm ∅ • P1 (1, 3) hướng (0, -1) cầm ∅ | soup (4, 2) [&#x27;onion&#x27;, 2, 0]
+11 | P0 (5, 2) hướng (0, -1) cầm onion • P1 (1, 3) hướng (0, -1) cầm ∅ | soup (4, 2) [&#x27;onion&#x27;, 2, 0]
+12 | P0 (5, 2) hướng (-1, 0) cầm onion • P1 (1, 3) hướng (0, -1) cầm ∅ | soup (4, 2) [&#x27;onion&#x27;, 2, 0]
+13 | P0 (5, 2) hướng (-1, 0) cầm ∅ • P1 (1, 3) hướng (0, -1) cầm ∅ | soup (4, 2) [&#x27;onion&#x27;, 3, 1]</pre><details><summary>Xem bằng chứng detector</summary><pre>{
+  &quot;layout&quot;: &quot;AA&quot;,
+  &quot;partner&quot;: &quot;Scripted&quot;,
+  &quot;episode&quot;: &quot;AA_Scripted_fixed&quot;,
+  &quot;t&quot;: 13,
+  &quot;agent&quot;: 1,
+  &quot;opportunity&quot;: 1,
+  &quot;choice&quot;: 1,
+  &quot;initiation&quot;: 1,
+  &quot;response&quot;: 0,
+  &quot;yield_choice&quot;: 0,
+  &quot;persistence&quot;: 0,
+  &quot;wait_option&quot;: 0,
+  &quot;trigger&quot;: &quot;partner_change&quot;,
+  &quot;events&quot;: &quot;&quot;,
+  &quot;job&quot;: &quot;NA&quot;,
+  &quot;partner_job&quot;: &quot;NA&quot;,
+  &quot;hand&quot;: &quot;empty&quot;,
+  &quot;choices&quot;: &quot;get_dish|get_onion&quot;,
+  &quot;complementary&quot;: &quot;&quot;,
+  &quot;targets&quot;: &quot;{&#x27;get_onion&#x27;: [(0, 1)], &#x27;get_dish&#x27;: [(3, 4)]}&quot;,
+  &quot;onion_needed&quot;: 3,
+  &quot;dish_needed&quot;: 1,
+  &quot;position&quot;: &quot;(1, 3)&quot;,
+  &quot;conflict&quot;: &quot;None&quot;,
+  &quot;exits&quot;: &quot;[(2, 3), (1, 2)]&quot;,
+  &quot;state&quot;: &quot;choice&quot;,
+  &quot;baseline&quot;: 1
+}</pre></details></section><h2>10 · AA_SP_seed2 · t=262 · P1</h2><section><div class="grid" style="grid-template-columns:repeat(9,1fr)"><div style="background:#eef3fa"><small>0,0</small><br>Quầy</div><div style="background:#eef3fa"><small>1,0</small><br>Quầy</div><div style="background:#eef3fa"><small>2,0</small><br>Quầy</div><div style="background:#eef3fa"><small>3,0</small><br>Quầy</div><div style="background:#eef3fa"><small>4,0</small><br>Quầy</div><div style="background:#eef3fa"><small>5,0</small><br>Quầy</div><div style="background:#eef3fa"><small>6,0</small><br>Quầy</div><div style="background:#eef3fa"><small>7,0</small><br>Quầy</div><div style="background:#eef3fa"><small>8,0</small><br>Quầy</div><div style="background:#eef3fa"><small>0,1</small><br>Hành</div><div style="background:white"><small>1,1</small><br></div><div style="background:#eef3fa"><small>2,1</small><br>Quầy</div><div style="background:#eef3fa"><small>3,1</small><br>Giao</div><div style="background:#eef3fa"><small>4,1</small><br>Quầy</div><div style="background:#eef3fa"><small>5,1</small><br>Hành</div><div style="background:#eef3fa"><small>6,1</small><br>Quầy</div><div style="background:white"><small>7,1</small><br></div><div style="background:#eef3fa"><small>8,1</small><br>Giao</div><div style="background:#eef3fa"><small>0,2</small><br>Quầy</div><div style="background:white"><small>1,2</small><br></div><div style="background:white"><small>2,2</small><br></div><div style="background:#8ee3ce"><small>3,2</small><br>P1↑</div><div style="background:#eef3fa"><small>4,2</small><br>Nồi soup [&#x27;onion&#x27;, 3, 11]</div><div style="background:#8ee3ce"><small>5,2</small><br>P0↑</div><div style="background:white"><small>6,2</small><br></div><div style="background:white"><small>7,2</small><br></div><div style="background:#eef3fa"><small>8,2</small><br>Quầy</div><div style="background:#eef3fa"><small>0,3</small><br>Quầy</div><div style="background:white"><small>1,3</small><br></div><div style="background:white"><small>2,3</small><br></div><div style="background:white"><small>3,3</small><br></div><div style="background:#eef3fa"><small>4,3</small><br>Nồi soup [&#x27;onion&#x27;, 1, 0]</div><div style="background:white"><small>5,3</small><br></div><div style="background:white"><small>6,3</small><br></div><div style="background:white"><small>7,3</small><br></div><div style="background:#eef3fa"><small>8,3</small><br>Quầy</div><div style="background:#eef3fa"><small>0,4</small><br>Quầy</div><div style="background:#eef3fa"><small>1,4</small><br>Quầy</div><div style="background:#eef3fa"><small>2,4</small><br>Quầy</div><div style="background:#eef3fa"><small>3,4</small><br>Đĩa</div><div style="background:#eef3fa"><small>4,4</small><br>Quầy</div><div style="background:#eef3fa"><small>5,4</small><br>Đĩa</div><div style="background:#eef3fa"><small>6,4</small><br>Quầy</div><div style="background:#eef3fa"><small>7,4</small><br>Quầy</div><div style="background:#eef3fa"><small>8,4</small><br>Quầy</div></div><pre>258 | P0 (5, 3) hướng (0, 1) cầm onion • P1 (2, 3) hướng (0, 1) cầm dish | soup (4, 3) [&#x27;onion&#x27;, 3, 19], soup (4, 2) [&#x27;onion&#x27;, 3, 7]
+259 | P0 (5, 3) hướng (-1, 0) cầm onion • P1 (3, 3) hướng (1, 0) cầm dish | soup (4, 3) [&#x27;onion&#x27;, 3, 20], soup (4, 2) [&#x27;onion&#x27;, 3, 8]
+260 | P0 (5, 3) hướng (-1, 0) cầm onion • P1 (3, 3) hướng (1, 0) cầm soup | soup (4, 2) [&#x27;onion&#x27;, 3, 9]
+261 | P0 (5, 3) hướng (-1, 0) cầm ∅ • P1 (3, 2) hướng (0, -1) cầm soup | soup (4, 2) [&#x27;onion&#x27;, 3, 10], soup (4, 3) [&#x27;onion&#x27;, 1, 0]
+262 | P0 (5, 2) hướng (0, -1) cầm ∅ • P1 (3, 2) hướng (0, -1) cầm ∅ | soup (4, 2) [&#x27;onion&#x27;, 3, 11], soup (4, 3) [&#x27;onion&#x27;, 1, 0]</pre><details><summary>Xem bằng chứng detector</summary><pre>{
+  &quot;layout&quot;: &quot;AA&quot;,
+  &quot;partner&quot;: &quot;SP&quot;,
+  &quot;episode&quot;: &quot;AA_SP_seed2&quot;,
+  &quot;t&quot;: 262,
+  &quot;agent&quot;: 1,
+  &quot;opportunity&quot;: 1,
+  &quot;choice&quot;: 1,
+  &quot;initiation&quot;: 1,
+  &quot;response&quot;: 0,
+  &quot;yield_choice&quot;: 0,
+  &quot;persistence&quot;: 0,
+  &quot;wait_option&quot;: 0,
+  &quot;trigger&quot;: &quot;completion&quot;,
+  &quot;events&quot;: &quot;deliver_soup&quot;,
+  &quot;job&quot;: &quot;NA&quot;,
+  &quot;partner_job&quot;: &quot;get_onion&quot;,
+  &quot;hand&quot;: &quot;empty&quot;,
+  &quot;choices&quot;: &quot;get_dish|get_onion&quot;,
+  &quot;complementary&quot;: &quot;get_dish&quot;,
+  &quot;targets&quot;: &quot;{&#x27;get_onion&#x27;: [(0, 1)], &#x27;get_dish&#x27;: [(3, 4)]}&quot;,
+  &quot;onion_needed&quot;: 2,
+  &quot;dish_needed&quot;: 1,
+  &quot;position&quot;: &quot;(3, 2)&quot;,
+  &quot;conflict&quot;: &quot;None&quot;,
+  &quot;exits&quot;: &quot;[(2, 2), (3, 3)]&quot;,
+  &quot;state&quot;: &quot;choice&quot;,
+  &quot;baseline&quot;: 1
+}</pre></details></section>

@@ -1,0 +1,12 @@
+test_completion_and_execution (test_detector.Checks.test_completion_and_execution) ... ok
+test_conflict_onset (test_detector.Checks.test_conflict_onset) ... ok
+test_forced (test_detector.Checks.test_forced) ... ok
+test_executing (test_rules.OpportunityChecks.test_executing) ... ok
+test_fc (test_rules.OpportunityChecks.test_fc) ... ok
+test_stock (test_rules.OpportunityChecks.test_stock) ... ok
+test_wait_requires_real_alternative (test_rules.OpportunityChecks.test_wait_requires_real_alternative) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.005s
+
+OK

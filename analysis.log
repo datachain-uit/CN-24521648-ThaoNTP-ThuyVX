@@ -1,0 +1,10 @@
+random0 400 105 20 15 5 100
+random1 400 45 0 15 5 100
+unident_s 400 45 0 15 5 100
+{'layout': 'FC', 'partner': 'Scripted', 'windows': 8, 'with_opportunity': 5, 'percent': 62.5, 'check': 'PASS'}
+{'layout': 'CR', 'partner': 'Scripted', 'windows': 8, 'with_opportunity': 7, 'percent': 87.5, 'check': 'PASS'}
+{'layout': 'AA', 'partner': 'Scripted', 'windows': 8, 'with_opportunity': 4, 'percent': 50.0, 'check': 'PASS'}
+{'layout': 'FC', 'partner': 'SP', 'windows': 24, 'with_opportunity': 24, 'percent': 100.0, 'check': 'PASS'}
+{'layout': 'CR', 'partner': 'SP', 'windows': 24, 'with_opportunity': 24, 'percent': 100.0, 'check': 'PASS'}
+{'layout': 'AA', 'partner': 'SP', 'windows': 24, 'with_opportunity': 24, 'percent': 100.0, 'check': 'PASS'}
+{'layout_check': True, 'zero_agents': [{'layout': 'FC', 'partner': 'Scripted', 'scope': 'P0', 'windows': 8, 'with_opportunity': 0, 'percent': 0.0, 'check': 'ZERO'}, {'layout': 'FC', 'partner': 'SP', 'scope': 'P0', 'windows': 24, 'with_opportunity': 0, 'percent': 0.0, 'check': 'ZERO'}], 'zero_groups': [], 'sample_size': 10, 'manual_review': 'PENDING', 'config': {'research_commit': 'f7e6e64cdea178787cc887d87bab1e46e36ecb13', 'environment_commit': 'f940869afc42b688332a385892d8dbb57a190f95', 'window': 50, 'radius': 2, 'sample_seed': 2027, 'sample_size': 10, 'stage': 'development only, thresholds not locked', 'allow_wait': True, 'dish_min': 3}, 'source_sha256': 'afb0d720c971f8284be2f934b00fa1c04863e6b20cc542886ddecd20ff4ca5ef'}

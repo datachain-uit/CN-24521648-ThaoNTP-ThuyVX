@@ -1,0 +1,659 @@
+﻿layout,partner,episode,t,agent,opportunity,choice,initiation,response,yield_choice,persistence,wait_option,trigger,events,job,partner_job,hand,choices,complementary,targets,onion_needed,dish_needed,position,conflict,exits,state,baseline
+FC,Scripted,FC_Scripted_fixed,2,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},5,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,4,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,7,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,10,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,NA,empty,,,{},5,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,12,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,14,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,17,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,20,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,NA,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,22,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,24,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,27,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,30,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,NA,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,33,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,36,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_dish,,"{'get_dish': [(2, 2)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,39,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,dish,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,52,0,0,0,0,0,0,0,0,completion,pickup_soup,NA,NA,soup,serve,,"{'serve': [(3, 4)]}",6,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,56,0,0,0,0,0,0,0,0,completion,deliver_soup,NA,NA,empty,,,{},6,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,58,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,60,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,63,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,66,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,NA,empty,,,{},5,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,68,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,70,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,73,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,76,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,NA,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,78,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,80,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,83,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,86,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,NA,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,89,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,92,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_dish,,"{'get_dish': [(2, 2)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,95,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,dish,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,108,0,0,0,0,0,0,0,0,completion,pickup_soup,NA,NA,soup,serve,,"{'serve': [(3, 4)]}",6,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,112,0,0,0,0,0,0,0,0,completion,deliver_soup,NA,NA,empty,,,{},6,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,114,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,116,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,119,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,122,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,NA,empty,,,{},5,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,124,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,126,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,129,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,132,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,NA,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,134,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,136,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,139,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,142,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,NA,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,145,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,148,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_dish,,"{'get_dish': [(2, 2)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,151,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,dish,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,164,0,0,0,0,0,0,0,0,completion,pickup_soup,NA,NA,soup,serve,,"{'serve': [(3, 4)]}",6,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,168,0,0,0,0,0,0,0,0,completion,deliver_soup,NA,NA,empty,,,{},6,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,170,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,172,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,175,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,178,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,NA,empty,,,{},5,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,180,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,182,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,185,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,188,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,NA,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,190,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,192,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,195,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,198,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,NA,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,201,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,204,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_dish,,"{'get_dish': [(2, 2)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,207,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,dish,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,220,0,0,0,0,0,0,0,0,completion,pickup_soup,NA,NA,soup,serve,,"{'serve': [(3, 4)]}",6,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,224,0,0,0,0,0,0,0,0,completion,deliver_soup,NA,NA,empty,,,{},6,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,226,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,228,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,231,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,234,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,NA,empty,,,{},5,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,236,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,238,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,241,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,244,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,NA,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,246,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,248,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,251,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,254,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,NA,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,257,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,260,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_dish,,"{'get_dish': [(2, 2)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,263,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,dish,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,276,0,0,0,0,0,0,0,0,completion,pickup_soup,NA,NA,soup,serve,,"{'serve': [(3, 4)]}",6,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,Scripted,FC_Scripted_fixed,280,0,0,0,0,0,0,0,0,completion,deliver_soup,NA,NA,empty,,,{},6,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,2,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},5,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,4,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed1,6,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed1,7,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,8,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,9,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,10,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,11,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,12,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,13,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,14,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,16,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,get_dish,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,17,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,22,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_dish,,"{'get_dish': [(2, 3)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,24,0,0,0,0,0,0,0,0,partner_change,,NA,pass_dish,empty,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed1,28,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_dish,,"{'get_dish': [(2, 2)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,31,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,dish,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed1,36,0,0,0,0,0,0,0,0,completion,pickup_soup,NA,get_onion,soup,serve,serve,"{'serve': [(3, 4)]}",6,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,38,0,0,0,0,0,0,0,0,partner_change,,serve,NA,soup,serve,serve,"{'serve': [(3, 4)]}",5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,39,0,0,0,0,0,0,0,0,completion,deliver_soup,NA,pass_onion,empty,,,{},5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,40,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed1,42,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed1,43,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,44,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,45,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,46,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,47,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,48,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,49,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,50,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,52,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,get_dish,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,53,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,58,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_dish,,"{'get_dish': [(2, 3)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,68,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,dish,,,{},3,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,72,0,0,0,0,0,0,0,0,completion,pickup_soup,NA,NA,soup,serve,,"{'serve': [(3, 4)]}",6,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,74,0,0,0,0,0,0,0,0,partner_change,,serve,NA,soup,serve,serve,"{'serve': [(3, 4)]}",5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,75,0,0,0,0,0,0,0,0,completion,deliver_soup,NA,pass_onion,empty,,,{},5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,76,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed1,78,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed1,79,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,80,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,81,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,82,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,83,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,84,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,85,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,86,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,88,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,get_dish,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,89,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,91,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_dish,,"{'get_dish': [(2, 3)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,98,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,dish,,,{},3,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,108,0,0,0,0,0,0,0,0,completion,pickup_soup,NA,get_onion,soup,serve,serve,"{'serve': [(3, 4)]}",6,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,110,0,0,0,0,0,0,0,0,partner_change,,serve,NA,soup,serve,serve,"{'serve': [(3, 4)]}",5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,111,0,0,0,0,0,0,0,0,completion,deliver_soup,NA,pass_onion,empty,,,{},5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,112,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed1,114,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed1,115,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,116,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,117,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,118,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,119,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,120,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,121,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,122,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,124,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,get_dish,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,125,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,129,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_dish,,"{'get_dish': [(2, 2)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,141,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,dish,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed1,144,0,0,0,0,0,0,0,0,completion,pickup_soup,NA,get_onion,soup,serve,serve,"{'serve': [(3, 4)]}",6,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,145,0,0,0,0,0,0,0,0,partner_change,,serve,NA,soup,serve,serve,"{'serve': [(3, 4)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed1,147,0,0,0,0,0,0,0,0,completion,deliver_soup,NA,pass_onion,empty,,,{},5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,148,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed1,150,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed1,151,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,152,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,153,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,154,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,155,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,156,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,157,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,158,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,160,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,get_dish,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,161,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed1,163,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,1,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed1,165,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,167,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_dish,,"{'get_dish': [(2, 3)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,175,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,dish,,,{},3,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,180,0,0,0,0,0,0,0,0,completion,pickup_soup,NA,get_onion,soup,serve,serve,"{'serve': [(3, 4)]}",6,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,181,0,0,0,0,0,0,0,0,partner_change,,serve,NA,soup,serve,serve,"{'serve': [(3, 4)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed1,183,0,0,0,0,0,0,0,0,completion+partner_change,deliver_soup,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,186,0,0,0,0,0,0,0,0,completion+partner_change,pickup_from_counter,NA,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed1,188,0,0,0,0,0,0,0,0,completion+partner_change,put_onion_in_pot,NA,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,190,0,0,0,0,0,0,0,0,completion+partner_change,pickup_from_counter,NA,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,192,0,0,0,0,0,0,0,0,completion+partner_change,put_onion_in_pot,NA,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,194,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,196,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,get_dish,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,197,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,204,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_dish,,"{'get_dish': [(2, 2)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,212,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,dish,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed1,216,0,0,0,0,0,0,0,0,completion+partner_change,pickup_soup,NA,NA,soup,serve,serve,"{'serve': [(3, 4)]}",5,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,219,0,0,0,0,0,0,0,0,completion+partner_change,deliver_soup,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,222,0,0,0,0,0,0,0,0,completion+partner_change,pickup_from_counter,NA,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed1,224,0,0,0,0,0,0,0,0,completion+partner_change,put_onion_in_pot,NA,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,226,0,0,0,0,0,0,0,0,completion+partner_change,pickup_from_counter,NA,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,228,0,0,0,0,0,0,0,0,completion+partner_change,put_onion_in_pot,NA,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,230,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,232,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,get_dish,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,233,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,236,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_dish,,"{'get_dish': [(2, 2)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,245,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,dish,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed1,252,0,0,0,0,0,0,0,0,completion,pickup_soup,NA,NA,soup,serve,,"{'serve': [(3, 4)]}",6,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,254,0,0,0,0,0,0,0,0,partner_change,,serve,NA,soup,serve,serve,"{'serve': [(3, 4)]}",5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,255,0,0,0,0,0,0,0,0,completion,deliver_soup,NA,pass_onion,empty,,,{},5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,256,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed1,258,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed1,259,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,260,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,261,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,262,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,263,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,264,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,265,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,266,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,268,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,get_dish,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,269,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,272,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,273,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,276,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_dish,,"{'get_dish': [(2, 3)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,278,0,0,0,0,0,0,0,0,partner_change,,NA,pass_dish,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,283,0,0,0,0,0,0,0,0,partner_change,,get_dish,NA,empty,get_dish,,"{'get_dish': [(2, 2)]}",3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed1,285,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,dish,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed1,288,0,0,0,0,0,0,0,0,completion,pickup_soup,NA,get_onion,soup,serve,serve,"{'serve': [(3, 4)]}",6,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,290,0,0,0,0,0,0,0,0,partner_change,,serve,NA,soup,serve,serve,"{'serve': [(3, 4)]}",5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,291,0,0,0,0,0,0,0,0,completion,deliver_soup,NA,pass_onion,empty,,,{},5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,292,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed1,294,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed1,295,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,296,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,297,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,298,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,299,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,300,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,301,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,302,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,304,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,get_dish,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,305,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,317,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_dish,,"{'get_dish': [(2, 2)]}",3,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,322,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,dish,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed1,324,0,0,0,0,0,0,0,0,completion+partner_change,pickup_soup,NA,NA,soup,serve,serve,"{'serve': [(3, 4)]}",5,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,327,0,0,0,0,0,0,0,0,completion+partner_change,deliver_soup,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,330,0,0,0,0,0,0,0,0,completion+partner_change,pickup_from_counter,NA,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed1,332,0,0,0,0,0,0,0,0,completion+partner_change,put_onion_in_pot,NA,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,334,0,0,0,0,0,0,0,0,completion+partner_change,pickup_from_counter,NA,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,336,0,0,0,0,0,0,0,0,completion+partner_change,put_onion_in_pot,NA,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,338,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,340,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,get_dish,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,341,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,348,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_dish,,"{'get_dish': [(2, 2)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,355,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,dish,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed1,360,0,0,0,0,0,0,0,0,completion,pickup_soup,NA,get_onion,soup,serve,serve,"{'serve': [(3, 4)]}",6,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,362,0,0,0,0,0,0,0,0,partner_change,,serve,NA,soup,serve,serve,"{'serve': [(3, 4)]}",5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,363,0,0,0,0,0,0,0,0,completion,deliver_soup,NA,pass_onion,empty,,,{},5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,364,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed1,366,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed1,367,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,368,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,369,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,370,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,371,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,372,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,373,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,374,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,376,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,get_dish,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,377,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,387,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_dish,,"{'get_dish': [(2, 2)]}",3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed1,388,0,0,0,0,0,0,0,0,partner_change,,NA,pass_dish,empty,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed1,392,0,0,0,0,0,0,0,0,partner_change,,get_dish,NA,empty,get_dish,,"{'get_dish': [(2, 2)]}",3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed1,393,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,dish,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed1,396,0,0,0,0,0,0,0,0,completion,pickup_soup,NA,get_onion,soup,serve,serve,"{'serve': [(3, 4)]}",6,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed1,397,0,0,0,0,0,0,0,0,partner_change,,serve,NA,soup,serve,serve,"{'serve': [(3, 4)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed1,399,0,0,0,0,0,0,0,0,completion+partner_change,deliver_soup,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,3,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,5,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",5,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,6,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",5,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,7,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,8,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,9,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,10,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,11,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,12,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,13,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,14,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,16,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,get_dish,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,17,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,23,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_dish,,"{'get_dish': [(2, 2)]}",3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,24,0,0,0,0,0,0,0,0,partner_change,,NA,pass_dish,empty,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,25,0,0,0,0,0,0,0,0,partner_change,,get_dish,NA,empty,get_dish,,"{'get_dish': [(2, 2)]}",3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,30,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,dish,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,36,0,0,0,0,0,0,0,0,completion,pickup_soup,NA,get_onion,soup,serve,serve,"{'serve': [(3, 4)]}",6,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,38,0,0,0,0,0,0,0,0,partner_change,,serve,NA,soup,serve,serve,"{'serve': [(3, 4)]}",5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,39,0,0,0,0,0,0,0,0,completion,deliver_soup,NA,pass_onion,empty,,,{},5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,40,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,42,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,43,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,44,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,45,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,46,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,47,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,48,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,49,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,50,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,52,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,get_dish,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,53,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,61,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_dish,,"{'get_dish': [(2, 2)]}",3,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,64,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,dish,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,72,0,0,0,0,0,0,0,0,completion,pickup_soup,NA,NA,soup,serve,,"{'serve': [(3, 4)]}",6,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,74,0,0,0,0,0,0,0,0,partner_change,,serve,NA,soup,serve,serve,"{'serve': [(3, 4)]}",5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,75,0,0,0,0,0,0,0,0,completion,deliver_soup,NA,pass_onion,empty,,,{},5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,76,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,78,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,79,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,80,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,81,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,82,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,83,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,84,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,85,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,86,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,88,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,get_dish,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,89,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,100,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_dish,,"{'get_dish': [(2, 2)]}",3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,101,0,0,0,0,0,0,0,0,partner_change,,NA,pass_dish,empty,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,102,0,0,0,0,0,0,0,0,partner_change,,get_dish,NA,empty,get_dish,,"{'get_dish': [(2, 2)]}",3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,103,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,dish,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,108,0,0,0,0,0,0,0,0,completion,pickup_soup,NA,NA,soup,serve,,"{'serve': [(3, 4)]}",6,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,110,0,0,0,0,0,0,0,0,partner_change,,serve,NA,soup,serve,serve,"{'serve': [(3, 4)]}",5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,111,0,0,0,0,0,0,0,0,completion,deliver_soup,NA,pass_onion,empty,,,{},5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,112,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,114,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,115,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,116,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,117,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,118,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,119,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,120,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,121,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,122,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,124,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,get_dish,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,125,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,133,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_dish,,"{'get_dish': [(2, 2)]}",3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,137,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,dish,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,144,0,0,0,0,0,0,0,0,completion,pickup_soup,NA,NA,soup,serve,,"{'serve': [(3, 4)]}",6,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,146,0,0,0,0,0,0,0,0,partner_change,,serve,NA,soup,serve,serve,"{'serve': [(3, 4)]}",5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,147,0,0,0,0,0,0,0,0,completion,deliver_soup,NA,pass_onion,empty,,,{},5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,148,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,150,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,151,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,152,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,153,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,154,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,155,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,156,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,157,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,158,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,160,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,get_dish,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,161,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,167,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_dish,,"{'get_dish': [(2, 2)]}",3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,172,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,dish,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,180,0,0,0,0,0,0,0,0,completion,pickup_soup,NA,NA,soup,serve,,"{'serve': [(3, 4)]}",6,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,182,0,0,0,0,0,0,0,0,partner_change,,serve,NA,soup,serve,serve,"{'serve': [(3, 4)]}",5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,183,0,0,0,0,0,0,0,0,completion,deliver_soup,NA,pass_onion,empty,,,{},5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,184,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,186,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,187,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,188,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,189,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,190,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,191,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,192,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,193,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,194,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,196,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,get_dish,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,197,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,204,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_dish,,"{'get_dish': [(2, 2)]}",3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,210,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,dish,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,216,0,0,0,0,0,0,0,0,completion,pickup_soup,NA,NA,soup,serve,,"{'serve': [(3, 4)]}",6,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,218,0,0,0,0,0,0,0,0,partner_change,,serve,NA,soup,serve,serve,"{'serve': [(3, 4)]}",5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,219,0,0,0,0,0,0,0,0,completion,deliver_soup,NA,pass_onion,empty,,,{},5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,220,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,222,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,223,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,224,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,225,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,226,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,227,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,228,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,229,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,230,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,232,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,get_dish,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,233,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,240,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_dish,,"{'get_dish': [(2, 2)]}",3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,241,0,0,0,0,0,0,0,0,partner_change,,NA,pass_dish,empty,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,242,0,0,0,0,0,0,0,0,partner_change,,get_dish,NA,empty,get_dish,,"{'get_dish': [(2, 2)]}",3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,244,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,dish,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,252,0,0,0,0,0,0,0,0,completion,pickup_soup,NA,get_onion,soup,serve,serve,"{'serve': [(3, 4)]}",6,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,254,0,0,0,0,0,0,0,0,partner_change,,serve,NA,soup,serve,serve,"{'serve': [(3, 4)]}",5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,255,0,0,0,0,0,0,0,0,completion,deliver_soup,NA,pass_onion,empty,,,{},5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,256,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,258,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,259,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,260,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,261,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,262,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,263,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,264,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,265,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,266,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,268,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,get_dish,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,269,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,279,0,0,0,0,0,0,0,0,partner_change,,get_dish,NA,empty,get_dish,,"{'get_dish': [(2, 2)]}",3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,280,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,dish,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,288,0,0,0,0,0,0,0,0,completion,pickup_soup,NA,NA,soup,serve,,"{'serve': [(3, 4)]}",6,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,290,0,0,0,0,0,0,0,0,partner_change,,serve,NA,soup,serve,serve,"{'serve': [(3, 4)]}",5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,291,0,0,0,0,0,0,0,0,completion,deliver_soup,NA,pass_onion,empty,,,{},5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,292,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,294,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,295,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,296,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,297,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,298,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,299,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,300,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,301,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,302,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,304,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,get_dish,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,305,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,307,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,1,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,310,0,0,0,0,0,0,0,0,partner_change,,NA,get_onion,empty,,,{},3,1,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,311,0,0,0,0,0,0,0,0,partner_change,,NA,get_dish,empty,,,{},3,1,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,312,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,315,0,0,0,0,0,0,0,0,partner_change,,get_dish,NA,empty,get_dish,,"{'get_dish': [(2, 2)]}",3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,316,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,dish,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,324,0,0,0,0,0,0,0,0,completion,pickup_soup,NA,get_onion,soup,serve,serve,"{'serve': [(3, 4)]}",6,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,326,0,0,0,0,0,0,0,0,partner_change,,serve,NA,soup,serve,serve,"{'serve': [(3, 4)]}",5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,327,0,0,0,0,0,0,0,0,completion,deliver_soup,NA,pass_onion,empty,,,{},5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,328,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,330,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,331,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,332,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,333,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,334,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,335,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,336,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,337,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,338,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,340,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,get_dish,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,341,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,348,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_dish,,"{'get_dish': [(2, 2)]}",3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,353,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,dish,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,361,0,0,0,0,0,0,0,0,completion,pickup_soup,NA,NA,soup,serve,,"{'serve': [(3, 4)]}",6,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,363,0,0,0,0,0,0,0,0,partner_change,,serve,NA,soup,serve,serve,"{'serve': [(3, 4)]}",5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,364,0,0,0,0,0,0,0,0,completion,deliver_soup,NA,pass_onion,empty,,,{},5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,365,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,367,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,368,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,369,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,370,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,371,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,372,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,373,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,374,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,375,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,377,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,get_dish,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,378,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,386,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_dish,,"{'get_dish': [(2, 2)]}",3,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,389,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,dish,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed2,397,0,0,0,0,0,0,0,0,completion,pickup_soup,NA,get_onion,soup,serve,serve,"{'serve': [(3, 4)]}",6,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed2,399,0,0,0,0,0,0,0,0,partner_change,,serve,NA,soup,serve,serve,"{'serve': [(3, 4)]}",5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,2,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,4,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,6,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,7,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,8,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,9,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,10,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,11,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,12,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,13,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,14,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,16,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,NA,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,18,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,22,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_dish,,"{'get_dish': [(2, 3)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,25,0,0,0,0,0,0,0,0,partner_change,,NA,pass_dish,empty,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,26,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_dish,,"{'get_dish': [(2, 3)]}",3,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,30,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,dish,,,{},3,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,35,0,0,0,0,0,0,0,0,partner_change,,plate_soup,NA,dish,plate_soup,plate_soup,"{'plate_soup': [(3, 0)]}",2,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,36,0,0,0,0,0,0,0,0,completion,pickup_soup,NA,NA,soup,serve,serve,"{'serve': [(3, 4)]}",5,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,39,0,0,0,0,0,0,0,0,completion,deliver_soup,NA,pass_onion,empty,,,{},5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,40,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,42,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,43,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,44,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,45,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,46,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,47,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,48,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,49,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,50,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,52,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,NA,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,54,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,67,0,0,0,0,0,0,0,0,partner_change,,get_dish,NA,empty,get_dish,,"{'get_dish': [(2, 2)]}",3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,68,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,dish,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,72,0,0,0,0,0,0,0,0,completion,pickup_soup,NA,get_onion,soup,serve,serve,"{'serve': [(3, 4)]}",6,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,74,0,0,0,0,0,0,0,0,partner_change,,serve,NA,soup,serve,serve,"{'serve': [(3, 4)]}",5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,75,0,0,0,0,0,0,0,0,completion,deliver_soup,NA,pass_onion,empty,,,{},5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,76,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,78,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,79,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,80,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,81,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,82,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,83,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,84,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,85,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,86,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,88,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,NA,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,90,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,102,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_dish,,"{'get_dish': [(2, 2)]}",3,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,105,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,dish,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,108,0,0,0,0,0,0,0,0,completion,pickup_soup,NA,get_onion,soup,serve,serve,"{'serve': [(3, 4)]}",6,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,110,0,0,0,0,0,0,0,0,partner_change,,serve,NA,soup,serve,serve,"{'serve': [(3, 4)]}",5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,111,0,0,0,0,0,0,0,0,completion,deliver_soup,NA,pass_onion,empty,,,{},5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,112,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,114,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,115,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,116,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,117,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,118,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,119,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,120,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,121,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,122,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,124,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,NA,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,126,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,129,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_dish,,"{'get_dish': [(2, 3)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,133,0,0,0,0,0,0,0,0,partner_change,,NA,pass_dish,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,134,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_dish,,"{'get_dish': [(2, 3)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,140,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,dish,,,{},3,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,144,0,0,0,0,0,0,0,0,completion,pickup_soup,NA,get_onion,soup,serve,serve,"{'serve': [(3, 4)]}",6,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,146,0,0,0,0,0,0,0,0,partner_change,,serve,NA,soup,serve,serve,"{'serve': [(3, 4)]}",5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,147,0,0,0,0,0,0,0,0,completion,deliver_soup,NA,pass_onion,empty,,,{},5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,148,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,150,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,151,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,152,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,153,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,154,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,155,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,156,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,157,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,158,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,160,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,NA,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,162,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,175,0,0,0,0,0,0,0,0,partner_change,,get_dish,NA,empty,get_dish,,"{'get_dish': [(2, 2)]}",3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,176,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,dish,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,180,0,0,0,0,0,0,0,0,completion,pickup_soup,NA,get_onion,soup,serve,serve,"{'serve': [(3, 4)]}",6,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,182,0,0,0,0,0,0,0,0,partner_change,,serve,NA,soup,serve,serve,"{'serve': [(3, 4)]}",5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,183,0,0,0,0,0,0,0,0,completion,deliver_soup,NA,pass_onion,empty,,,{},5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,184,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,186,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,187,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,188,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,189,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,190,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,191,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,192,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,193,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,194,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,196,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,NA,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,198,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,211,0,0,0,0,0,0,0,0,partner_change,,get_dish,NA,empty,get_dish,,"{'get_dish': [(2, 2)]}",3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,212,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,dish,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,216,0,0,0,0,0,0,0,0,completion,pickup_soup,NA,get_onion,soup,serve,serve,"{'serve': [(3, 4)]}",6,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,218,0,0,0,0,0,0,0,0,partner_change,,serve,NA,soup,serve,serve,"{'serve': [(3, 4)]}",5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,219,0,0,0,0,0,0,0,0,completion,deliver_soup,NA,pass_onion,empty,,,{},5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,220,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,222,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,223,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,224,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,225,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,226,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,227,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,228,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,229,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,230,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,232,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,NA,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,234,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,237,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_dish,,"{'get_dish': [(2, 3)]}",3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,245,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,dish,,,{},3,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,252,0,0,0,0,0,0,0,0,completion+partner_change,pickup_soup,NA,NA,soup,serve,serve,"{'serve': [(3, 4)]}",5,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,255,0,0,0,0,0,0,0,0,completion,deliver_soup,NA,pass_onion,empty,,,{},5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,256,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,258,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,259,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,260,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,261,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,262,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,263,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,264,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,265,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,266,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,268,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,NA,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,270,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,273,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_dish,,"{'get_dish': [(2, 3)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,278,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,dish,,,{},3,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,279,0,0,0,0,0,0,0,0,completion,put_on_counter,get_dish,get_onion,empty,get_dish,get_dish,"{'get_dish': [(2, 3)]}",3,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,280,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,dish,,,{},3,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,288,0,0,0,0,0,0,0,0,completion+partner_change,pickup_soup,NA,NA,soup,serve,serve,"{'serve': [(3, 4)]}",5,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,291,0,0,0,0,0,0,0,0,completion,deliver_soup,NA,pass_onion,empty,,,{},5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,292,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,294,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,295,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,296,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,297,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,298,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,299,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,300,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,301,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,302,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,304,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,get_onion,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,305,0,0,0,0,0,0,0,0,partner_change,,NA,get_dish,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,307,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,312,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_dish,,"{'get_dish': [(2, 2)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,317,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,dish,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,318,0,0,0,0,0,0,0,0,completion,put_on_counter,get_dish,get_onion,empty,get_dish,get_dish,"{'get_dish': [(2, 2)]}",3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,319,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,dish,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,324,0,0,0,0,0,0,0,0,completion,pickup_soup,NA,get_onion,soup,serve,serve,"{'serve': [(3, 4)]}",6,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,326,0,0,0,0,0,0,0,0,partner_change,,serve,NA,soup,serve,serve,"{'serve': [(3, 4)]}",5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,327,0,0,0,0,0,0,0,0,completion,deliver_soup,NA,pass_onion,empty,,,{},5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,328,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,330,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,331,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,332,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,333,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,334,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,335,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,336,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,337,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,338,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,340,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,NA,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,342,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,356,0,0,0,0,0,0,0,0,partner_change,,get_dish,NA,empty,get_dish,,"{'get_dish': [(2, 2)]}",3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,357,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,dish,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,360,0,0,0,0,0,0,0,0,completion,pickup_soup,NA,get_onion,soup,serve,serve,"{'serve': [(3, 4)]}",6,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,362,0,0,0,0,0,0,0,0,partner_change,,serve,NA,soup,serve,serve,"{'serve': [(3, 4)]}",5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,363,0,0,0,0,0,0,0,0,completion,deliver_soup,NA,pass_onion,empty,,,{},5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,364,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,get_onion,,"{'get_onion': [(2, 2)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,366,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,367,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,368,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,369,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,370,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",4,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,371,0,0,0,0,0,0,0,0,partner_change,,fill_pot,NA,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,372,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,pass_onion,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,373,0,0,0,0,0,0,0,0,partner_change,,get_onion,NA,empty,get_onion,,"{'get_onion': [(2, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,374,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,get_onion,onion,fill_pot,,"{'fill_pot': [(3, 0), (4, 1)]}",3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,376,0,0,0,0,0,0,0,0,completion,put_onion_in_pot,NA,NA,empty,,,{},3,1,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,378,0,0,0,0,0,0,0,0,partner_change,,NA,NA,empty,,,{},3,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,389,0,0,0,0,0,0,0,0,partner_change,,get_dish,NA,empty,get_dish,,"{'get_dish': [(2, 2)]}",3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,390,0,0,0,0,0,0,0,0,completion,pickup_from_counter,NA,NA,dish,,,{},3,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,396,0,0,0,0,0,0,0,0,completion,pickup_soup,NA,get_onion,soup,serve,serve,"{'serve': [(3, 4)]}",6,0,"(3, 1)",None,"[(3, 2)]",constrained,0
+FC,SP,FC_SP_seed3,397,0,0,0,0,0,0,0,0,partner_change,,serve,NA,soup,serve,serve,"{'serve': [(3, 4)]}",5,0,"(3, 2)",None,"[(3, 3), (3, 1)]",constrained,0
+FC,SP,FC_SP_seed3,399,0,0,0,0,0,0,0,0,completion,deliver_soup,NA,pass_onion,empty,,,{},5,0,"(3, 3)",None,"[(3, 2)]",constrained,0
